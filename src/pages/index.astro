@@ -6,7 +6,7 @@ import Hero from '../components/Hero.astro';
 import Marquee from '../components/Marquee.astro';
 import WorkGrid from '../components/WorkGrid.astro';
 import Skills from '../components/Skills.astro';
-import { workedWith } from '../data/site';
+import { workedWith, kindWords } from '../data/site';
 
 const work = (await getCollection('work', (p) => !p.data.draft)).sort((a, b) => a.data.order - b.data.order);
 const featured = work.filter((p) => p.data.featured);
@@ -37,6 +37,18 @@ const peek = [
 
   <Skills />
 
+  <section class="kind wrap">
+    <p class="eyebrow" data-reveal>Kind words</p>
+    <div class="kind__grid">
+      {kindWords.map((k) => (
+        <figure class="kind__card" data-reveal>
+          <blockquote>“{k.quote}”</blockquote>
+          <figcaption><strong>{k.name}</strong><span>{k.title}</span></figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+
   <section class="worked wrap">
     <p class="eyebrow" data-reveal>Where I’ve worked & collaborated</p>
     <ul data-reveal>
@@ -52,6 +64,12 @@ const peek = [
     font-size: clamp(1.3rem, 2.4vw, 1.7rem); color: var(--navy); margin: 0 0 22px;
   }
   .more { text-align: center; margin-top: 40px; }
+  .kind { text-align: center; padding: 40px 0 70px; }
+  .kind__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; max-width: 960px; margin: 22px auto 0; text-align: left; }
+  .kind__card { margin: 0; padding: 26px 28px; background: #fff; border-radius: 18px; box-shadow: 0 10px 30px -18px rgba(40, 30, 90, 0.35); }
+  .kind__card blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-size: 1.05rem; line-height: 1.55; color: var(--navy); }
+  .kind__card figcaption { margin-top: 16px; display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
+  .kind__card figcaption span { color: var(--muted); }
   .worked { text-align: center; padding-bottom: 20px; }
   .worked ul {
     list-style: none; padding: 0; margin: 22px auto 0; max-width: 900px;

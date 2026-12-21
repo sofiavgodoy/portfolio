@@ -231,3 +231,13 @@ p { text-wrap: pretty; }
 /* TikTok profile embed */
 .prose .tiktok { display: flex; justify-content: center; margin-top: 1.4em; }
 .prose .tiktok .tiktok-embed { margin: 0; width: 100%; }
+
+/* Pull quotes inside case studies */
+.prose blockquote {
+  margin: 28px 0; padding: 22px 26px; border-left: 3px solid var(--pink);
+  background: #fff; border-radius: 0 16px 16px 0;
+  box-shadow: 0 10px 30px -20px rgba(40, 30, 90, 0.35);
+}
+.prose blockquote p { margin: 0; }
+.prose blockquote p:first-child { font-family: var(--serif); font-style: italic; font-size: 1.1rem; line-height: 1.55; color: var(--navy); }
+.prose blockquote p + p { margin-top: 12px; font-size: 13px; color: var(--muted); }

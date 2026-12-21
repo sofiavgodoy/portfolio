@@ -17,7 +17,7 @@ lenses:
     - label: "Audience"
       text: "Narrowed to two personas: mid-age wildfire and utility professionals, many of whom find small text hard to read."
     - label: "Result"
-      text: "A redesigned, live website, shipped in two months."
+      text: "A redesigned, live website, shipped in two months. Over Oct 2024 to Jun 2026 I designed and maintained two customer-facing websites for a company serving 2,400+ firefighters."
   designer:
     - label: "The challenge"
       text: "Give a newly rebranded tech company a modern site that still works for an older audience."
@@ -30,6 +30,10 @@ lenses:
 ---
 
 I worked with Fire Neural Network and designed their new website following a rebrand. They wanted to capture a more modern look, attracting new customers. I drafted, researched, and learned many rules of design and worked with the development team to publish this site live, connected to back-end data bases and servers.
+
+> “Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand development.”
+>
+> **Caroline Comeau, MBA**, Co-Founder & CCO of FNN, Forbes 30 Under 30
 
 The problem: Their old website was only targeting wildfire prevention agencies, so they wanted a new website that showcased all their new utility outage prevention features as well to new clients.
 

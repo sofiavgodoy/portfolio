@@ -4,6 +4,7 @@
 export const site = {
   name: 'Sofia Godoy',
   role: 'Research-driven marketer & UX/UI designer',
+  school: 'University of Florida · Marketing + Digital Arts & Sciences · Graduating August 2027',
   description:
     'Sofia Godoy is a research-driven marketer and UX/UI designer at the University of Florida, blending strategy and design for entertainment, fashion, tech for good, and more.',
   badge: 'UF STUDENT · MARKETING · DIGITAL ARTS · ',
@@ -45,6 +46,20 @@ export const skills: { label: string; d: Discipline }[] = [
   { label: 'Illustration', d: 'visual' },
 ];
 
+// Real LinkedIn recommendations (trimmed, wording unchanged).
+export const kindWords = [
+  {
+    quote: 'Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand development. She worked collaboratively across projects, adapted quickly to feedback, and continuously looked for ways to improve and add value.',
+    name: 'Caroline Comeau, MBA',
+    title: 'Co-Founder & CCO, Fire Neural Network · Forbes 30 Under 30',
+  },
+  {
+    quote: 'She balances both analytical skills for working with data and creative skills for designing and communicating ideas. She has an eye for detail and always brings creative ideas for new projects.',
+    name: 'Olivia Zhang',
+    title: 'Teammate at Data Science for Sustainable Development and FNN',
+  },
+];
+
 export const workedWith = [
   'UF College of Medicine Office of Research',
   'Universal Destinations & Experiences',
@@ -52,18 +67,18 @@ export const workedWith = [
   'The Agency at UF',
   'Ditto',
   'Access Newswire',
-  'Cordelia Biosciences',
 ];
 
 export const experience = [
   { org: 'UF College of Medicine Office of Research', role: 'UX/UI Designer (part-time)', when: 'Oct 2026 – present' },
-  { org: 'Universal Destinations & Experiences', role: 'Digital Asset Management Intern', when: 'Summer 2026' },
-  { org: 'The Agency at UF', role: 'Data Analyst, Research Department', when: '2026' },
-  { org: 'Fire Neural Network', role: 'Marketing Content Development Intern', when: '2025' },
-  { org: 'Adobe', role: 'Student Ambassador', when: '' },
+  { org: 'Universal Destinations & Experiences', role: 'Digital Asset Librarian Intern', when: 'Jun – Aug 2026' },
+  { org: 'The Agency at UF', role: 'Data Analyst, Research Department', when: 'Jan 2026 – present' },
+  { org: 'Fire Neural Network · UF Innovate', role: 'Marketing and Design Intern', when: 'Oct 2024 – Jun 2026' },
+  { org: 'Adobe', role: 'Student Ambassador · incoming Vice President', when: '' },
   { org: 'Ditto', role: 'Brand Ambassador', when: 'Spring 2026' },
-  { org: 'Princess Polly', role: 'Brand Ambassador', when: '' },
-  { org: 'Handshake', role: 'AI Fellow', when: '' },
+  { org: 'Princess Polly', role: 'Student Ambassador', when: '' },
+  { org: 'Handshake', role: 'AI Fellow · AI model training projects', when: '' },
+  { org: 'Independent resale shops · Depop & eBay', role: 'E-Commerce Seller', when: 'May 2020 – present' },
 ];
 
 // "Pin collection" on the About page. Initials show on the pin; role shows on hover/focus.
@@ -78,7 +93,7 @@ export const involvement = [
 export const awards = [
   { title: "1st Place, Children's Book", where: 'FIU', img: '/images/childrens-book/01.webp', href: '/playground/childrens-book' },
   { title: 'Runner-up, Best Design', where: 'UF Design-A-thon (Bloom)', img: '/images/bloom/13.webp', href: '/work/bloom' },
-  { title: 'Runner-up team', where: 'NCDMC, Nashville', img: '/images/about/ncdmc.webp' },
+  { title: 'National Runner-Up, NCDMC 2026', where: 'National Collegiate Digital Marketing Competition, Nashville', img: '/images/about/ncdmc.webp' },
   { title: 'Class winner, digital marketing case study', where: 'Cordelia Biosciences' },
 ];
 
@@ -90,6 +105,7 @@ export const cameraRoll: { src: string; caption: string }[] = [
   { src: '/images/camera-roll/04.webp', caption: 'Microsoft' },
   { src: '/images/camera-roll/05.webp', caption: 'IAAPA Expo' },
   { src: '/images/camera-roll/06.webp', caption: 'Adobe portfolio workshop' },
+  { src: '/images/camera-roll/dssd-meeting.webp', caption: 'DSSD meeting' },
   { src: '/images/camera-roll/07.webp', caption: '' },
   { src: '/images/camera-roll/08.webp', caption: '' },
   { src: '/images/camera-roll/09.webp', caption: '' },
@@ -105,7 +121,7 @@ export const ambassador = [
   {
     brand: 'Princess Polly',
     role: 'Brand Ambassador',
-    text: 'More about this partnership coming soon.',
+    text: 'I share Princess Polly outfits and my student discount code with my followers.',
     img: '/images/princess-polly/01.webp',
     href: 'https://www.instagram.com/sofiavgodoy/',
   },
