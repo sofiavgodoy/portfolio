@@ -13,6 +13,8 @@ const work = defineCollection({
     year: z.string(),
     summary: z.string(),
     cover: z.string(),
+    // Optional image for the homepage sneak peek strip (defaults to cover).
+    peek: z.string().optional(),
     featured: z.boolean().default(false),
     order: z.number(),
     draft: z.boolean().default(false),

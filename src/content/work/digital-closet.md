@@ -7,6 +7,7 @@ summary: "Led an 8-person team to research, design, and build “The Dressing Ro
 featured: true
 order: 4.5
 cover: "/images/digital-closet/cover.webp"
+peek: "/images/digital-closet/peek.webp"
 lenses:
   strategist:
     - label: "My role"

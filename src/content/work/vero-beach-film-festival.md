@@ -6,7 +6,8 @@ year: "2026"
 summary: "Audience research and brand strategy to bring Gen Z moviegoers and emerging filmmakers to a coastal film festival."
 featured: true
 order: 4
-cover: "/images/vero-beach-film-festival/cover-festival.webp"
+cover: "/images/vero-beach-film-festival/cover.webp"
+peek: "/images/vero-beach-film-festival/cover-festival.webp"
 lenses:
   strategist:
     - label: "The problem"

@@ -6,7 +6,8 @@ year: "2026"
 summary: "Researched 35 years of Halloween Horror Nights imagery and kept creative teams around the world supplied from a library of 8M+ assets."
 featured: true
 order: 2
-cover: "/images/universal/cover-work.webp"
+cover: "/images/universal/cover.webp"
+peek: "/images/universal/cover-work.webp"
 lenses:
   strategist:
     - label: "Context"
