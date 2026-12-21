@@ -34,6 +34,11 @@ const cards = [
   </div>
 
   <div class="hero__content">
+    <div class="orbit">
+    <a href={u('/playground/digital-art')} class="mini mini--tl" tabindex="-1" aria-hidden="true"><img src={u('/images/digital-art/cutout.webp')} alt="" /></a>
+    <a href={u('/work/bloom')} class="mini mini--tr" tabindex="-1" aria-hidden="true"><img src={u('/images/bloom/cutout.webp')} alt="" /></a>
+    <a href={u('/playground/games')} class="mini mini--bl mini--card" tabindex="-1" aria-hidden="true"><img src={u('/images/games/cover.webp')} alt="" /></a>
+    <a href={u('/work/wicse-merch')} class="mini mini--br mini--card" tabindex="-1" aria-hidden="true"><img src={u('/images/wicse-merch/01.webp')} alt="" /></a>
     <svg class="arc" viewBox="0 0 300 60" aria-hidden="true">
       <path id="arc" d="M20,52 Q150,8 280,52" fill="none" />
       <text><textPath href="#arc" startOffset="50%" text-anchor="middle">Welcome to my world</textPath></text>
@@ -65,11 +70,10 @@ const cards = [
           <path class="ring ring--front" pathLength="1" d="M610 130 A310 42 0 0 1 -10 130" />
         </g>
       </svg>
-      <a href={u('/playground/digital-art')} class="mini mini--l" tabindex="-1" aria-hidden="true"><img src={u('/images/digital-art/cutout.webp')} alt="" /></a>
-      <a href={u('/work/bloom')} class="mini mini--r" tabindex="-1" aria-hidden="true"><img src={u('/images/bloom/cutout.webp')} alt="" /></a>
       <span>{site.name}</span>
     </h1>
     <p class="hero__role">{site.role}</p>
+    </div>
 
     <div class="hero__cta">
       <a href={u('/work')} class="btn btn--primary">
@@ -153,17 +157,22 @@ const cards = [
 
   /* ---- Center ---- */
   .hero__content { text-align: center; position: relative; z-index: 2; }
-  .arc { width: 230px; margin: 0 auto 14px; overflow: visible; }
+  .arc { width: 340px; margin: 0 auto 12px; overflow: visible; }
   .arc text { font-family: var(--sans); font-size: 17px; fill: var(--ink); }
   h1 { font-size: clamp(3.2rem, 8.6vw, 11rem); line-height: 1; padding-inline: 0.05em; position: relative; }
   h1 span { position: relative; }
 
   /* A faded planet behind the name; the ring is the old brush swash */
   .saturn { position: absolute; left: 50%; top: 62%; width: 112%; translate: -50% -50%; overflow: visible; z-index: -1; pointer-events: none; }
-  .mini { display: none; position: absolute; z-index: 1; }
+  .orbit { position: relative; }
+  .mini { display: none; position: absolute; z-index: 3; }
   .mini img { width: 100%; display: block; filter: drop-shadow(0 6px 8px rgb(20 26 77 / 0.22)); }
-  .mini--l { width: 11vw; left: 3%; top: -108%; rotate: -10deg; }
-  .mini--r { width: 16vw; right: 3%; top: -96%; rotate: 8deg; }
+  .mini--card { background: #fff; padding: 4px; border-radius: 8px; box-shadow: 0 8px 16px -6px rgb(20 26 77 / 0.3); }
+  .mini--card img { filter: none; border-radius: 5px; aspect-ratio: 4 / 3; object-fit: cover; }
+  .mini--tl { width: 14vw; left: 5%; top: 18px; rotate: -10deg; }
+  .mini--tr { width: 21vw; right: 3%; top: 26px; rotate: 8deg; }
+  .mini--bl { width: 19vw; left: 6%; bottom: 0; rotate: 6deg; }
+  .mini--br { width: 19vw; right: 6%; bottom: 6px; rotate: -5deg; }
   .globe { opacity: 0.8; animation: globe 9s ease-in-out infinite alternate; transform-origin: 300px 150px; }
   @keyframes globe { from { scale: 0.98; } to { scale: 1.02; } }
   .ring {
@@ -248,6 +257,12 @@ const cards = [
     .cards { display: none; }
     .hero__content :global(.hero__badge--mobile) { display: block; margin: 44px auto 0; }
     .mini { display: block; }
+    .orbit { padding: 64px 0 84px; }
+    .arc { width: 240px; }
+    h1 { font-size: 2.6rem; }
+    .saturn { width: 96%; }
+    .hero__role { margin-top: 26px; font-size: 15px; }
+    .hero__cta { margin-top: 22px; }
     .hero { min-height: auto; padding-top: 48px; }
     .aurora { opacity: 0.45; filter: blur(40px); }
   }
