@@ -3,7 +3,7 @@ title: "WiCSE Merch"
 kicker: "Merch Chair · UF Women in Computer Science & Engineering"
 disciplines: ["visual", "strategy"]
 year: "2026"
-summary: "Designed WiCSE's 2026–27 club t-shirt and the photoshoot and Instagram rollout that launched it to members."
+summary: "Designed WiCSE's 2026–27 club t-shirt from first sketch to final print, helped make matching phone charms, and launched it all with a photoshoot and Instagram rollout."
 featured: true
 order: 2.5
 cover: "/images/wicse-merch/cover.webp"
@@ -21,7 +21,11 @@ lenses:
     - label: "Campaign visuals"
       text: "Scrapbook-style social graphics: a camera frame, a calendar card, and photo collages."
     - label: "Process"
-      text: "Sketches and drafts coming soon."
+      text: "Concept sketch → refined linework → color tests on mockups → final pink colorway → photoshoot."
+    - label: "Phone charms"
+      text: "Turned the cat and laptop from the shirt into charm artwork in several colorways."
+    - label: "Tools"
+      text: "Procreate and t-shirt mockups."
 ---
 
 As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I designed the club's 2026–27 t-shirt and planned how it was introduced to members. The shirts were free for members who earned 4 or more points, and members picked them up at our third general body meeting on November 3.
@@ -29,6 +33,41 @@ As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I desig
 <div class="wordmark">
 
 ![UF WiCSE logo](/images/logos/wicse.webp)
+
+</div>
+
+### From draft to final design
+
+**1. The first concept.** I started with a sketch of the front and back: a cat on a laptop for the front, and a "thank you to our sponsors" list on the back, laid out like a computer window.
+
+![Early concept: front and back of the shirt with the sponsor list](/images/wicse-merch/process-01.webp)
+
+**2. Refining the artwork.** I redrew the front with cleaner linework, adding a second cat, leaves, mushrooms and little soot sprites, and turned the back into a pop-up window listing our sponsors.
+
+![Refined front illustration and the sponsor window for the back](/images/wicse-merch/process-02.webp)
+
+**3. Testing colors.** I placed the design on shirt mockups in blue, pink, lilac and cream to compare them side by side.
+
+<div class="gallery">
+
+![Color test: blue](/images/wicse-merch/process-03.webp)
+
+![Color test: pink](/images/wicse-merch/process-04.webp)
+
+![Color test: lilac](/images/wicse-merch/process-05.webp)
+
+![Color test: cream](/images/wicse-merch/process-06.webp)
+
+</div>
+
+<div class="split">
+<div>
+
+**4. The final design.** We went with pink. I recolored the artwork in a deep plum on soft pink and finished it with the club name, "Women in Computer Science & Engineering, 2026–2027,".
+
+</div>
+
+![Final shirt artwork in plum on pink](/images/wicse-merch/process-07.webp)
 
 </div>
 
@@ -60,18 +99,24 @@ I turned the photos into an Instagram carousel and a set of stories in a junk-jo
 
 </div>
 
-<!--
-TODO(Sofia): add the process photos here (sketches, drafts, mockups, printing).
-Put them in public/images/wicse-merch/ as process-01.webp, process-02.webp, ...
-then uncomment this section:
+### Phone charms
 
-### Design process
+I also helped make WiCSE phone charms to go with the shirts. I turned the cat and the laptop from the shirt into standalone charm artwork, tried them in several colorways, and the finished charms were strung into beaded phone straps.
 
 <div class="gallery">
 
-![](/images/wicse-merch/process-01.webp)
+![Cat charm artwork](/images/wicse-merch/charm-01.webp)
 
-![](/images/wicse-merch/process-02.webp)
+![Laptop charm artwork](/images/wicse-merch/charm-02.webp)
+
+![Finished beaded phone charm](/images/wicse-merch/charm-05.webp)
 
 </div>
--->
+
+<div class="gallery">
+
+![Cat charm colorways](/images/wicse-merch/charm-03.webp)
+
+![Laptop charm colorways](/images/wicse-merch/charm-04.webp)
+
+</div>
