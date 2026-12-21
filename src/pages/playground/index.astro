@@ -93,11 +93,13 @@ const notes: Record<number, { text: string; c: string }> = {
   .sticker.s3 { right: -8px; bottom: 18%; width: 38px; rotate: 10deg; }
 
   .board { list-style: none; padding: 0; margin: 0; columns: 3 250px; column-gap: 26px; }
-  .board > li { break-inside: avoid; margin-bottom: 16px; padding-top: 14px; }
+  /* inline-block items + their own layer stop Chrome from blanking a column item while a neighbour animates */
+  .board > li { display: inline-block; width: 100%; break-inside: avoid; margin-bottom: 16px; padding-top: 14px; transform: translateZ(0); }
 
   .piece a {
     position: relative; display: block; text-decoration: none;
     rotate: var(--r); transition: rotate 0.5s var(--ease), transform 0.5s var(--ease), box-shadow 0.5s;
+    backface-visibility: hidden;
   }
   .piece a:hover, .piece a:focus-visible { rotate: 0deg; transform: translateY(-5px); }
   .piece img { width: 100%; background: var(--surface); }

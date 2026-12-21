@@ -16,6 +16,10 @@ const cards = [
   <div class="paint" aria-hidden="true">
     <span class="aurora aurora--a"></span>
     <span class="aurora aurora--b"></span>
+    <span class="glow glow--blue1"></span>
+    <span class="glow glow--blue2"></span>
+    <span class="glow glow--pink"></span>
+    <span class="veil"></span>
     <span class="grain"></span>
   </div>
 
@@ -104,7 +108,7 @@ const cards = [
     background:
       linear-gradient(115deg, transparent 8%, #f7a8c8 22%, #f9c6dc 30%, transparent 44%),
       linear-gradient(100deg, transparent 38%, #d6b4f2 50%, #b9a2ef 58%, transparent 70%),
-      linear-gradient(120deg, transparent 60%, #a9c8f7 72%, #8fb4f2 80%, #cfe0fb 88%, transparent 98%);
+      linear-gradient(120deg, transparent 56%, #a9c8f7 68%, #7fa8ef 78%, #9fc1f6 86%, #cfe0fb 92%, transparent 100%);
     background-size: 160% 100%;
     animation: sway-a 24s ease-in-out infinite alternate;
   }
@@ -117,6 +121,15 @@ const cards = [
     mix-blend-mode: multiply; opacity: 0.45;
     animation: sway-b 31s ease-in-out infinite alternate;
   }
+  /* Soft color blobs that breathe in place (they grow and fade, they never travel) */
+  .glow { position: absolute; border-radius: 50%; filter: blur(70px); animation: breathe 14s ease-in-out infinite alternate; }
+  .glow--blue1 { width: 46vw; height: 38vw; right: -10vw; top: 2%; background: #9ec2f7; opacity: 0.55; }
+  .glow--blue2 { width: 38vw; height: 30vw; left: 18%; bottom: -14vw; background: #a8c6f8; opacity: 0.5; animation-delay: -5s; }
+  .glow--pink { width: 34vw; height: 30vw; left: -8vw; top: -6%; background: #f6a9c9; opacity: 0.45; animation-delay: -9s; }
+  @keyframes breathe { from { transform: scale(0.92); opacity: 0.38; } to { transform: scale(1.08); } }
+  /* Keeps the middle, behind the name, light for contrast */
+  .veil { position: absolute; inset: 0; background: radial-gradient(ellipse 34% 30% at 50% 47%, rgb(255 253 250 / 0.85), rgb(255 253 250 / 0.45) 55%, transparent 100%); }
+  @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
   .grain {
     position: absolute; inset: 0; opacity: 0.06; mix-blend-mode: multiply;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
