@@ -6,7 +6,7 @@ year: "2023"
 summary: "Two resale shops grown to 1,000+ followers through product photography, pricing, and audience targeting."
 featured: false
 order: 8
-cover: "/images/online-businesses/cover.webp"
+cover: "/images/online-businesses/cover-shop.webp"
 lenses:
   strategist:
     - label: "The business"

@@ -2,12 +2,15 @@
 import { u } from '../lib/url';
 // Headshot with text circling around it (carried over from the Framer site).
 import { site } from '../data/site';
-interface Props { size?: number; class?: string }
+// size: pixels, or any CSS length such as a clamp() so the badge can grow with the screen.
+interface Props { size?: number | string; class?: string }
 const { size = 170, class: cls } = Astro.props;
+const cssSize = typeof size === 'number' ? `${size}px` : size;
+const px = typeof size === 'number' ? size : 300;
 const id = `badge-${Math.random().toString(36).slice(2, 8)}`;
 ---
-<div class:list={['badge', cls]} style={`--size:${size}px`}>
-  <img src={u('/images/about/headshot.webp')} alt="Portrait of Sofia Godoy" width={size} height={size} />
+<div class:list={['badge', cls]} style={`--size:${cssSize}`}>
+  <img src={u('/images/about/headshot.webp')} alt="Portrait of Sofia Godoy" width={px} height={px} />
   <svg viewBox="0 0 200 200" aria-hidden="true">
     <defs><path id={id} d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0" /></defs>
     <text><textPath href={`#${id}`} textLength="524" lengthAdjust="spacing">{site.badge}</textPath></text>
@@ -17,7 +20,7 @@ const id = `badge-${Math.random().toString(36).slice(2, 8)}`;
 <style>
   .badge { position: relative; width: var(--size); aspect-ratio: 1; flex: none; }
   .badge img {
-    position: absolute; inset: 22%; width: 56%; height: 56%;
+    position: absolute; inset: 17%; width: 66%; height: 66%;
     border-radius: 50%; object-fit: cover; object-position: 50% 30%;
     box-shadow: 0 10px 30px -12px rgb(20 26 77 / 0.35);
   }

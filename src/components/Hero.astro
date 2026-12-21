@@ -24,15 +24,20 @@ const cards = [
         <img src={u(c.src)} alt={c.alt} loading="eager" />
       </a>
     ))}
-    <Badge class="hero__badge" size={170} />
-    <a class="vinyl" href={onRepeat.href} target="_blank" rel="noopener" tabindex="-1">
-      <span class="vinyl__disc"><span class="vinyl__label">SG</span></span>
-      <span class="vinyl__text"><small>On repeat</small>{onRepeat.title} · {onRepeat.artist}</span>
-    </a>
+    <Badge class="hero__badge" size="clamp(200px, 15vw, 360px)" />
+    <div class="player">
+      <iframe
+        title={`${onRepeat.title} by ${onRepeat.artist} on Spotify`}
+        src={onRepeat.embed}
+        height="152"
+        loading="lazy"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      ></iframe>
+    </div>
   </div>
 
   <div class="hero__content">
-    <Badge class="hero__badge--mobile" size={130} />
+    <Badge class="hero__badge--mobile" size={170} />
     <svg class="arc" viewBox="0 0 300 60" aria-hidden="true">
       <path id="arc" d="M20,52 Q150,8 280,52" fill="none" />
       <text><textPath href="#arc" startOffset="50%" text-anchor="middle">Welcome to my world</textPath></text>
@@ -82,7 +87,7 @@ const cards = [
   .hero {
     --px: 0; --py: 0;
     position: relative;
-    min-height: min(100svh - 60px, 920px);
+    min-height: min(100svh - 60px, 1400px);
     display: grid; place-items: center;
     padding: 40px var(--gutter) 80px;
     isolation: isolate;
@@ -118,7 +123,7 @@ const cards = [
   .hero__content { text-align: center; position: relative; z-index: 2; }
   .arc { width: 230px; margin: 0 auto -6px; overflow: visible; }
   .arc text { font-family: var(--sans); font-size: 17px; fill: var(--ink); }
-  h1 { font-size: clamp(3.2rem, 10vw, 7.4rem); line-height: 1; padding-inline: 0.05em; position: relative; }
+  h1 { font-size: clamp(3.2rem, 8.6vw, 11rem); line-height: 1; padding-inline: 0.05em; position: relative; }
   h1 span { position: relative; }
 
   /* A brush stroke of the three paints, swept in behind the name */
@@ -150,9 +155,9 @@ const cards = [
 
   /* ---- Floating cards ---- */
   .cards { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
-  .card, .vinyl, .cards :global(.hero__badge) { pointer-events: auto; position: absolute; }
+  .card, .player, .cards :global(.hero__badge) { pointer-events: auto; position: absolute; }
   .card {
-    width: clamp(150px, 15vw, 220px); border-radius: 14px; overflow: hidden;
+    width: clamp(150px, 15vw, 400px); border-radius: 14px; overflow: hidden;
     background: #fff; padding: 6px;
     box-shadow: 0 18px 40px -18px rgb(20 26 77 / 0.35);
     rotate: var(--r);
@@ -173,25 +178,15 @@ const cards = [
   .cards :global(.hero__badge) { left: 9%; bottom: 6%; }
   .hero__content :global(.hero__badge--mobile) { display: none; margin: 0 auto 6px; }
 
-  .vinyl {
-    right: 7%; bottom: 9%;
-    display: flex; align-items: center; gap: 12px;
-    padding: 8px 16px 8px 8px; border-radius: 999px;
-    background: rgb(255 255 255 / 0.85); box-shadow: 0 14px 30px -16px rgb(20 26 77 / 0.35);
-    text-decoration: none; font-size: 13px; color: var(--navy);
+  /* A real (compact) Spotify player for what's on repeat */
+  .player {
+    right: 6%; bottom: 7%; width: clamp(280px, 20vw, 440px);
+    border-radius: 14px; overflow: hidden; rotate: 2deg;
+    box-shadow: 0 18px 40px -18px rgb(20 26 77 / 0.45);
+    transition: rotate 0.5s var(--ease);
   }
-  .vinyl small { display: block; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
-  .vinyl__disc {
-    width: 44px; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
-    background: repeating-radial-gradient(circle, #23233a 0 1px, #15152a 1px 3px);
-    animation: spin 6s linear infinite paused;
-  }
-  .vinyl:hover .vinyl__disc { animation-play-state: running; }
-  .vinyl__label {
-    width: 18px; aspect-ratio: 1; border-radius: 50%; background: var(--mix);
-    font-size: 6px; font-weight: 700; display: grid; place-items: center; color: #fff;
-  }
-  @keyframes spin { to { transform: rotate(360deg); } }
+  .player:hover { rotate: 0deg; }
+  .player iframe { display: block; width: 100%; height: 152px; border: 0; }
 
   @media (max-width: 1100px) {
     .c2, .c4 { display: none; }

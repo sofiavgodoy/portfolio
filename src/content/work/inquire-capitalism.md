@@ -6,7 +6,7 @@ year: "2026"
 summary: "Mapped how people search for Gainesville's business history and turned it into recommendations for titles, metadata, and navigation."
 featured: true
 order: 3
-cover: "/images/the-agency/cover.webp"
+cover: "/images/the-agency/cover-research.webp"
 lenses:
   strategist:
     - label: "Client"
