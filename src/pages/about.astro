@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Badge from '../components/Badge.astro';
 import { u } from '../lib/url';
-import { disciplines, experience, involvement, awards, offTheClock, onRepeat, cameraRoll } from '../data/site';
+import { disciplines, experience, involvement, awards, offTheClock, onRepeat, cameraRoll, ambassador } from '../data/site';
 const tilts = [-3, 2, -1.5, 3.2, -2.4, 1.2, -0.6, 2.6];
 const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
 ---
@@ -81,6 +81,20 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
     </div>
   </section>
 
+  <section class="wrap section collab">
+    <p class="eyebrow" data-reveal>Brand ambassador</p>
+    {ambassador.map((a) => (
+      <a class="collab__card" href={a.href} target="_blank" rel="noopener" data-reveal>
+        <img src={u(a.img)} alt={`${a.brand} post by Sofia`} loading="lazy" />
+        <span>
+          <strong>{a.brand}</strong>
+          <small>{a.role}</small>
+          <span class="collab__text">{a.text}</span>
+        </span>
+      </a>
+    ))}
+  </section>
+
   <section class="wrap section offclock">
     <div>
       <p class="eyebrow" data-reveal>Off the clock</p>
@@ -125,7 +139,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   }
   .pin { display: block; }
   .pin__face--logo { background: #fff; padding: 0 12px; }
-  .pin__face--logo img { width: 100%; height: auto; }
+  .pin__face--logo img { width: 100%; height: auto; max-height: 62%; object-fit: contain; }
   .pin__face--dark { background: var(--navy); }
   .pin:hover, .pin:focus-visible { rotate: 0deg; transform: translateY(-6px); }
 
@@ -163,6 +177,18 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .list li { padding: 16px 0; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
   .list__main { color: var(--navy); font-weight: 500; }
   .list__sub { color: var(--muted); font-size: 14px; }
+
+  .collab { display: grid; gap: 14px; justify-items: start; }
+  .collab__card {
+    display: grid; grid-template-columns: 110px 1fr; gap: 20px; align-items: center; max-width: 560px;
+    padding: 12px 22px 12px 12px; border-radius: var(--radius); background: var(--surface);
+    text-decoration: none; color: var(--ink); transition: translate 0.4s var(--ease), box-shadow 0.4s;
+  }
+  .collab__card:hover { translate: 0 -3px; box-shadow: 0 18px 30px -22px rgb(20 26 77 / 0.5); }
+  .collab__card img { width: 110px; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 12px; }
+  .collab__card strong { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.5rem; color: var(--navy); }
+  .collab__card small { display: block; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pink-ink); margin: 2px 0 6px; }
+  .collab__text { font-size: 14px; color: var(--muted); }
 
   .offclock { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
   .offclock h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); margin-top: 12px; }

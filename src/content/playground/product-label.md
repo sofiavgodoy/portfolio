@@ -3,7 +3,7 @@ title: "Product Label Design"
 kicker: "Pattern & packaging · Photoshop"
 kind: "Coursework"
 order: 11
-cover: "/images/product-label/01.webp"
+cover: "/images/product-label/05.webp"
 ---
 
 For this project I created my own pattern in Photoshop using the stamp tool and the pattern using offset in Photoshop.
