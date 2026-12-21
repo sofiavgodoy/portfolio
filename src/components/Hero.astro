@@ -2,10 +2,6 @@
 import { u } from '../lib/url';
 import Badge from './Badge.astro';
 import Turntable from './music/Turntable.astro';
-import IPod from './music/IPod.astro';
-
-// Music card style: 'turntable' or 'ipod'
-const music: 'turntable' | 'ipod' = 'turntable';
 import { site, onRepeat } from '../data/site';
 
 // Tilted "polaroid" cards that float around the name, linking into the work.
@@ -30,10 +26,7 @@ const cards = [
       </a>
     ))}
     <Badge class="hero__badge" size="clamp(200px, 15vw, 360px)" />
-    <div class={`deck deck--${music}`} data-deck>
-      {music === 'turntable' ? <Turntable /> : <IPod />}
-      <div class="deck__bar" hidden data-src={onRepeat.trackEmbed}></div>
-    </div>
+    <div class="deck"><Turntable /></div>
   </div>
 
   <div class="hero__content">
@@ -207,18 +200,15 @@ const cards = [
   .cards :global(.hero__badge) { left: 9%; bottom: 6%; }
   .hero__content :global(.hero__badge--mobile) { display: none; margin: 0 auto 6px; }
 
-  /* Music card: a pink turntable (or music player). Pressing play opens a small Spotify bar */
+  /* Music: a photo-real turntable that plays the song when tapped */
   .deck {
-    right: 3%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 60px), calc(100% - 200px));
-    width: clamp(300px, 21vw, 420px); rotate: 2deg;
-    transition: rotate 0.5s var(--ease), translate 0.5s var(--ease);
+    right: 4%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 40px), calc(100% - clamp(230px, 17vw, 330px)));
+    width: clamp(180px, 13vw, 270px); rotate: 3deg;
+    transition: rotate 0.5s var(--ease);
   }
   .deck:hover { rotate: 0deg; }
-  .deck.is-playing { translate: 0 -96px; z-index: 3; }
-  .deck__bar { margin-top: 8px; padding: 6px; border-radius: 16px; background: #fff; box-shadow: 0 12px 28px -16px rgb(20 26 77 / 0.35); }
-  .deck__bar :global(iframe) { display: block; width: 100%; height: 80px; border: 0; border-radius: 12px; }
   .deck :global(.eq i) { animation-play-state: paused; }
-  .deck.is-playing :global(.eq i) { animation-play-state: running; }
+  .deck :global(.is-playing .eq i) { animation-play-state: running; }
 
   :global(.eq) { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
   :global(.eq i) { width: 3px; background: var(--pink); border-radius: 2px; animation: eq 1s ease-in-out infinite alternate; }
@@ -239,26 +229,50 @@ const cards = [
 </style>
 
 <script>
-  // Record player: first tap loads the small Spotify bar; each tap toggles the spin.
+  // Turntable: drives a hidden Spotify player through Spotify's Embed iFrame API.
+  // Logged-in visitors hear the full song; everyone else gets Spotify's 30-second preview.
+  type Ctrl = { togglePlay(): void; addListener(e: string, cb: (e: any) => void): void };
+  let api: Promise<any> | null = null;
+  const loadApi = () =>
+    (api ??= new Promise((resolve) => {
+      (window as any).onSpotifyIframeApiReady = (IFrameAPI: any) => resolve(IFrameAPI);
+      const s = document.createElement('script');
+      s.src = 'https://open.spotify.com/embed/iframe-api/v1';
+      s.async = true;
+      document.head.appendChild(s);
+    }));
+
   const boot = () => {
     document.querySelectorAll<HTMLElement>('[data-deck]').forEach((deck) => {
       const btn = deck.querySelector<HTMLButtonElement>('[data-play]');
-      const bar = deck.querySelector<HTMLElement>('.deck__bar');
-      if (!btn || !bar || btn.dataset.ready) return;
-      btn.dataset.ready = '1';
-      btn.addEventListener('click', () => {
-        const on = !deck.classList.contains('is-playing');
+      const host = deck.querySelector<HTMLElement>('[data-player]');
+      if (!btn || !host || deck.dataset.ready) return;
+      deck.dataset.ready = '1';
+      let ctrl: Ctrl | null = null;
+      let pending = false;
+      const set = (on: boolean) => {
         deck.classList.toggle('is-playing', on);
         btn.setAttribute('aria-pressed', String(on));
-        if (on && !bar.firstElementChild) {
-          const f = document.createElement('iframe');
-          f.src = bar.dataset.src!;
-          f.title = btn.getAttribute('aria-label') || 'Spotify player';
-          f.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
-          f.loading = 'lazy';
-          bar.appendChild(f);
-        }
-        bar.hidden = !on;
+      };
+      const prepare = () =>
+        loadApi().then((IFrameAPI) => {
+          if (ctrl || host.dataset.made) return;
+          host.dataset.made = '1';
+          const el = document.createElement('div');
+          host.appendChild(el);
+          IFrameAPI.createController(el, { uri: deck.dataset.uri, width: 300, height: 80 }, (c: Ctrl) => {
+            ctrl = c;
+            c.addListener('playback_update', (e) => set(!e.data.isPaused));
+            if (pending) { pending = false; c.togglePlay(); }
+          });
+        });
+      // Warm up the player as soon as someone shows interest, so the tap can start sound.
+      deck.addEventListener('pointerenter', prepare, { once: true });
+      deck.addEventListener('focusin', prepare, { once: true });
+      btn.addEventListener('click', () => {
+        set(!deck.classList.contains('is-playing'));
+        if (ctrl) ctrl.togglePlay();
+        else { pending = true; prepare(); }
       });
     });
   };
