@@ -12,7 +12,11 @@ const work = defineCollection({
     disciplines: z.array(z.enum(['strategy', 'ux', 'visual'])),
     year: z.string(),
     summary: z.string(),
+    // Shorter one-liner for the work cards (defaults to summary).
+    card: z.string().optional(),
     cover: z.string(),
+    // Optional image for the homepage sneak peek strip (defaults to cover).
+    peek: z.string().optional(),
     featured: z.boolean().default(false),
     order: z.number(),
     draft: z.boolean().default(false),

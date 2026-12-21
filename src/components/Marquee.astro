@@ -3,7 +3,8 @@ import { u } from '../lib/url';
 interface Props { items: { src: string; href: string; alt: string }[] }
 const { items } = Astro.props;
 ---
-<div class="marquee" aria-label="A sneak peek of my work">
+<!-- Slow, steady scroll: about 6 seconds per picture, however many there are. -->
+<div class="marquee" aria-label="A sneak peek of my work" style={`--dur:${items.length * 6}s`}>
   <ul class="marquee__track">
     {[...items, ...items].map((it, i) => (
       <li aria-hidden={i >= items.length ? 'true' : undefined}>
@@ -22,7 +23,7 @@ const { items } = Astro.props;
   }
   .marquee__track {
     display: flex; gap: 18px; width: max-content; list-style: none; margin: 0; padding: 12px 0;
-    animation: scroll 60s linear infinite;
+    animation: scroll var(--dur, 160s) linear infinite;
   }
   .marquee:hover .marquee__track, .marquee:focus-within .marquee__track { animation-play-state: paused; }
   .marquee li:nth-child(odd) { translate: 0 10px; }

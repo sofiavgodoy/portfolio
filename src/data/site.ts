@@ -58,23 +58,25 @@ export const experience = [
   { org: 'Universal Destinations & Experiences', role: 'Digital Asset Management Intern', when: 'Summer 2026' },
   { org: 'The Agency at UF', role: 'Data Analyst, Research Department', when: '2026' },
   { org: 'Fire Neural Network', role: 'Marketing Content Development Intern', when: '2025' },
+  { org: 'Adobe', role: 'Student Ambassador', when: '' },
   { org: 'Ditto', role: 'Brand Ambassador', when: 'Spring 2026' },
+  { org: 'Princess Polly', role: 'Brand Ambassador', when: '' },
   { org: 'Handshake', role: 'AI Fellow', when: '' },
 ];
 
 // "Pin collection" on the About page. Initials show on the pin; role shows on hover/focus.
 export const involvement = [
   { pin: 'DSSD', org: 'Data Science for Sustainability', role: 'Co-founder', d: 'ux' as Discipline },
-  { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline },
+  { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline, logo: '/images/logos/gud.webp', dark: true, href: '/work/gud-social' },
   { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Grace Hopper, Chicago', d: 'visual' as Discipline, logo: '/images/logos/wicse.webp', href: '/work/wicse-merch' },
   { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip', d: 'strategy' as Discipline, logo: '/images/logos/ama.webp', dark: true },
   { pin: 'NHS', org: 'National Honor Society', role: 'Math & reading tutor', d: 'strategy' as Discipline },
 ];
 
 export const awards = [
-  { title: "1st Place, Children's Book", where: 'FIU' },
-  { title: 'Runner-up, Best Design', where: 'UF Design-A-thon (Bloom)' },
-  { title: 'Runner-up team', where: 'NCDMC, Nashville' },
+  { title: "1st Place, Children's Book", where: 'FIU', img: '/images/childrens-book/01.webp', href: '/playground/childrens-book' },
+  { title: 'Runner-up, Best Design', where: 'UF Design-A-thon (Bloom)', img: '/images/bloom/13.webp', href: '/work/bloom' },
+  { title: 'Runner-up team', where: 'NCDMC, Nashville', img: '/images/about/ncdmc.webp' },
   { title: 'Class winner, digital marketing case study', where: 'Cordelia Biosciences' },
 ];
 
@@ -83,7 +85,6 @@ export const awards = [
 export const cameraRoll: { src: string; caption: string }[] = [
   { src: '/images/camera-roll/01.webp', caption: 'Grace Hopper Celebration 2025' },
   { src: '/images/camera-roll/02.webp', caption: 'GHC 2025' },
-  { src: '/images/camera-roll/03.webp', caption: 'Runner-up team, NCDMC' },
   { src: '/images/camera-roll/04.webp', caption: 'Microsoft' },
   { src: '/images/camera-roll/05.webp', caption: 'IAAPA Expo' },
   { src: '/images/camera-roll/06.webp', caption: 'Adobe portfolio workshop' },
@@ -94,13 +95,18 @@ export const cameraRoll: { src: string; caption: string }[] = [
   { src: '/images/camera-roll/11.webp', caption: '' },
   { src: '/images/camera-roll/12.webp', caption: '' },
   { src: '/images/camera-roll/13.webp', caption: '' },
-  { src: '/images/camera-roll/14.webp', caption: 'The Met, NYC' },
-  { src: '/images/camera-roll/15.webp', caption: 'Brooklyn Bridge' },
-  { src: '/images/camera-roll/16.webp', caption: '' },
-  { src: '/images/camera-roll/17.webp', caption: '' },
-  { src: '/images/camera-roll/18.webp', caption: '' },
-  { src: '/images/camera-roll/19.webp', caption: '' },
-  { src: '/images/camera-roll/20.webp', caption: '' },
+];
+
+// Smaller brand ambassador roles, shown on the About page.
+// TODO(Sofia): fill in what you did for each one.
+export const ambassador = [
+  {
+    brand: 'Princess Polly',
+    role: 'Brand Ambassador',
+    text: 'More about this partnership coming soon.',
+    img: '/images/princess-polly/01.webp',
+    href: 'https://www.instagram.com/sofiavgodoy/',
+  },
 ];
 
 export const offTheClock = ['Junk journaling', 'Art', 'Movies', 'Gaming', 'Thrifting'];

@@ -4,6 +4,7 @@ kicker: "Website redesign · Product design, UX/UI & brand"
 disciplines: ["ux", "visual"]
 year: "2025"
 summary: "Redesigned FNN's website after a rebrand so it speaks to utility companies as well as wildfire agencies — researched, tested with 25 people, and shipped live in two months."
+card: "Tested with 25 people and live in two months."
 featured: true
 order: 1
 cover: "/images/fnn/cover.webp"

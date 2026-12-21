@@ -63,3 +63,23 @@ cover: "/images/photography/01.webp"
 ![](/images/photography/27.webp)
 
 </div>
+
+### New York
+
+<div class="gallery">
+
+![New York](/images/new-york/01.webp)
+
+![New York](/images/new-york/02.webp)
+
+![New York](/images/new-york/03.webp)
+
+![New York](/images/new-york/04.webp)
+
+![New York](/images/new-york/05.webp)
+
+![New York](/images/new-york/06.webp)
+
+![New York](/images/new-york/07.webp)
+
+</div>

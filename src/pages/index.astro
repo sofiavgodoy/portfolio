@@ -13,7 +13,7 @@ const featured = work.filter((p) => p.data.featured);
 const play = (await getCollection('playground', (p) => !p.data.draft)).sort((a, b) => a.data.order - b.data.order);
 
 const peek = [
-  ...work.map((p) => ({ src: p.data.cover, href: `/work/${p.id}`, alt: p.data.title })),
+  ...work.map((p) => ({ src: p.data.peek ?? p.data.cover, href: `/work/${p.id}`, alt: p.data.title })),
   ...play.map((p) => ({ src: p.data.cover, href: `/playground/${p.id}`, alt: p.data.title })),
 ];
 ---

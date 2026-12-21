@@ -4,6 +4,7 @@ kicker: "Brandstorm 2026 · Social listening & accessibility research"
 disciplines: ["strategy", "ux"]
 year: "2026"
 summary: "“Luxury Without Barriers”: a fragrance concept with Braille, tactile identifiers, and audio storytelling so visually impaired consumers can choose and use fragrance on their own."
+card: "An accessible fragrance concept for visually impaired consumers."
 featured: false
 order: 3.5
 cover: "/images/loreal/cover.webp"
