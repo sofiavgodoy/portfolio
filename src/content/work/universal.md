@@ -69,7 +69,7 @@ I was also responsible, with my team, to respond to various asset requests from 
 
 ### My team
 
-I worked alongside Kelsey Morris and my intern partner Athena Alonso, pictured with me outside Universal Orlando. Together we handled asset requests, audits, and uploads, and Athena and I also contributed ideas about intake and metadata practices.
+I worked alongside Kelsey Morris, Senior Digital Asset Librarian for UDX Global Marketing, and my intern partner Athena Alonso, both pictured with me outside Universal Orlando. Together we handled asset requests, audits, and uploads, and Athena and I also contributed ideas about intake and metadata practices.
 
 ### Asset Uploads and Metadata Auditing
 
