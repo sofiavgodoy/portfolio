@@ -74,9 +74,9 @@ export const involvement = [
 ];
 
 export const awards = [
-  { title: "1st Place, Children's Book", where: 'FIU' },
-  { title: 'Runner-up, Best Design', where: 'UF Design-A-thon (Bloom)' },
-  { title: 'Runner-up team', where: 'NCDMC, Nashville' },
+  { title: "1st Place, Children's Book", where: 'FIU', img: '/images/childrens-book/01.webp', href: '/playground/childrens-book' },
+  { title: 'Runner-up, Best Design', where: 'UF Design-A-thon (Bloom)', img: '/images/bloom/13.webp', href: '/work/bloom' },
+  { title: 'Runner-up team', where: 'NCDMC, Nashville', img: '/images/about/ncdmc.webp' },
   { title: 'Class winner, digital marketing case study', where: 'Cordelia Biosciences' },
 ];
 
@@ -85,7 +85,6 @@ export const awards = [
 export const cameraRoll: { src: string; caption: string }[] = [
   { src: '/images/camera-roll/01.webp', caption: 'Grace Hopper Celebration 2025' },
   { src: '/images/camera-roll/02.webp', caption: 'GHC 2025' },
-  { src: '/images/camera-roll/03.webp', caption: 'Runner-up team, NCDMC' },
   { src: '/images/camera-roll/04.webp', caption: 'Microsoft' },
   { src: '/images/camera-roll/05.webp', caption: 'IAAPA Expo' },
   { src: '/images/camera-roll/06.webp', caption: 'Adobe portfolio workshop' },
@@ -96,13 +95,6 @@ export const cameraRoll: { src: string; caption: string }[] = [
   { src: '/images/camera-roll/11.webp', caption: '' },
   { src: '/images/camera-roll/12.webp', caption: '' },
   { src: '/images/camera-roll/13.webp', caption: '' },
-  { src: '/images/camera-roll/14.webp', caption: 'The Met, NYC' },
-  { src: '/images/camera-roll/15.webp', caption: 'Brooklyn Bridge' },
-  { src: '/images/camera-roll/16.webp', caption: '' },
-  { src: '/images/camera-roll/17.webp', caption: '' },
-  { src: '/images/camera-roll/18.webp', caption: '' },
-  { src: '/images/camera-roll/19.webp', caption: '' },
-  { src: '/images/camera-roll/20.webp', caption: '' },
 ];
 
 // Smaller brand ambassador roles, shown on the About page.

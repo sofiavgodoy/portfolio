@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import Badge from '../components/Badge.astro';
 import { u } from '../lib/url';
 import { disciplines, experience, involvement, awards, offTheClock, onRepeat, cameraRoll, ambassador } from '../data/site';
 const tilts = [-3, 2, -1.5, 3.2, -2.4, 1.2, -0.6, 2.6];
@@ -8,9 +7,11 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
 ---
 <Base title="About" description="About Sofia Godoy: marketing and digital arts student at the University of Florida.">
   <section class="wrap about">
-    <div class="about__photo" data-reveal>
-      <Badge size={300} />
-    </div>
+    <figure class="about__photo" data-reveal>
+      <span class="about__tape" aria-hidden="true"></span>
+      <img src={u('/images/new-york/03.webp')} alt="Sofia in Central Park in the fall" width="900" height="1200" />
+      <figcaption>New York</figcaption>
+    </figure>
     <div class="about__text">
       <p class="eyebrow" data-reveal>About me</p>
       <h1 data-reveal>Hi, I’m Sofia!</h1>
@@ -40,6 +41,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
             </button>
           )}
           <span class="pin__tip" id={`pin-${i}`} role="tooltip"><strong>{p.org}</strong>{p.role}</span>
+          <span class="pin__role">{p.role.split(' · ')[0]}</span>
         </li>
       ))}
     </ul>
@@ -75,7 +77,10 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
       <p class="eyebrow" data-reveal>Awards</p>
       <ul class="list">
         {awards.map((a) => (
-          <li data-reveal><span class="list__main">{a.title}</span><span class="list__sub">{a.where}</span></li>
+          <li data-reveal class:list={{ 'list--img': a.img }}>
+            {a.img && (a.href ? <a href={u(a.href)} class="award__img"><img src={u(a.img)} alt="" loading="lazy" /></a> : <span class="award__img"><img src={u(a.img)} alt="" loading="lazy" data-zoom /></span>)}
+            <span><span class="list__main">{a.title}</span><span class="list__sub">{a.where}</span></span>
+          </li>
         ))}
       </ul>
     </div>
@@ -118,7 +123,10 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
     display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 80px);
     align-items: center; padding-top: clamp(48px, 8vw, 100px);
   }
-  .about__photo { display: grid; place-items: center; }
+  .about__photo { position: relative; margin: 0 auto; width: min(100%, 360px); padding: 12px 12px 0; background: #fff; border-radius: 4px; rotate: -2.5deg; box-shadow: 0 30px 50px -30px rgb(20 26 77 / 0.5), 0 0 0 1px var(--line); }
+  .about__photo img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+  .about__photo figcaption { font-family: var(--hand); font-size: 26px; text-align: center; color: var(--navy); padding: 8px 0 12px; }
+  .about__tape { position: absolute; top: -14px; left: 50%; width: 96px; height: 28px; translate: -50% 0; rotate: 4deg; background: color-mix(in srgb, var(--pink) 55%, transparent); z-index: 1; }
   .about h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); margin: 12px 0 20px; }
   .about__text p:not(.eyebrow) { margin: 0 0 14px; }
 
@@ -176,7 +184,13 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .list { list-style: none; padding: 0; margin: 14px 0 0; }
   .list li { padding: 16px 0; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
   .list__main { color: var(--navy); font-weight: 500; }
-  .list__sub { color: var(--muted); font-size: 14px; }
+  .list__sub { color: var(--muted); font-size: 14px; display: block; }
+  .list li.list--img { grid-template-columns: 96px 1fr; align-items: center; gap: 16px; }
+  .award__img { display: block; border-radius: 10px; overflow: hidden; }
+  .award__img img { display: block; width: 96px; aspect-ratio: 4 / 3; object-fit: cover; transition: scale 0.4s var(--ease); }
+  .award__img:hover img { scale: 1.06; }
+  .pins li { display: grid; justify-items: center; gap: 10px; }
+  .pin__role { max-width: 130px; font-size: 12.5px; line-height: 1.3; text-align: center; color: var(--muted); }
 
   .collab { display: grid; gap: 14px; justify-items: start; }
   .collab__card {
