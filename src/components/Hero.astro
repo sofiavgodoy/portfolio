@@ -34,7 +34,6 @@ const cards = [
   </div>
 
   <div class="hero__content">
-    <Badge class="hero__badge--mobile" size={170} />
     <svg class="arc" viewBox="0 0 300 60" aria-hidden="true">
       <path id="arc" d="M20,52 Q150,8 280,52" fill="none" />
       <text><textPath href="#arc" startOffset="50%" text-anchor="middle">Welcome to my world</textPath></text>
@@ -60,14 +59,14 @@ const cards = [
           <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5" /></filter>
         </defs>
         <g transform="rotate(-9 300 150)">
-          <path class="ring ring--back" pathLength="1" d="M-10 150 A310 46 0 0 1 610 150" />
+          <path class="ring ring--back" pathLength="1" d="M-10 130 A310 42 0 0 1 610 130" />
           <circle cx="300" cy="150" r="250" fill="url(#halo)" />
           <circle class="globe" cx="300" cy="150" r="168" fill="url(#globe)" filter="url(#soft)" />
-          <path class="ring ring--front" pathLength="1" d="M610 150 A310 46 0 0 1 -10 150" />
+          <path class="ring ring--front" pathLength="1" d="M610 130 A310 42 0 0 1 -10 130" />
         </g>
-        <path id="smile" d="M145 236 A270 270 0 0 0 455 236" fill="none" />
-        <text class="smile"><textPath href="#smile" startOffset="50%" text-anchor="middle">{site.role}</textPath></text>
       </svg>
+      <a href={u('/playground/digital-art')} class="mini mini--l" tabindex="-1" aria-hidden="true"><img src={u('/images/digital-art/cutout.webp')} alt="" /></a>
+      <a href={u('/work/bloom')} class="mini mini--r" tabindex="-1" aria-hidden="true"><img src={u('/images/bloom/cutout.webp')} alt="" /></a>
       <span>{site.name}</span>
     </h1>
     <p class="hero__role">{site.role}</p>
@@ -79,6 +78,7 @@ const cards = [
       </a>
       <a href={u('/about')} class="btn btn--ghost">About me</a>
     </div>
+    <Badge class="hero__badge--mobile" size={150} />
   </div>
 </section>
 
@@ -153,17 +153,17 @@ const cards = [
 
   /* ---- Center ---- */
   .hero__content { text-align: center; position: relative; z-index: 2; }
-  .arc { width: 230px; margin: 0 auto -6px; overflow: visible; }
+  .arc { width: 230px; margin: 0 auto 14px; overflow: visible; }
   .arc text { font-family: var(--sans); font-size: 17px; fill: var(--ink); }
   h1 { font-size: clamp(3.2rem, 8.6vw, 11rem); line-height: 1; padding-inline: 0.05em; position: relative; }
   h1 span { position: relative; }
 
   /* A faded planet behind the name; the ring is the old brush swash */
   .saturn { position: absolute; left: 50%; top: 62%; width: 112%; translate: -50% -50%; overflow: visible; z-index: -1; pointer-events: none; }
-  .smile { display: none; font-family: var(--sans); font-size: 16px; letter-spacing: 0.01em; fill: var(--ink); }
-  .is-curved .smile { display: inline; }
-  .is-curved .hero__role { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .is-curved .hero__cta { margin-top: clamp(110px, 10vw, 260px); }
+  .mini { display: none; position: absolute; z-index: 1; }
+  .mini img { width: 100%; display: block; filter: drop-shadow(0 6px 8px rgb(20 26 77 / 0.22)); }
+  .mini--l { width: 11vw; left: 3%; top: -108%; rotate: -10deg; }
+  .mini--r { width: 16vw; right: 3%; top: -96%; rotate: 8deg; }
   .globe { opacity: 0.8; animation: globe 9s ease-in-out infinite alternate; transform-origin: 300px 150px; }
   @keyframes globe { from { scale: 0.98; } to { scale: 1.02; } }
   .ring {
@@ -246,7 +246,8 @@ const cards = [
   }
   @media (max-width: 860px) {
     .cards { display: none; }
-    .hero__content :global(.hero__badge--mobile) { display: block; }
+    .hero__content :global(.hero__badge--mobile) { display: block; margin: 44px auto 0; }
+    .mini { display: block; }
     .hero { min-height: auto; padding-top: 48px; }
     .aurora { opacity: 0.45; filter: blur(40px); }
   }
