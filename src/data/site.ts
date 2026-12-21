@@ -46,6 +46,7 @@ export const skills: { label: string; d: Discipline }[] = [
 ];
 
 export const workedWith = [
+  'UF College of Medicine Office of Research',
   'Universal Destinations & Experiences',
   'Fire Neural Network',
   'The Agency at UF',
@@ -55,6 +56,7 @@ export const workedWith = [
 ];
 
 export const experience = [
+  { org: 'UF College of Medicine Office of Research', role: 'UX/UI Designer (part-time)', when: 'Oct 2026 – present' },
   { org: 'Universal Destinations & Experiences', role: 'Digital Asset Management Intern', when: 'Summer 2026' },
   { org: 'The Agency at UF', role: 'Data Analyst, Research Department', when: '2026' },
   { org: 'Fire Neural Network', role: 'Marketing Content Development Intern', when: '2025' },
