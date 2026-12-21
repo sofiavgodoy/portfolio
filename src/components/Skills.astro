@@ -1,6 +1,5 @@
 ---
 import { skills, disciplines, type Discipline } from '../data/site';
-import { u } from '../lib/url';
 // Each discipline gets its own orbit around the SG planet.
 // Inner to outer: visual, strategy, research. Radii are % of the stage.
 const rings: { d: Discipline; r: number; t: number; start: number; dir: string }[] = [
@@ -49,7 +48,19 @@ const stars = Array.from({ length: 26 }, (_, i) => {
           </ul>
         );
       })}
-      <div class="sun"><img src={u('/logo/sg-logo.svg')} alt="" /></div>
+      <div class="sun" aria-hidden="true">
+        <svg viewBox="-50 -50 100 100">
+          <defs>
+            <radialGradient id="star-fill" cx="40%" cy="35%" r="70%">
+              <stop offset="0" stop-color="#fff" />
+              <stop offset=".45" stop-color="#ffd9ec" />
+              <stop offset="1" stop-color="#c9b6ff" />
+            </radialGradient>
+          </defs>
+          <path class="sun__rays" d="M0-48 4-4 48 0 4 4 0 48-4 4-48 0-4-4Z" />
+          <path d="M0-40C3-12 12-3 40 0 12 3 3 12 0 40-3 12-12 3-40 0-12-3-3-12 0-40Z" fill="url(#star-fill)" />
+        </svg>
+      </div>
     </div>
   </div>
 </section>
@@ -77,12 +88,14 @@ const stars = Array.from({ length: 26 }, (_, i) => {
   }
   @keyframes twinkle { to { opacity: 0.1; } }
   .sun {
-    position: absolute; left: 50%; top: 50%; width: 22%; aspect-ratio: 1; translate: -50% -50%;
-    border-radius: 50%; display: grid; place-items: center;
-    background: radial-gradient(circle at 35% 30%, #fff, color-mix(in srgb, var(--pink) 25%, #fff) 60%, color-mix(in srgb, var(--lilac) 35%, #fff));
-    box-shadow: 0 18px 40px -18px rgb(106 69 214 / 0.45), 0 0 0 10px rgb(255 255 255 / 0.5);
+    position: absolute; left: 50%; top: 50%; width: 24%; aspect-ratio: 1; translate: -50% -50%;
+    display: grid; place-items: center; border-radius: 50%;
+    background: radial-gradient(closest-side, rgb(255 255 255 / 0.95), color-mix(in srgb, var(--pink) 28%, transparent) 45%, color-mix(in srgb, var(--lilac) 18%, transparent) 70%, transparent);
+    animation: glow 5s ease-in-out infinite alternate;
   }
-  .sun img { width: 70%; height: auto; }
+  .sun svg { width: 78%; height: auto; overflow: visible; filter: drop-shadow(0 0 10px rgb(242 123 176 / 0.45)) drop-shadow(0 0 22px rgb(184 161 255 / 0.4)); }
+  .sun__rays { fill: #fff; opacity: 0.7; transform: rotate(45deg) scale(0.62); }
+  @keyframes glow { to { scale: 1.06; filter: brightness(1.05); } }
 
   .ring {
     list-style: none; margin: 0; padding: 0;
@@ -116,7 +129,7 @@ const stars = Array.from({ length: 26 }, (_, i) => {
   @keyframes float { to { transform: translateY(-5px); } }
 
   @media (prefers-reduced-motion: reduce) {
-    .ring::before, .comet, .moon, .star { animation: none; }
+    .ring::before, .comet, .moon, .star, .sun { animation: none; }
   }
 
   /* Small screens: the orbit becomes three labelled bands */

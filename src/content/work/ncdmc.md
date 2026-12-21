@@ -8,6 +8,7 @@ card: "Team National Runner-Up out of 52 teams, plus two more awards."
 role: "Competitor"
 org: "Warrington NCDMC team"
 featured: false
+listed: false
 order: 3.6
 cover: "/images/ncdmc/cover.webp"
 lenses:

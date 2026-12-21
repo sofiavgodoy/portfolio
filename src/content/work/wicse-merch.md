@@ -10,7 +10,7 @@ org: "UF Women in Computer Science & Engineering"
 logo: "/images/logos/wicse.webp"
 when: "2026–27"
 featured: true
-order: 2.5
+order: 3.1
 cover: "/images/wicse-merch/cover.webp"
 lenses:
   strategist:

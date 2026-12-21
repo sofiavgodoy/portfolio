@@ -25,6 +25,8 @@ const work = defineCollection({
     featured: z.boolean().default(false),
     order: z.number(),
     draft: z.boolean().default(false),
+    // false keeps the page live (linked from About) but leaves it off the work grids.
+    listed: z.boolean().default(true),
     lenses: z
       .object({ strategist: z.array(lensItem), designer: z.array(lensItem) })
       .optional(),

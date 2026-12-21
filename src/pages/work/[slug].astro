@@ -5,8 +5,10 @@ import CaseStudy from '../../components/CaseStudy.astro';
 
 export async function getStaticPaths() {
   const work = (await getCollection('work', (p) => !p.data.draft)).sort((a, b) => a.data.order - b.data.order);
-  return work.map((entry, i) => {
-    const n = work[(i + 1) % work.length];
+  const listed = work.filter((p) => p.data.listed);
+  return work.map((entry) => {
+    // Next up walks the listed projects; an unlisted page points to the one after its spot.
+    const n = listed.find((p) => p.data.order > entry.data.order) ?? listed[0];
     return { params: { slug: entry.id }, props: { entry, next: { href: `/work/${n.id}`, title: n.data.title, cover: n.data.cover } } };
   });
 }

@@ -11,7 +11,8 @@ logo: "/images/logos/li/uf-research.webp"
 when: "Oct 2026 – present"
 featured: true
 order: 1.5
-cover: "/images/uf-research/cover.webp"
+cover: "/images/uf-research/card.webp"
+peek: "/images/uf-research/cover.webp"
 lenses:
   strategist:
     - label: "The role"
