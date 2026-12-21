@@ -5,17 +5,21 @@ disciplines: ["visual", "strategy"]
 year: "2025"
 summary: "Templates, collab posts, and analytics-driven content for UF's user design club."
 card: "126K Instagram views in a month for UF's design club."
+role: "Social Media Director"
+org: "Gator User Design"
+logo: "/images/logos/li/gud.webp"
+when: "Aug 2025 – Jan 2026"
 featured: false
 order: 7
 cover: "/images/social-media/cover.webp"
 lenses:
   strategist:
     - label: "Role"
-      text: "Social Media Director for UF's UX/UI club for one semester."
+      text: "Social Media Director for Gator User Design, UF's UX/UI club, from August 2025 to January 2026."
     - label: "Growth"
       text: "Used Instagram and LinkedIn analytics, keywords for SEO, and grids for GEO to improve outreach."
     - label: "Results"
-      text: "In one month (Aug 28 to Sep 26, 2025) the Instagram got about 126K views and reached 9,378 accounts, up 376%. LinkedIn page traffic grew 114% over the same period."
+      text: "In one month (Aug 28 to Sep 26, 2025) the Instagram got about 126K views and reached 9,378 accounts, up 376%. LinkedIn page traffic grew 114% over the same period. On average, engagement grew 165% per month."
     - label: "Partnerships"
       text: "Collaboration posts with other UF organizations for events."
   designer:

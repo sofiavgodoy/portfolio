@@ -5,6 +5,10 @@ disciplines: ["strategy"]
 year: "2026"
 summary: "Audience research and brand strategy to bring Gen Z moviegoers and emerging filmmakers to a coastal film festival."
 card: "Brand strategy to bring Gen Z to a coastal film festival."
+role: "Data Analyst"
+org: "The Agency at UF"
+logo: "/images/logos/li/agency.webp"
+when: "2026"
 featured: true
 order: 4
 cover: "/images/vero-beach-film-festival/cover.webp"

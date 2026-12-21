@@ -5,6 +5,10 @@ disciplines: ["visual", "strategy"]
 year: "2026"
 summary: "Designed WiCSE's 2026–27 club t-shirt from first sketch to final print, helped make matching phone charms, and launched it all with a photoshoot and Instagram rollout."
 card: "Club t-shirt and phone charms, from first sketch to launch."
+role: "Merch Chair"
+org: "UF Women in Computer Science & Engineering"
+logo: "/images/logos/wicse.webp"
+when: "2026–27"
 featured: true
 order: 2.5
 cover: "/images/wicse-merch/cover.webp"

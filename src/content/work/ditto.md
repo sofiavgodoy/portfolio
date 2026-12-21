@@ -1,10 +1,14 @@
 ---
 title: "Ditto"
-kicker: "Brand Ambassador · Short-form video"
+kicker: "Campus Growth Creator · Short-form video"
 disciplines: ["strategy", "visual"]
 year: "2026"
 summary: "About 20 TikToks introducing the Ditto app to college students, in my own voice."
 card: "About 20 TikToks, around 1,000 views each."
+role: "Campus Growth Creator"
+org: "Ditto"
+logo: "/images/logos/li/ditto.webp"
+when: "Jan – Jul 2026"
 featured: true
 order: 6
 cover: "/images/ditto/cover.webp"

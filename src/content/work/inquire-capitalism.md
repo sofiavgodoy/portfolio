@@ -5,6 +5,10 @@ disciplines: ["strategy", "ux"]
 year: "2026"
 summary: "Mapped how people search for Gainesville's business history and turned it into recommendations for titles, metadata, and navigation."
 card: "Search research and content recommendations for a local history site."
+role: "Data Analyst"
+org: "The Agency at UF"
+logo: "/images/logos/li/agency.webp"
+when: "2026"
 featured: true
 order: 3
 cover: "/images/the-agency/cover.webp"

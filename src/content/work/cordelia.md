@@ -5,6 +5,8 @@ disciplines: ["strategy", "visual"]
 year: "2026"
 summary: "A first-year social media strategy for a UF-born biotech startup, built by a team of six. Our plan to make “Blue Chemistry” understandable won the class."
 card: "Social media strategy for a UF biotech startup. Class winner."
+role: "Strategy Team Member"
+org: "Class consulting team"
 featured: false
 order: 3.7
 cover: "/images/cordelia/cover.webp"

@@ -5,14 +5,17 @@ const is = (p: string) => (p === '/' ? path === '/' : path.startsWith(p));
 ---
 <header class="nav">
   <nav class="nav__inner" aria-label="Main">
-    <a href={u('/work')} class:list={['nav__link', { active: is('/work') }]}>Work</a>
-    <a href={u('/about')} class:list={['nav__link', { active: is('/about') }]}>About</a>
+    <div class="nav__side nav__side--l">
+      <a href={u('/work')} class:list={['nav__link', { active: is('/work') }]}>Work</a>
+      <a href={u('/about')} class:list={['nav__link', { active: is('/about') }]}>About</a>
+    </div>
     <a href={u('/')} class="nav__name" aria-label="Sofia Godoy, home">
       <img class="nav__logo" src={u('/logo/sg-logo.svg')} alt="" width="66" height="42" />
     </a>
-    <a href={u('/playground')} class:list={['nav__link', { active: is('/playground') }]}>Playground</a>
-    <a href="#contact" class="nav__link">Contact</a>
-    <a href={u('/resume/Sofia_Godoy_Resume.pdf')} class="nav__link nav__link--resume" target="_blank" rel="noopener">Resume</a>
+    <div class="nav__side nav__side--r">
+      <a href={u('/playground')} class:list={['nav__link', { active: is('/playground') }]}>Playground</a>
+      <a href={u('/contact')} class:list={['nav__link', 'nav__link--contact', { active: is('/contact') }]}>Contact</a>
+    </div>
   </nav>
 </header>
 
@@ -27,10 +30,14 @@ const is = (p: string) => (p === '/' ? path === '/' : path.startsWith(p));
     transition: border-color 0.3s;
   }
   :global(html.scrolled) .nav { border-bottom-color: var(--line); }
+  /* Logo sits dead center; the two link groups mirror each other around it */
   .nav__inner {
-    display: flex; align-items: center; justify-content: center;
-    gap: clamp(14px, 3.5vw, 36px);
+    display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+    gap: clamp(14px, 3.5vw, 36px); max-width: 640px; margin-inline: auto;
   }
+  .nav__side { display: flex; gap: clamp(14px, 3.5vw, 36px); }
+  .nav__side--l { justify-content: flex-end; }
+  .nav__side--r { justify-content: flex-start; }
   .nav__link {
     font-size: 14px; color: var(--muted); text-decoration: none;
     position: relative; padding: 4px 0;
@@ -51,12 +58,11 @@ const is = (p: string) => (p === '/' ? path === '/' : path.startsWith(p));
   .nav__name:hover .nav__logo { rotate: -12deg; scale: 1.08; }
   @media (max-width: 560px) {
     .nav__inner { gap: 14px; }
-    .nav__name { order: -1; font-size: 18px; margin-right: auto; }
-    .nav__inner { justify-content: flex-end; }
+    .nav__side { gap: 14px; }
     .nav__link { font-size: 13px; }
     .nav__logo { height: 34px; }
   }
   @media (max-width: 380px) {
-    .nav__link[href='#contact'] { display: none; }
+    .nav__inner, .nav__side { gap: 10px; }
   }
 </style>

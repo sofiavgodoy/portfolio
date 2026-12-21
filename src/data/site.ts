@@ -2,6 +2,9 @@
 // Leave a value as '' to hide it from the site.
 
 export const site = {
+  // Work cards: 'role' puts the job title big; 'project' puts the project name big.
+  // Preview the other one on any page with ?cards=role or ?cards=project.
+  cards: 'project' as 'role' | 'project',
   name: 'Sofia Godoy',
   role: 'Research-driven marketer & UX/UI designer',
   school: 'University of Florida · Marketing + Digital Arts & Sciences · Graduating August 2027',
@@ -73,11 +76,11 @@ export const experience = [
   { org: 'UF College of Medicine Office of Research', role: 'UX/UI Designer (part-time)', when: 'Oct 2026 – present' },
   { org: 'Universal Destinations & Experiences', role: 'Digital Asset Librarian Intern', when: 'Jun – Aug 2026' },
   { org: 'The Agency at UF', role: 'Data Analyst, Research Department', when: 'Jan 2026 – present' },
-  { org: 'Fire Neural Network · UF Innovate', role: 'Marketing and Design Intern', when: 'Oct 2024 – Jun 2026' },
-  { org: 'Adobe', role: 'Student Ambassador · incoming Vice President', when: '' },
-  { org: 'Ditto', role: 'Brand Ambassador', when: 'Spring 2026' },
+  { org: 'Fire Neural Network · UF Innovate', role: 'Marketing and Design Intern (earlier Content Development Intern)', when: 'Sep 2024 – Jun 2026' },
+  { org: 'Adobe', role: 'Student Ambassador · incoming Vice President', when: 'Oct 2026 – present' },
+  { org: 'Ditto', role: 'Campus Growth Creator', when: 'Jan – Jul 2026' },
   { org: 'Princess Polly', role: 'Student Ambassador', when: '' },
-  { org: 'Handshake', role: 'AI Fellow · AI model training projects', when: '' },
+  { org: 'Handshake', role: 'AI Fellow · Project Spectra', when: 'Oct 2025 – Feb 2026' },
   { org: 'Independent resale shops · Depop & eBay', role: 'E-Commerce Seller', when: 'May 2020 – present' },
 ];
 
@@ -93,7 +96,7 @@ export const involvement = [
 export const awards = [
   { title: "1st Place, Children's Book", where: 'FIU', img: '/images/childrens-book/01.webp', href: '/playground/childrens-book' },
   { title: 'Runner-up, Best Design', where: 'UF Design-A-thon (Bloom)', img: '/images/bloom/13.webp', href: '/work/bloom' },
-  { title: 'National Runner-Up, NCDMC 2026', where: 'National Collegiate Digital Marketing Competition, Nashville', img: '/images/about/ncdmc.webp' },
+  { title: 'Team National Runner-Up, NCDMC 2026', where: 'National Collegiate Digital Marketing Championship · 2nd of 52 teams', img: '/images/about/ncdmc.webp', href: '/work/ncdmc' },
   { title: 'Class winner, social media strategy', where: 'Cordelia Biosciences', img: '/images/cordelia/team-photo.webp', href: '/work/cordelia' },
 ];
 

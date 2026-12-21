@@ -127,7 +127,15 @@ function tiktok() {
   document.body.appendChild(s);
 }
 
+// Work cards: ?cards=role or ?cards=project previews the other card layout.
+function cardStyle() {
+  const v = new URLSearchParams(location.search).get('cards');
+  if (v !== 'role' && v !== 'project') return;
+  document.querySelectorAll<HTMLElement>('[data-cards]').forEach((el) => (el.dataset.cards = v));
+}
+
 export function initMotion() {
+  cardStyle();
   tiktok();
   reveal();
   navShadow();

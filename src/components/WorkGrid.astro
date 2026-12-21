@@ -1,12 +1,12 @@
 ---
 import ProjectCard from './ProjectCard.astro';
-import { disciplines, type Discipline } from '../data/site';
+import { site, disciplines, type Discipline } from '../data/site';
 import type { CollectionEntry } from 'astro:content';
 interface Props { items: CollectionEntry<'work'>[]; syncUrl?: boolean }
 const { items, syncUrl = false } = Astro.props;
 const keys = Object.keys(disciplines) as Discipline[];
 ---
-<div class="wg" data-filter-root data-filter-url={syncUrl ? '' : undefined} data-active="all">
+<div class="wg" data-cards={site.cards} data-filter-root data-filter-url={syncUrl ? '' : undefined} data-active="all">
   <div class="wg__filters" role="group" aria-label="Filter projects by discipline">
     <button type="button" class="fchip" data-filter="all" aria-pressed="true" style="--c: var(--mix)">
       <span class="dot"></span>All
@@ -25,6 +25,10 @@ const keys = Object.keys(disciplines) as Discipline[];
         kicker={p.data.kicker.split(' · ')[0]}
         summary={p.data.card ?? p.data.summary}
         cover={p.data.cover}
+        role={p.data.role}
+        org={p.data.org}
+        logo={p.data.logo}
+        when={p.data.when}
         list={p.data.disciplines}
         delay={(i % 2) * 0.08}
       />

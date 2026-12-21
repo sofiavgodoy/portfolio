@@ -5,6 +5,9 @@ disciplines: ["strategy"]
 year: "2023"
 summary: "Two resale shops grown to 1,000+ followers through product photography, pricing, and audience targeting."
 card: "Two resale shops grown to 1,000+ followers."
+role: "E-Commerce Seller"
+org: "Depop & eBay resale shops"
+when: "May 2020 – present"
 featured: false
 order: 8
 cover: "/images/online-businesses/cover.webp"

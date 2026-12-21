@@ -14,6 +14,11 @@ const work = defineCollection({
     summary: z.string(),
     // Shorter one-liner for the work cards (defaults to summary).
     card: z.string().optional(),
+    // Role card details (from LinkedIn): job title, organization, logo, dates.
+    role: z.string().optional(),
+    org: z.string().optional(),
+    logo: z.string().optional(),
+    when: z.string().optional(),
     cover: z.string(),
     // Optional image for the homepage sneak peek strip (defaults to cover).
     peek: z.string().optional(),

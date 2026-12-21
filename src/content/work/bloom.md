@@ -5,6 +5,8 @@ disciplines: ["ux", "visual"]
 year: "2025"
 summary: "A 24-hour prototype that connects students with cleanups, climate events, and civic action — runner-up for Best Design."
 card: "24-hour prototype for campus civic action. Runner-up, Best Design."
+role: "Designer"
+org: "UF Design-A-thon"
 featured: true
 order: 5
 cover: "/images/bloom/cover.webp"
