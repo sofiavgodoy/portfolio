@@ -60,16 +60,16 @@ const cards = [
 
     <div class="mix" role="group" aria-label="What I do">
       <a href={u('/work?filter=strategy')} class="chip" data-pull="pink" style="--c: var(--pink)">
-        Strategy
+        <span class="dot"></span>Strategy
       </a>
       <span class="mix__op" aria-hidden="true">+</span>
       <a href={u('/work?filter=ux')} class="chip" data-pull="blue" style="--c: var(--blue)">
-        Design
+        <span class="dot"></span>Design
       </a>
       <span class="mix__result">
         <span class="mix__op" aria-hidden="true">=</span>
         <a href={u('/work')} class="chip chip--mix" data-pull="lilac">
-          the full picture
+          <span class="dot"></span>the full picture
         </a>
       </span>
     </div>
@@ -142,21 +142,15 @@ const cards = [
   .mix__op { color: var(--muted); font-size: 18px; }
   .mix__result { display: inline-flex; align-items: center; gap: 10px; }
   .chip {
-    position: relative; isolation: isolate; display: inline-block; padding: 2px 4px;
-    font-family: var(--serif); font-style: italic; font-size: clamp(20px, 2vw, 26px);
-    color: var(--navy); text-decoration: none;
-    transition: transform 0.3s var(--ease);
+    display: inline-flex; align-items: center; gap: 7px; padding: 2px 2px;
+    font-size: 15px; font-weight: 500; color: var(--navy); text-decoration: none;
+    transition: color 0.3s, transform 0.3s var(--ease);
   }
-  /* A hand-painted swash under each word instead of a pill */
-  .chip::after {
-    content: ''; position: absolute; left: -2%; right: -2%; bottom: 2px; height: 0.42em; z-index: -1;
-    background: var(--c, var(--mix)); opacity: 0.55; border-radius: 40% 60% 55% 45% / 60% 40% 60% 40%;
-    rotate: -1.5deg; transform-origin: left; transition: height 0.3s var(--ease), opacity 0.3s;
-  }
-  .chip:hover, .chip:focus-visible { transform: translateY(-2px); }
-  .chip:hover::after, .chip:focus-visible::after { height: 0.75em; opacity: 0.7; }
-  .chip--mix::after { background: var(--mix); }
-  .mix__op { font-family: var(--serif); font-size: 22px; }
+  .chip .dot { width: 9px; height: 9px; background: var(--c, var(--mix)); }
+  .chip:hover, .chip:focus-visible { color: var(--berry, var(--navy)); transform: translateY(-1px); }
+  .chip--mix .dot { background: var(--mix); }
+  .mix { gap: 12px; margin-top: 22px; }
+  .mix__op { font-size: 15px; font-weight: 300; color: var(--muted); }
 
   .hero__cta { display: flex; gap: 12px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
 
@@ -190,7 +184,7 @@ const cards = [
 
   /* A real (compact) Spotify player for what's on repeat */
   .player {
-    right: 6%; bottom: 8%; width: clamp(260px, 17vw, 360px);
+    right: 4%; top: calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 48px); width: clamp(260px, 17vw, 360px);
     padding: 8px 8px 8px; border-radius: 16px; background: #fff; rotate: 2deg;
     box-shadow: 0 18px 40px -18px rgb(20 26 77 / 0.35);
     transition: rotate 0.5s var(--ease);
