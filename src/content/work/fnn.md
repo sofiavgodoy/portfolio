@@ -5,6 +5,10 @@ disciplines: ["ux", "visual"]
 year: "2025"
 summary: "Redesigned FNN's website after a rebrand so it speaks to utility companies as well as wildfire agencies — researched, tested with 25 people, and shipped live in two months."
 card: "Tested with 25 people and live in two months."
+role: "Marketing and Design Intern"
+org: "Fire Neural Network"
+logo: "/images/logos/li/fnn.webp"
+when: "Sep 2024 – Jun 2026"
 featured: true
 order: 1
 cover: "/images/fnn/cover.webp"
@@ -17,7 +21,7 @@ lenses:
     - label: "Audience"
       text: "Narrowed to two personas: mid-age wildfire and utility professionals, many of whom find small text hard to read."
     - label: "Result"
-      text: "A redesigned, live website, shipped in two months. Over Oct 2024 to Jun 2026 I designed and maintained two customer-facing websites for a company serving 2,400+ firefighters."
+      text: "A redesigned, live website, shipped in two months. From Sep 2024 to Jun 2026 I designed two live websites and portals serving 2,400+ firefighters, and drove a 120% increase in engagement with targeted social campaigns."
   designer:
     - label: "The challenge"
       text: "Give a newly rebranded tech company a modern site that still works for an older audience."

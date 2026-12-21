@@ -5,6 +5,10 @@ disciplines: ["strategy", "ux"]
 year: "2026"
 summary: "Researched 35 years of Halloween Horror Nights imagery and filled about 35 asset requests for teams around the world from a library of 8M+ assets."
 card: "35 years of Halloween Horror Nights imagery, from 8M+ assets."
+role: "Digital Asset Librarian"
+org: "Universal Destinations & Experiences"
+logo: "/images/logos/li/universal.webp"
+when: "Jun – Aug 2026"
 featured: true
 order: 2
 cover: "/images/universal/cover.webp"
@@ -25,9 +29,9 @@ lenses:
     - label: "Process"
       text: "Research → search → review usage information → route files into a branded portal for feedback."
     - label: "Metadata"
-      text: "Cleaned and categorized metadata in Excel with VLOOKUP, edited scripts to extract it, and uploaded the updated files."
+      text: "Cleaned and categorized metadata in Excel with VLOOKUP, edited scripts to extract it, and contributed to 8,000 combined MediaValet uploads."
     - label: "Tools"
-      text: "DAM systems, Excel, and scripts."
+      text: "MediaValet, Orange Logic, Workfront, Excel, and scripts."
 ---
 
 <div class="split">

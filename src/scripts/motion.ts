@@ -127,6 +127,7 @@ function tiktok() {
   document.body.appendChild(s);
 }
 
+
 export function initMotion() {
   tiktok();
   reveal();

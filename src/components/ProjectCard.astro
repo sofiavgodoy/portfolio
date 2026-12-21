@@ -10,8 +10,12 @@ interface Props {
   cover: string;
   list?: Discipline[];
   delay?: number;
+  role?: string;
+  org?: string;
+  logo?: string;
+  when?: string;
 }
-const { href, title, kicker, summary, cover, list = [], delay = 0 } = Astro.props;
+const { href, title, kicker, summary, cover, list = [], delay = 0, role, org, logo, when } = Astro.props;
 // The hover wash blends this project's discipline colors.
 const colors = list.map((d) => disciplines[d].color);
 const wash = colors.length > 1 ? `linear-gradient(135deg, ${colors.join(', ')})` : colors[0] ?? 'var(--mix)';
@@ -22,8 +26,17 @@ const wash = colors.length > 1 ? `linear-gradient(135deg, ${colors.join(', ')})`
       <img src={u(cover)} alt="" loading="lazy" decoding="async" />
     </div>
     <div class="pcard__body">
-      <p class="pcard__kicker">{list.length > 0 && <Swatches list={list} />}<span>{kicker}</span></p>
-      <h3>{title}</h3>
+      {role ? (
+        <>
+          <p class="pcard__kicker">{list.length > 0 && <Swatches list={list} />}<span>{org ?? title}</span></p>
+          <h3>{role}</h3>
+        </>
+      ) : (
+        <>
+          <p class="pcard__kicker">{list.length > 0 && <Swatches list={list} />}<span>{kicker}</span></p>
+          <h3>{title}</h3>
+        </>
+      )}
       {summary && <p class="pcard__summary">{summary}</p>}
     </div>
   </a>

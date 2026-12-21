@@ -5,9 +5,14 @@ disciplines: ["ux", "visual", "strategy"]
 year: "2026"
 summary: "Designing web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute, starting with the IC3 Hackathon 2026 page that about 17 teams applied through."
 card: "Designed the IC3 Hackathon page in about two weeks. About 17 teams applied."
+role: "UX/UI Designer"
+org: "UF College of Medicine Office of Research"
+logo: "/images/logos/li/uf-research.webp"
+when: "Oct 2026 – present"
 featured: true
 order: 1.5
-cover: "/images/uf-research/cover.webp"
+cover: "/images/uf-research/card.webp"
+peek: "/images/uf-research/cover.webp"
 lenses:
   strategist:
     - label: "The role"

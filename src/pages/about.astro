@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { u } from '../lib/url';
-import { disciplines, experience, involvement, awards, offTheClock, onRepeat, cameraRoll, ambassador } from '../data/site';
+import { site, disciplines, experience, involvement, awards, offTheClock, onRepeat, cameraRoll, ambassador } from '../data/site';
 const tilts = [-3, 2, -1.5, 3.2, -2.4, 1.2, -0.6, 2.6];
 const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
 ---
@@ -15,6 +15,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
     <div class="about__text">
       <p class="eyebrow" data-reveal>About me</p>
       <h1 data-reveal>Hi, I’m Sofia!</h1>
+      <p class="about__school" data-reveal>{site.school}</p>
       <p data-reveal>I’m a dual-degree Marketing and Digital Arts & Sciences student at the University of Florida, graduating in August 2027. I like the part of a project where research turns into something people can see and use.</p>
       <p data-reveal>Right now I design web pages for UF’s College of Medicine Office of Research and analyze data for The Agency at UF. This past summer I was a Digital Asset Librarian Intern at Universal, where I dug through a library of 8 million assets to find a Halloween Horror Nights image for every year since 1991. Before that, I spent almost two years designing FNN’s websites and brand assets.</p>
       <p data-reveal>I also co-founded UF’s Data Science for Sustainable Development club and design merch for Women in Computer Science & Engineering.</p>
@@ -119,6 +120,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
 </Base>
 
 <style>
+  .about__school { margin-top: -4px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
   .about {
     display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 80px);
     align-items: center; padding-top: clamp(48px, 8vw, 100px);

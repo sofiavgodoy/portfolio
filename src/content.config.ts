@@ -14,12 +14,19 @@ const work = defineCollection({
     summary: z.string(),
     // Shorter one-liner for the work cards (defaults to summary).
     card: z.string().optional(),
+    // Role card details (from LinkedIn): job title, organization, logo, dates.
+    role: z.string().optional(),
+    org: z.string().optional(),
+    logo: z.string().optional(),
+    when: z.string().optional(),
     cover: z.string(),
     // Optional image for the homepage sneak peek strip (defaults to cover).
     peek: z.string().optional(),
     featured: z.boolean().default(false),
     order: z.number(),
     draft: z.boolean().default(false),
+    // false keeps the page live (linked from About) but leaves it off the work grids.
+    listed: z.boolean().default(true),
     lenses: z
       .object({ strategist: z.array(lensItem), designer: z.array(lensItem) })
       .optional(),

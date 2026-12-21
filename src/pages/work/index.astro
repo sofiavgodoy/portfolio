@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import WorkGrid from '../../components/WorkGrid.astro';
 
-const work = (await getCollection('work', (p) => !p.data.draft)).sort((a, b) => a.data.order - b.data.order);
+const work = (await getCollection('work', (p) => !p.data.draft && p.data.listed)).sort((a, b) => a.data.order - b.data.order);
 ---
 <Base title="Work" description="Marketing strategy, research, and UX/UI design case studies by Sofia Godoy.">
   <section class="wrap page-head">
