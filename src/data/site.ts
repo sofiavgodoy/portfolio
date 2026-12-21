@@ -66,11 +66,11 @@ export const experience = [
 
 // "Pin collection" on the About page. Initials show on the pin; role shows on hover/focus.
 export const involvement = [
-  { pin: 'DSSD', org: 'Data Science for Sustainability', role: 'Co-founder', d: 'ux' as Discipline },
+  { pin: 'DSSD', org: 'Data Science for Sustainable Development', role: 'Co-founder', d: 'ux' as Discipline, logo: '/images/logos/dssd.webp' },
   { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline, logo: '/images/logos/gud.webp', dark: true, href: '/work/gud-social' },
   { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Grace Hopper, Chicago', d: 'visual' as Discipline, logo: '/images/logos/wicse.webp', href: '/work/wicse-merch' },
   { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip', d: 'strategy' as Discipline, logo: '/images/logos/ama.webp', dark: true },
-  { pin: 'NHS', org: 'National Honor Society', role: 'Math & reading tutor', d: 'strategy' as Discipline },
+  { pin: 'NHS', org: 'National Honor Society (high school)', role: 'President · Math & reading tutor', d: 'strategy' as Discipline },
 ];
 
 export const awards = [
