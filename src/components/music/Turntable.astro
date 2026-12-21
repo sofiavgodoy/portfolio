@@ -35,7 +35,7 @@ import { onRepeat } from '../../data/site';
   .tt.is-playing .tt__vinyl { animation-play-state: running; }
   @keyframes tt-spin { to { transform: rotate(360deg); } }
   @media (prefers-reduced-motion: reduce) { .tt__vinyl { animation-duration: 6s; } }
-  .tt__cap { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 13px; color: var(--navy); }
+  .tt__cap { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 13px; color: var(--navy); white-space: nowrap; }
   .tt__cap b { font-weight: 600; }
   .tt__hint { margin: -2px 0 0; font-size: 11px; color: var(--muted); }
   .tt.is-playing .tt__hint { visibility: hidden; }
