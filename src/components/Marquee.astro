@@ -30,6 +30,8 @@ const { items } = Astro.props;
   .marquee a { display: block; border-radius: 16px; overflow: hidden; transition: scale 0.5s var(--ease); }
   .marquee a:hover { scale: 1.04; }
   .marquee img { height: clamp(170px, 22vw, 250px); width: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--surface); }
+  /* Tablets: smaller peek tiles */
+  @media (min-width: 700px) and (max-width: 1180px) { .marquee img { height: clamp(130px, 15vw, 170px); } }
   @keyframes scroll { to { transform: translateX(calc(-50% - 9px)); } }
   @media (prefers-reduced-motion: reduce) {
     .marquee { overflow-x: auto; }
