@@ -13,9 +13,9 @@ const cards = [
 ---
 <section class="hero" data-paint>
   <div class="paint" aria-hidden="true">
-    <span class="blob blob--pink"></span>
-    <span class="blob blob--blue"></span>
-    <span class="blob blob--lilac"></span>
+    <span class="aurora aurora--a"></span>
+    <span class="aurora aurora--b"></span>
+    <span class="grain"></span>
   </div>
 
   <div class="cards" aria-hidden="true">
@@ -25,15 +25,18 @@ const cards = [
       </a>
     ))}
     <Badge class="hero__badge" size="clamp(200px, 15vw, 360px)" />
-    <div class="player">
-      <p class="player__label"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>On repeat</p>
-      <iframe
-        title={`${onRepeat.title} by ${onRepeat.artist} on Spotify`}
-        src={onRepeat.embed}
-        height="152"
-        loading="lazy"
-        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-      ></iframe>
+    <div class="deck" data-deck>
+      <button class="deck__table" type="button" aria-pressed="false" aria-label={`Play ${onRepeat.track} by ${onRepeat.artist}`}>
+        <span class="deck__vinyl"><span class="deck__label"></span></span>
+        <span class="deck__arm" aria-hidden="true"></span>
+      </button>
+      <div class="deck__meta">
+        <p class="deck__kicker"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>On repeat</p>
+        <p class="deck__title">{onRepeat.track}</p>
+        <p class="deck__artist">{onRepeat.artist}</p>
+        <a class="deck__link" href={onRepeat.href} target="_blank" rel="noopener">Open in Spotify ↗</a>
+      </div>
+      <div class="deck__bar" hidden data-src={onRepeat.trackEmbed}></div>
     </div>
   </div>
 
@@ -58,7 +61,7 @@ const cards = [
     </h1>
     <p class="hero__role">{site.role}</p>
 
-    <div class="mix" data-style="hand" role="group" aria-label="What I do">
+    <div class="mix" role="group" aria-label="What I do">
       <a href={u('/work?filter=strategy')} class="chip" data-pull="pink" style="--c: var(--pink)">
         <span class="dot"></span>Strategy
       </a>
@@ -101,24 +104,48 @@ const cards = [
     -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent);
     mask-image: linear-gradient(to bottom, #000 65%, transparent);
   }
-  .blob {
-    position: absolute; width: 46vmax; aspect-ratio: 1; border-radius: 50%;
-    filter: blur(70px); opacity: 0.5; mix-blend-mode: multiply;
-    transition: opacity 0.8s var(--ease), scale 0.9s var(--ease);
-    translate: calc(var(--px) * var(--k) * 1px) calc(var(--py) * var(--k) * 1px);
+  /* Aurora: soft bands of seven shades that sway and shift in place (no drifting blobs) */
+  .aurora {
+    position: absolute; inset: -25% -15%;
+    filter: blur(60px) saturate(1.15);
+    opacity: 0.6;
+    transition: opacity 0.8s var(--ease), filter 0.8s var(--ease);
   }
-  .blob--pink { --k: 120; background: var(--pink); left: -6vmax; top: 4%; animation: drift-a 22s ease-in-out infinite alternate; }
-  .blob--blue { --k: -100; background: var(--blue); right: -8vmax; top: 18%; animation: drift-b 26s ease-in-out infinite alternate; }
-  .blob--lilac { --k: 70; background: var(--lilac); left: 32%; bottom: -24vmax; opacity: 0.4; animation: drift-c 30s ease-in-out infinite alternate; }
-  @keyframes drift-a { to { transform: translate(14vw, 10vh) scale(1.08); } }
-  @keyframes drift-b { to { transform: translate(-12vw, 12vh) scale(0.94); } }
-  @keyframes drift-c { to { transform: translate(-8vw, -14vh) scale(1.12); } }
+  .aurora--a {
+    background:
+      linear-gradient(115deg, transparent 8%, #f7a8c8 22%, #f9c6dc 30%, transparent 44%),
+      linear-gradient(100deg, transparent 38%, #d6b4f2 50%, #b9a2ef 58%, transparent 70%),
+      linear-gradient(120deg, transparent 60%, #a9c8f7 72%, #8fb4f2 80%, #cfe0fb 88%, transparent 98%);
+    background-size: 160% 100%;
+    animation: sway-a 24s ease-in-out infinite alternate;
+  }
+  .aurora--b {
+    background:
+      linear-gradient(70deg, transparent 15%, #fbd3e4 28%, transparent 40%),
+      linear-gradient(80deg, transparent 45%, #e5c9fa 55%, transparent 66%),
+      linear-gradient(60deg, transparent 68%, #bcd5fa 78%, transparent 90%);
+    background-size: 180% 100%;
+    mix-blend-mode: multiply; opacity: 0.45;
+    animation: sway-b 31s ease-in-out infinite alternate;
+  }
+  .grain {
+    position: absolute; inset: 0; opacity: 0.06; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  @keyframes sway-a {
+    0% { background-position: 0% 50%; transform: skewY(-4deg) scaleY(1); filter: blur(60px) hue-rotate(0deg) saturate(1.15); }
+    100% { background-position: 100% 50%; transform: skewY(5deg) scaleY(1.08); filter: blur(60px) hue-rotate(-14deg) saturate(1.25); }
+  }
+  @keyframes sway-b {
+    0% { background-position: 100% 50%; transform: skewY(6deg); }
+    100% { background-position: 0% 50%; transform: skewY(-5deg) scaleY(1.1); }
+  }
+  @media (prefers-reduced-motion: reduce) { .aurora { animation: none; } }
 
-  /* Hovering a chip pulls its color forward, like dipping a brush */
-  .hero[data-focus] .blob { opacity: 0.22; }
-  .hero[data-focus='pink'] .blob--pink,
-  .hero[data-focus='blue'] .blob--blue { opacity: 0.75; scale: 1.25; }
-  .hero[data-focus='lilac'] .blob { opacity: 0.6; scale: 1.1; }
+  /* Hovering a word warms or cools the whole sky a little */
+  .hero[data-focus='pink'] .aurora--a { filter: blur(60px) hue-rotate(12deg) saturate(1.4); }
+  .hero[data-focus='blue'] .aurora--a { filter: blur(60px) hue-rotate(-24deg) saturate(1.3); }
+  .hero[data-focus='lilac'] .aurora { opacity: 0.8; }
 
   /* ---- Center ---- */
   .hero__content { text-align: center; position: relative; z-index: 2; }
@@ -152,18 +179,12 @@ const cards = [
   .mix { gap: 12px; margin-top: 22px; }
   .mix__op { font-size: 15px; font-weight: 300; color: var(--muted); }
 
-  /* Smooth handwritten cursive */
-  .mix[data-style='hand'] .dot { display: none; }
-  .mix[data-style='hand'] { gap: 10px; }
-  .mix[data-style='hand'] .chip { font-family: 'Dancing Script', var(--hand); font-size: 30px; font-weight: 500; line-height: 1; color: var(--c, #8a5cd6); filter: brightness(0.85) saturate(1.3); }
-  .mix[data-style='hand'] .chip--mix { color: var(--navy); filter: none; }
-  .mix[data-style='hand'] .mix__op { font-family: 'Dancing Script', var(--hand); font-size: 28px; color: var(--navy); }
 
   .hero__cta { display: flex; gap: 12px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
 
   /* ---- Floating cards ---- */
   .cards { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
-  .card, .player, .cards :global(.hero__badge) { pointer-events: auto; position: absolute; }
+  .card, .deck, .cards :global(.hero__badge) { pointer-events: auto; position: absolute; }
   .card {
     width: clamp(150px, 15vw, 400px); border-radius: 14px; overflow: hidden;
     background: #fff; padding: 6px;
@@ -190,16 +211,56 @@ const cards = [
   .cards :global(.hero__badge) { left: 9%; bottom: 6%; }
   .hero__content :global(.hero__badge--mobile) { display: none; margin: 0 auto 6px; }
 
-  /* A real (compact) Spotify player for what's on repeat */
-  .player {
-    right: 4%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 84px), calc(100% - 220px)); width: clamp(320px, 22vw, 480px);
-    padding: 8px 8px 8px; border-radius: 16px; background: #fff; rotate: 2deg;
+  /* Record player: tap the vinyl to spin it, drop the arm and open a small Spotify bar */
+  .deck {
+    right: 4%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 70px), calc(100% - 190px));
+    display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 14px;
+    width: clamp(250px, 17vw, 340px); padding: 12px 14px 12px 12px;
+    border-radius: 18px; background: #fff; rotate: 2deg;
     box-shadow: 0 18px 40px -18px rgb(20 26 77 / 0.35);
     transition: rotate 0.5s var(--ease);
   }
-  .player:hover { rotate: 0deg; }
-  .player__label { display: flex; align-items: center; gap: 8px; margin: 2px 6px 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-  .player iframe { display: block; width: 100%; height: 152px; border: 0; border-radius: 12px; }
+  .deck:hover { rotate: 0deg; }
+  .deck.is-playing { translate: 0 -92px; z-index: 3; }
+  .deck__table {
+    position: relative; width: 96px; aspect-ratio: 1; border: 0; padding: 8px; cursor: pointer;
+    border-radius: 14px; background: linear-gradient(145deg, #f6eef6, #e7e2f3);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .deck__vinyl {
+    display: block; width: 100%; height: 100%; border-radius: 50%;
+    background:
+      radial-gradient(circle, transparent 0 30%, rgb(255 255 255 / 0.06) 31% 32%, transparent 33% 40%, rgb(255 255 255 / 0.05) 41% 42%, transparent 43% 52%, rgb(255 255 255 / 0.06) 53% 54%, transparent 55% 64%, rgb(255 255 255 / 0.05) 65% 66%, transparent 67%),
+      conic-gradient(from 30deg, #1d1b2e, #2c2a40, #1d1b2e 25%, #34314a 40%, #1d1b2e 55%, #2c2a40 75%, #1d1b2e);
+    box-shadow: 0 4px 10px -4px rgb(20 26 77 / 0.5);
+    display: grid; place-items: center;
+    animation: spin-vinyl 2.4s linear infinite; animation-play-state: paused;
+  }
+  .deck__label {
+    width: 36%; aspect-ratio: 1; border-radius: 50%;
+    background: radial-gradient(circle, #fff 0 9%, transparent 10%), linear-gradient(160deg, #f2a35e, #d9583b 55%, #8c2f2a);
+  }
+  .deck__arm {
+    position: absolute; top: 6px; right: 5px; width: 4px; height: 52px; border-radius: 3px;
+    background: linear-gradient(#cfc8dc, #9e96b3); transform-origin: 50% 4px; rotate: -4deg;
+    transition: rotate 0.6s var(--ease);
+  }
+  .deck__arm::before { content: ''; position: absolute; top: -4px; left: -4px; width: 12px; height: 12px; border-radius: 50%; background: #b9b1cc; }
+  .deck__arm::after { content: ''; position: absolute; bottom: -3px; left: -2px; width: 8px; height: 10px; border-radius: 2px; background: var(--navy); }
+  .deck.is-playing .deck__vinyl { animation-play-state: running; }
+  .deck.is-playing .deck__arm { rotate: 24deg; }
+  .deck__meta p { margin: 0; }
+  .deck__kicker { display: flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .deck__title { margin-top: 6px !important; font-family: var(--serif); font-size: 18px; color: var(--navy); line-height: 1.1; }
+  .deck__artist { font-size: 13px; color: var(--muted); }
+  .deck__link { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 600; color: var(--navy); }
+  .deck__bar { grid-column: 1 / -1; }
+  .deck__bar :global(iframe) { display: block; width: 100%; height: 80px; border: 0; border-radius: 12px; }
+  .eq i { animation-play-state: paused; }
+  .deck.is-playing .eq i { animation-play-state: running; }
+  @keyframes spin-vinyl { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .deck__vinyl { animation: none; } }
+
   .eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
   .eq i { width: 3px; background: var(--pink); border-radius: 2px; animation: eq 1s ease-in-out infinite alternate; }
   .eq i:nth-child(2) { background: var(--lilac); animation-delay: -0.4s; }
@@ -214,7 +275,34 @@ const cards = [
     .cards { display: none; }
     .hero__content :global(.hero__badge--mobile) { display: block; }
     .hero { min-height: auto; padding-top: 48px; }
-    .blob { width: 60vmax; opacity: 0.35; filter: blur(50px); }
-    .blob--lilac { opacity: 0.25; }
+    .aurora { opacity: 0.45; filter: blur(40px); }
   }
 </style>
+
+<script>
+  // Record player: first tap loads the small Spotify bar; each tap toggles the spin.
+  const boot = () => {
+    document.querySelectorAll<HTMLElement>('[data-deck]').forEach((deck) => {
+      const btn = deck.querySelector<HTMLButtonElement>('.deck__table');
+      const bar = deck.querySelector<HTMLElement>('.deck__bar');
+      if (!btn || !bar || btn.dataset.ready) return;
+      btn.dataset.ready = '1';
+      btn.addEventListener('click', () => {
+        const on = !deck.classList.contains('is-playing');
+        deck.classList.toggle('is-playing', on);
+        btn.setAttribute('aria-pressed', String(on));
+        if (on && !bar.firstElementChild) {
+          const f = document.createElement('iframe');
+          f.src = bar.dataset.src!;
+          f.title = btn.getAttribute('aria-label') || 'Spotify player';
+          f.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+          f.loading = 'lazy';
+          bar.appendChild(f);
+        }
+        bar.hidden = !on;
+      });
+    });
+  };
+  boot();
+  document.addEventListener('astro:page-load', boot);
+</script>
