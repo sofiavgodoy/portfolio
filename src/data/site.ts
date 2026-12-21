@@ -116,5 +116,5 @@ export const onRepeat = {
   title: 'The Slow Rush',
   artist: 'Tame Impala',
   href: 'https://open.spotify.com/album/31qVWUdRrlb8thMvts0yYL',
-  embed: 'https://open.spotify.com/embed/album/31qVWUdRrlb8thMvts0yYL?theme=0',
+  embed: 'https://open.spotify.com/embed/album/31qVWUdRrlb8thMvts0yYL',
 };
