@@ -12,6 +12,7 @@ const is = (p: string) => (p === '/' ? path === '/' : path.startsWith(p));
     </a>
     <a href={u('/playground')} class:list={['nav__link', { active: is('/playground') }]}>Playground</a>
     <a href="#contact" class="nav__link">Contact</a>
+    <a href={u('/resume/Sofia_Godoy_Resume.pdf')} class="nav__link nav__link--resume" target="_blank" rel="noopener">Resume</a>
   </nav>
 </header>
 

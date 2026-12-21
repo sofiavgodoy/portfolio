@@ -241,3 +241,21 @@ p { text-wrap: pretty; }
 .prose blockquote p { margin: 0; }
 .prose blockquote p:first-child { font-family: var(--serif); font-style: italic; font-size: 1.1rem; line-height: 1.55; color: var(--navy); }
 .prose blockquote p + p { margin-top: 12px; font-size: 13px; color: var(--muted); }
+
+/* Content pillar cards inside case studies */
+.prose .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; }
+.prose .pillar {
+  background: #fff; border-radius: 16px; padding: 18px 18px 16px;
+  box-shadow: 0 10px 30px -20px rgba(40, 30, 90, 0.35);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.prose .pillar:hover { transform: translateY(-4px) rotate(-0.5deg); box-shadow: 0 16px 34px -18px rgba(40, 30, 90, 0.45); }
+.prose .pillar__n { display: block; font-family: var(--serif); font-style: italic; color: var(--pink); font-size: 13px; }
+.prose .pillar strong { display: block; margin-top: 4px; font-family: var(--serif); font-size: 1.05rem; color: var(--navy); }
+.prose .pillar p { margin: 8px 0 0; font-size: 14px; line-height: 1.5; }
+.prose .pillar small { display: block; margin-top: 10px; font-size: 12px; color: var(--muted); }
+
+/* Slide decks: two big columns so slide text stays readable */
+.prose .gallery--slides,
+.cs .prose .gallery.gallery--slides { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)) !important; }
+.prose .gallery--slides img { width: 100%; height: auto; }

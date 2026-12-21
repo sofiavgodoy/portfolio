@@ -11,7 +11,7 @@ const year = new Date().getFullYear();
     <ul class="rows">
       {contact.map((c, i) => (
         <li data-reveal style={`--delay:${i * 0.06}s`}>
-          <a href={c.href} target={c.href.startsWith('http') ? '_blank' : undefined} rel="noopener">
+          <a href={c.href.startsWith('/') ? u(c.href) : c.href} target={c.href.startsWith('mailto') ? undefined : '_blank'} rel="noopener">
             <span>{c.label}</span>
             <span class="rows__value">{c.value}</span>
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>

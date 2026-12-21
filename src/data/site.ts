@@ -14,10 +14,9 @@ export const site = {
 export const contact = [
   { label: 'Email', value: 'sofia.godoy@ufl.edu', href: 'mailto:sofia.godoy@ufl.edu' },
   { label: 'LinkedIn', value: 'in/sofiavgodoy', href: 'https://www.linkedin.com/in/sofiavgodoy/' },
-  { label: 'Instagram', value: '@sofiavgodoy', href: 'https://www.instagram.com/sofiavgodoy/' },
   { label: 'TikTok', value: '@sofia_gator', href: 'https://www.tiktok.com/@sofia_gator' },
   { label: 'GitHub', value: 'sofiavgodoy', href: 'https://github.com/sofiavgodoy' },
-  { label: 'Resume', value: 'Download PDF', href: '' },
+  { label: 'Resume', value: 'Download PDF', href: '/resume/Sofia_Godoy_Resume.pdf' },
 ].filter((c) => c.href);
 
 // The paint-mixing system: every discipline is a color, and projects that
@@ -67,6 +66,7 @@ export const workedWith = [
   'The Agency at UF',
   'Ditto',
   'Access Newswire',
+  'Cordelia Biosciences',
 ];
 
 export const experience = [
@@ -94,7 +94,7 @@ export const awards = [
   { title: "1st Place, Children's Book", where: 'FIU', img: '/images/childrens-book/01.webp', href: '/playground/childrens-book' },
   { title: 'Runner-up, Best Design', where: 'UF Design-A-thon (Bloom)', img: '/images/bloom/13.webp', href: '/work/bloom' },
   { title: 'National Runner-Up, NCDMC 2026', where: 'National Collegiate Digital Marketing Competition, Nashville', img: '/images/about/ncdmc.webp' },
-  { title: 'Class winner, digital marketing case study', where: 'Cordelia Biosciences' },
+  { title: 'Class winner, social media strategy', where: 'Cordelia Biosciences', img: '/images/cordelia/team-photo.webp', href: '/work/cordelia' },
 ];
 
 // "Camera roll" on the About page: photos from events, trips and everyday life.
@@ -129,13 +129,14 @@ export const ambassador = [
 
 export const offTheClock = ['Junk journaling', 'Art', 'Movies', 'Gaming', 'Thrifting'];
 
-// Spotify album from the old Framer hero (Tame Impala, The Slow Rush).
+// Spotify album from the old Framer hero (Tame Impala, The Slow Rush), shown on About.
+// The turntable plays `track` (Let It Happen, from Currents).
 export const onRepeat = {
   title: 'The Slow Rush',
   artist: 'Tame Impala',
   href: 'https://open.spotify.com/album/31qVWUdRrlb8thMvts0yYL',
   embed: 'https://open.spotify.com/embed/album/31qVWUdRrlb8thMvts0yYL',
   // The song the turntable plays (through a hidden Spotify player)
-  track: 'Borderline',
-  uri: 'spotify:track:5hM5arv9KDbCHS0k9uqwjr',
+  track: 'Let It Happen',
+  uri: 'spotify:track:2X485T9Z5Ly0xyaghN73ed',
 };
