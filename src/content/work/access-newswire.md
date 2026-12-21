@@ -10,6 +10,7 @@ org: "The Agency at UF"
 logo: "/images/logos/li/agency.webp"
 when: "2026"
 featured: false
+listed: false
 order: 4.2
 cover: "/images/access-newswire/cover.webp"
 lenses:

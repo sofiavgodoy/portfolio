@@ -36,11 +36,7 @@ lenses:
 
 Since October 2026 I've worked part-time as a UX/UI Designer for the UF College of Medicine Office of Research. I design web pages and internal portals for the Office of Research and the AI for Health Institute, and I help with the institute's marketing through event photography and digital communications.
 
-<div class="wordmark">
-
-![UF Office of Research, College of Medicine logo](/images/logos/uf-office-of-research.webp)
-
-</div>
+![Sofia at the Office of Research front desk on her first day, under a "Welcome, Sofia Godoy!" screen](/images/uf-research/cover.webp)
 
 ### The IC3 Hackathon 2026 page
 

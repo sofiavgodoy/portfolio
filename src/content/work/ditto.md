@@ -42,3 +42,5 @@ Here's my TikTok, where the Ditto videos live. Scroll through it right here or o
 [Open @sofia_gator on TikTok →](https://www.tiktok.com/@sofia_gator)
 
 ![](/images/ditto/01.webp)
+
+![Handing out Ditto cards on campus with friends](/images/ditto/campus.webp)

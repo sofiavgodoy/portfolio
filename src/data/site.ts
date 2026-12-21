@@ -50,11 +50,13 @@ export const kindWords = [
   {
     quote: 'Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand development. She worked collaboratively across projects, adapted quickly to feedback, and continuously looked for ways to improve and add value.',
     name: 'Caroline Comeau, MBA',
+    img: '/images/kind-words/caroline.webp',
     title: 'Co-Founder & CCO, Fire Neural Network · Forbes 30 Under 30',
   },
   {
     quote: 'She balances both analytical skills for working with data and creative skills for designing and communicating ideas. She has an eye for detail and always brings creative ideas for new projects.',
     name: 'Olivia Zhang',
+    img: '/images/kind-words/olivia.webp',
     title: 'Teammate at Data Science for Sustainable Development and FNN',
   },
 ];
@@ -87,7 +89,9 @@ export const involvement = [
   { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline, logo: '/images/logos/gud.webp', dark: true, href: '/work/gud-social' },
   { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Grace Hopper, Chicago', d: 'visual' as Discipline, logo: '/images/logos/wicse.webp', href: '/work/wicse-merch' },
   { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip', d: 'strategy' as Discipline, logo: '/images/logos/ama.webp', dark: true },
-  { pin: 'NHS', org: 'National Honor Society (high school)', role: 'President · Math & reading tutor', d: 'strategy' as Discipline },
+  { pin: 'Agency', org: 'The Agency at UF', role: 'Data Lead · Research department', d: 'strategy' as Discipline, logo: '/images/logos/li/agency.webp', href: '/work/inquire-capitalism' },
+  { pin: 'Adobe', org: 'Adobe Student Ambassadors at UF', role: 'Vice President · Workshops & campus events', d: 'visual' as Discipline, logo: '/images/logos/li/adobe.webp', href: '/work/adobe-ambassador' },
+  { pin: 'NHS', org: 'National Honor Society (high school)', role: 'President, high school · Math & reading tutor', d: 'strategy' as Discipline },
 ];
 
 export const awards = [
@@ -106,13 +110,9 @@ export const cameraRoll: { src: string; caption: string }[] = [
   { src: '/images/camera-roll/05.webp', caption: 'IAAPA Expo' },
   { src: '/images/camera-roll/06.webp', caption: 'Adobe portfolio workshop' },
   { src: '/images/camera-roll/dssd-meeting.webp', caption: 'DSSD meeting' },
-  { src: '/images/camera-roll/07.webp', caption: '' },
-  { src: '/images/camera-roll/08.webp', caption: '' },
-  { src: '/images/camera-roll/09.webp', caption: '' },
-  { src: '/images/camera-roll/10.webp', caption: '' },
-  { src: '/images/camera-roll/11.webp', caption: '' },
-  { src: '/images/camera-roll/12.webp', caption: '' },
-  { src: '/images/camera-roll/13.webp', caption: '' },
+  { src: '/images/camera-roll/07.webp', caption: 'Chick-fil-A' },
+  { src: '/images/camera-roll/12.webp', caption: 'Universal' },
+  { src: '/images/camera-roll/13.webp', caption: 'Universal' },
 ];
 
 // Smaller brand ambassador roles, shown on the About page.

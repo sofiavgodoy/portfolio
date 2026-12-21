@@ -88,3 +88,13 @@ In my role I also was responsible, with my team, to audit and edit mass batches 
 </div>
 
 ![](/images/universal/02.webp)
+
+### Around the parks
+
+<div class="gallery">
+
+![Meeting SpongeBob and Patrick at Universal Orlando](/images/universal/spongebob.webp)
+
+![The fountain show and fireworks at Universal Orlando](/images/universal/fountain.webp)
+
+</div>

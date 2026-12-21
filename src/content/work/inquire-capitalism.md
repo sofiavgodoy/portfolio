@@ -4,7 +4,7 @@ kicker: "The Agency at UF · Search & content strategy"
 disciplines: ["strategy", "ux"]
 year: "2026"
 summary: "Mapped how people search for Gainesville's business history and turned it into recommendations for titles, metadata, and navigation."
-card: "Search research and content recommendations for a local history site."
+card: "Search research for a local history site, plus 180 media contacts for Access Newswire."
 role: "Data Analyst"
 org: "The Agency at UF"
 logo: "/images/logos/li/agency.webp"
@@ -53,3 +53,17 @@ Inquire Capitalism’s Gainesville Business History project brings together loca
 I translated the research into recommendations for page titles, headings, metadata, content hierarchy, and navigation. One focus was using clearer, more descriptive language so visitors could recognize what a database or oral-history section offered before clicking through. The deliverable was a research and strategy report for the client. It gave the team a clearer view of the search landscape and practical recommendations for the site’s content and discoverability. This was a research and recommendation project; I am not presenting later website changes or traffic growth as outcomes of my work.
 
 <div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1aRIbVoSdxPHOel5zXjDBPi9yPY5FUPrR/preview" loading="lazy" title="Research document"></iframe></div>
+
+### Also at The Agency: Access Newswire
+
+![Access Newswire](/images/access-newswire/cover.webp)
+
+Through The Agency at UF, I did contract research for Access Newswire, a company that distributes press releases for its clients.
+
+#### Media contact lists
+
+For several of Access Newswire's clients, I built mailing lists of about 100 contacts each, about 180 targeted media contacts in all, with names, emails, company names and other details. I checked each contact so the lists were accurate and ready to use.
+
+#### Social media dashboards
+
+I also put together data dashboards for social media accounts, so the team could see how each account was performing.
