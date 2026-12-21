@@ -3,8 +3,8 @@ title: "UF Office of Research"
 kicker: "UX/UI Designer · UF College of Medicine Office of Research"
 disciplines: ["ux", "visual", "strategy"]
 year: "2026"
-summary: "Designing web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute, starting with the AI Hackathon page that about 17 teams applied through."
-card: "Designed the AI Hackathon page in about two weeks. About 17 teams applied."
+summary: "Designing web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute, starting with the IC3 Hackathon 2026 page that about 17 teams applied through."
+card: "Designed the IC3 Hackathon page in about two weeks. About 17 teams applied."
 featured: true
 order: 1.5
 cover: "/images/uf-research/cover.webp"
@@ -15,7 +15,7 @@ lenses:
     - label: "The goal"
       text: "Turn technical research content into pages that students and researchers can understand quickly, so they actually sign up."
     - label: "Result"
-      text: "I designed the AI Hackathon page in about two weeks. About 17 teams applied and competed."
+      text: "I designed the IC3 Hackathon 2026 page in about two weeks. About 17 teams applied and competed."
     - label: "Marketing"
       text: "I also support the AI for Health Institute's marketing with event photography and digital communications."
   designer:
@@ -37,20 +37,15 @@ Since October 2026 I've worked part-time as a UX/UI Designer for the UF College 
 
 </div>
 
-<div class="split">
-<div>
+### The IC3 Hackathon 2026 page
 
-### The AI Hackathon page
+My first big project was the webpage for the IC3 Hackathon 2026 & AI Passport Showcase, run by UF's Intelligent Clinical Care Center. Teams of students, postdocs and faculty trained and benchmarked vision-language models on medical imaging data, so the content was very technical. My job was to turn it into a page that people could scan quickly and act on: what the event is, the dates and theme at a glance, who can join, the rules, and the awards.
 
-My first big project was the webpage for UF's AI Hackathon for Biomedical and Health Sciences. The content was very technical, so my job was to turn it into a page that students and researchers could scan quickly and act on.
+I designed it in WordPress in about two weeks, shared drafts with the team, and applied their feedback before it went live. About 17 teams applied and competed.
 
-I designed it in WordPress in about two weeks, shared drafts with the team, and applied their feedback before it went live. About 17 teams applied and competed in the hackathon.
+![The top of the IC3 Hackathon 2026 page: event summary, flyer, and dates, theme and location cards](/images/uf-research/hackathon-page-top.webp)
 
-</div>
-
-![UF's Malachowsky Hall and a UF research building](/images/uf-research/campus.webp)
-
-</div>
+![Who can participate, the official rules, and finalist awards](/images/uf-research/hackathon-page-rules.webp)
 
 ### Refining the AI Passport
 
@@ -61,3 +56,5 @@ I also worked on the AI Passport site in Elementor. I refined its layout and how
 Beyond the web work, I support the AI for Health Institute's marketing by photographing events and helping with digital communications.
 
 ![UF College of Medicine research community group photo](/images/uf-research/team.webp)
+
+![UF's Malachowsky Hall and a UF research building](/images/uf-research/campus.webp)
