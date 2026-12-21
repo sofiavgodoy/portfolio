@@ -58,7 +58,7 @@ const cards = [
     </h1>
     <p class="hero__role">{site.role}</p>
 
-    <div class="mix" role="group" aria-label="What I do">
+    <div class="mix" data-style="print" role="group" aria-label="What I do">
       <a href={u('/work?filter=strategy')} class="chip" data-pull="pink" style="--c: var(--pink)">
         <span class="dot"></span>Strategy
       </a>
@@ -152,20 +152,7 @@ const cards = [
   .mix { gap: 12px; margin-top: 22px; }
   .mix__op { font-size: 15px; font-weight: 300; color: var(--muted); }
 
-  /* Option A: rubber stamp labels */
-  .mix[data-style='stamp'] .dot { display: none; }
-  .mix[data-style='stamp'] .chip {
-    padding: 4px 10px 3px; border: 1.5px solid var(--c, var(--lilac)); border-radius: 3px;
-    font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
-    color: var(--c, var(--lilac)); filter: saturate(1.4) brightness(0.8);
-    rotate: -2deg; opacity: 0.92;
-    -webkit-mask-image: radial-gradient(circle at 30% 40%, #000 60%, rgb(0 0 0 / 0.75) 100%);
-  }
-  .mix[data-style='stamp'] a.chip:nth-of-type(1) { rotate: -3deg; }
-  .mix[data-style='stamp'] .mix > a:nth-child(3), .mix[data-style='stamp'] a[href$='ux'] { rotate: 2deg; }
-  .mix[data-style='stamp'] .chip--mix { border-style: double; border-width: 3px; rotate: -1deg; --c: #8a5cd6; }
-
-  /* Option B: handwritten note */
+  /* Handwritten options: 'print' (in use) and 'hand' (cursive alternative) */
   .mix[data-style='hand'] .dot { display: none; }
   .mix[data-style='hand'] { gap: 8px; }
   .mix[data-style='hand'] .chip { font-family: 'Homemade Apple', var(--hand); font-size: 19px; font-weight: 400; color: var(--c, #8a5cd6); filter: brightness(0.85) saturate(1.3); }
