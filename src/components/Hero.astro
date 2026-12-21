@@ -58,7 +58,7 @@ const cards = [
     </h1>
     <p class="hero__role">{site.role}</p>
 
-    <div class="mix" data-style="print" role="group" aria-label="What I do">
+    <div class="mix" data-style="hand" role="group" aria-label="What I do">
       <a href={u('/work?filter=strategy')} class="chip" data-pull="pink" style="--c: var(--pink)">
         <span class="dot"></span>Strategy
       </a>
@@ -152,16 +152,12 @@ const cards = [
   .mix { gap: 12px; margin-top: 22px; }
   .mix__op { font-size: 15px; font-weight: 300; color: var(--muted); }
 
-  /* Handwritten options: 'print' (in use) and 'hand' (cursive alternative) */
+  /* Smooth handwritten cursive */
   .mix[data-style='hand'] .dot { display: none; }
-  .mix[data-style='hand'] { gap: 8px; }
-  .mix[data-style='hand'] .chip { font-family: 'Homemade Apple', var(--hand); font-size: 19px; font-weight: 400; color: var(--c, #8a5cd6); filter: brightness(0.85) saturate(1.3); }
+  .mix[data-style='hand'] { gap: 10px; }
+  .mix[data-style='hand'] .chip { font-family: 'Dancing Script', var(--hand); font-size: 30px; font-weight: 500; line-height: 1; color: var(--c, #8a5cd6); filter: brightness(0.85) saturate(1.3); }
   .mix[data-style='hand'] .chip--mix { color: var(--navy); filter: none; }
-  .mix[data-style='hand'] .mix__op { font-family: 'Homemade Apple', var(--hand); font-size: 20px; color: var(--navy); rotate: -8deg; }
-  .mix[data-style='print'] .dot { display: none; }
-  .mix[data-style='print'] .chip { font-family: 'Reenie Beanie', var(--hand); font-size: 34px; color: var(--c, #8a5cd6); filter: brightness(0.85) saturate(1.3); line-height: 1; }
-  .mix[data-style='print'] .chip--mix { color: var(--navy); filter: none; }
-  .mix[data-style='print'] .mix__op { font-family: 'Reenie Beanie', var(--hand); font-size: 36px; color: var(--navy); }
+  .mix[data-style='hand'] .mix__op { font-family: 'Dancing Script', var(--hand); font-size: 28px; color: var(--navy); }
 
   .hero__cta { display: flex; gap: 12px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
 
