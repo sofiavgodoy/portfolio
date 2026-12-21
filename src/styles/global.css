@@ -208,3 +208,7 @@ p { text-wrap: pretty; }
   }
   [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* A club or brand logo inside a case study, shown small instead of full-width. */
+.prose .wordmark { margin: 8px 0 28px; text-align: center; }
+.prose .wordmark img { display: block; margin: 0 auto; width: min(260px, 60%); background: none; border-radius: 0; cursor: default; }

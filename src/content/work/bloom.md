@@ -71,3 +71,13 @@ Here is the [DevPost link for the competition](https://devpost.com/software/bloo
 ![](/images/bloom/11.webp)
 
 </div>
+
+### At the Design-A-thon
+
+<div class="gallery">
+
+![Sofia and her partner at the 2025 Design-A-thon](/images/bloom/12.webp)
+
+![Bloom announced as runner-up for Best Design for Gators](/images/bloom/13.webp)
+
+</div>

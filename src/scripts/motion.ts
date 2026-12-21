@@ -92,7 +92,7 @@ function lightbox() {
   const dlg = document.getElementById('lightbox') as HTMLDialogElement | null;
   if (!dlg) return;
   const img = dlg.querySelector('img')!;
-  document.querySelectorAll<HTMLImageElement>('.prose img').forEach((el) => {
+  document.querySelectorAll<HTMLImageElement>('.prose img, img[data-zoom]').forEach((el) => {
     el.addEventListener('click', () => {
       img.src = el.currentSrc || el.src;
       img.alt = el.alt;
