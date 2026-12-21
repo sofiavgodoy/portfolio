@@ -115,7 +115,20 @@ function lens() {
   }));
 }
 
+// TikTok's embed script turns .tiktok-embed blockquotes into a profile player.
+// Load it again on every page view so it also works after client-side navigation.
+function tiktok() {
+  if (!document.querySelector('.tiktok-embed')) return;
+  document.getElementById('tiktok-embed-js')?.remove();
+  const s = document.createElement('script');
+  s.id = 'tiktok-embed-js';
+  s.async = true;
+  s.src = 'https://www.tiktok.com/embed.js';
+  document.body.appendChild(s);
+}
+
 export function initMotion() {
+  tiktok();
   reveal();
   navShadow();
   paint();

@@ -28,9 +28,18 @@ lenses:
       text: "DAM systems, Excel, and scripts."
 ---
 
-During my time at Universal Destinations and Experiences, I worked under the old team name of Brimworks in the Marketing and Sales Department, which now is called Global Brand and Commercial team.
+<div class="split">
+<div>
+
+During my time at Universal Destinations and Experiences, I worked under the old team name of BrimWorks in the Marketing and Sales Department, which is now called the Global Brand and Commercial team.
 
 I was a Digital Asset Management Intern for the Summer of 2026. My work ranged from researching decades of Halloween Horror Nights imagery to fulfilling asset requests, preparing metadata, and improving how files were organized for upload. Working within a library of more than 8 million assets taught me that creative storytelling depends on the systems behind it: clear information, careful research, and reliable handoffs.
+
+</div>
+
+![Welcome to BrimWorks: Sofia's intern sign at her desk](/images/universal/05.webp)
+
+</div>
 
 ### Halloween Horror Nights 35th Anniversary Project
 
@@ -42,24 +51,34 @@ Then, I translated the request into search terms between various Digital Asset M
 
 ![](/images/universal/01.webp)
 
+<div class="split split--flip">
+<div>
+
 ### Creative Asset Requests
 
 I was also responsible, with my team, to respond to various asset requests from all global Universal locations. I found and prepared assets for teams working on destinations and projects such as Islands of Adventure and Epic Universe, including international partners like Universal Japan. Some examples of assets I had to find were exact copies of archived photos from Universal Studio Tours opening for decoration for a Japan new restaurant location, restaurant photography, and 3D model assets for new merchandise designs.
 
-### Asset Uploads and Metadata Auditing
-
-In my role I also was responsible, with my team, to audit and edit mass batches of assets. We gathered the assets from hard drives from Universal Creative Popcorn teams, and cleaned and categorized metadata in Excel, used VLOOKUP, edited scripts to extract metadata and flatten file views. Then we uploaded the updated metadata files into the Digital Asset Management software for widespread use. My intern partner Athena Alonso and I also contributed ideas about intake and metadata practices.
-
-![](/images/universal/02.webp)
-
-### Life as an intern
-
-<div class="gallery">
+</div>
 
 ![Sofia in front of the Universal globe](/images/universal/03.webp)
 
-![The intern team outside Universal Orlando](/images/universal/04.webp)
+</div>
 
-![Welcome to BrimWorks: Sofia's intern desk sign](/images/universal/05.webp)
+<div class="split">
+<div>
+
+### My team
+
+I worked alongside Kelsey Morris and my intern partner Athena Alonso, pictured with me outside Universal Orlando. Together we handled asset requests, audits, and uploads, and Athena and I also contributed ideas about intake and metadata practices.
+
+### Asset Uploads and Metadata Auditing
+
+In my role I also was responsible, with my team, to audit and edit mass batches of assets. We gathered the assets from hard drives from Universal Creative Popcorn teams, and cleaned and categorized metadata in Excel, used VLOOKUP, edited scripts to extract metadata and flatten file views. Then we uploaded the updated metadata files into the Digital Asset Management software for widespread use.
 
 </div>
+
+![Sofia with teammates Kelsey Morris and Athena Alonso outside Universal Orlando](/images/universal/04.webp)
+
+</div>
+
+![](/images/universal/02.webp)

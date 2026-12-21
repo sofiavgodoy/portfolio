@@ -26,6 +26,14 @@ As a student ambassador for Ditto, I produced approximately 20 TikTok videos for
 
 This experience gave me the opportunity to bring my creativity into a brand partnership and explore how my own voice could support promotional content. It strengthened my experience in social media content creation, on-camera communication, and translating brand messaging into short-form video.
 
-[Check out the TikTok account →](https://www.tiktok.com/@sofia_gator?_r=1&_t=ZT-9AEPcDeWbN8)
+### Watch the videos
+
+Here's my TikTok, where the Ditto videos live. Scroll through it right here or open it in TikTok.
+
+<div class="tiktok">
+<blockquote class="tiktok-embed" cite="https://www.tiktok.com/@sofia_gator" data-unique-id="sofia_gator" data-embed-type="creator" style="max-width: 780px; min-width: 288px;"><section><a target="_blank" href="https://www.tiktok.com/@sofia_gator?refer=creator_embed">@sofia_gator</a></section></blockquote>
+</div>
+
+[Open @sofia_gator on TikTok →](https://www.tiktok.com/@sofia_gator)
 
 ![](/images/ditto/01.webp)
