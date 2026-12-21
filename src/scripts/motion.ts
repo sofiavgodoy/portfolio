@@ -32,7 +32,7 @@ function navShadow() {
   window.addEventListener('scroll', set, { passive: true });
 }
 
-// Paint field: blobs drift toward the pointer, and the hero chips can "pull" one color forward.
+// Hero: cards lean toward the pointer, and the hero words can "pull" one color forward in the sky.
 function paint() {
   const hero = document.querySelector<HTMLElement>('[data-paint]');
   if (!hero || reduced()) return;

@@ -1,6 +1,7 @@
 ---
 import { u } from '../lib/url';
 import Badge from './Badge.astro';
+import Turntable from './music/Turntable.astro';
 import { site, onRepeat } from '../data/site';
 
 // Tilted "polaroid" cards that float around the name, linking into the work.
@@ -13,9 +14,13 @@ const cards = [
 ---
 <section class="hero" data-paint>
   <div class="paint" aria-hidden="true">
-    <span class="blob blob--pink"></span>
-    <span class="blob blob--blue"></span>
-    <span class="blob blob--lilac"></span>
+    <span class="aurora aurora--a"></span>
+    <span class="aurora aurora--b"></span>
+    <span class="glow glow--blue1"></span>
+    <span class="glow glow--blue2"></span>
+    <span class="glow glow--pink"></span>
+    <span class="veil"></span>
+    <span class="grain"></span>
   </div>
 
   <div class="cards" aria-hidden="true">
@@ -25,53 +30,49 @@ const cards = [
       </a>
     ))}
     <Badge class="hero__badge" size="clamp(200px, 15vw, 360px)" />
-    <div class="player">
-      <p class="player__label"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>On repeat</p>
-      <iframe
-        title={`${onRepeat.title} by ${onRepeat.artist} on Spotify`}
-        src={onRepeat.embed}
-        height="152"
-        loading="lazy"
-        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-      ></iframe>
-    </div>
+    <div class="deck"><Turntable /></div>
   </div>
 
   <div class="hero__content">
-    <Badge class="hero__badge--mobile" size={170} />
+    <div class="orbit">
+    <a href={u('/playground/digital-art')} class="mini mini--tl" tabindex="-1" aria-hidden="true"><img src={u('/images/digital-art/cutout.webp')} alt="" /></a>
+    <a href={u('/work/bloom')} class="mini mini--tr" tabindex="-1" aria-hidden="true"><img src={u('/images/bloom/cutout.webp')} alt="" /></a>
+    <a href={u('/playground/games')} class="mini mini--bl mini--card" tabindex="-1" aria-hidden="true"><img src={u('/images/games/cover.webp')} alt="" /></a>
+    <a href={u('/work/wicse-merch')} class="mini mini--br mini--card" tabindex="-1" aria-hidden="true"><img src={u('/images/wicse-merch/01.webp')} alt="" /></a>
     <svg class="arc" viewBox="0 0 300 60" aria-hidden="true">
       <path id="arc" d="M20,52 Q150,8 280,52" fill="none" />
       <text><textPath href="#arc" startOffset="50%" text-anchor="middle">Welcome to my world</textPath></text>
     </svg>
     <h1>
-      <svg class="stroke" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">
+      <svg class="saturn" viewBox="0 0 600 300" aria-hidden="true">
         <defs>
-          <linearGradient id="brush" x1="0" x2="1">
+          <linearGradient id="ring" x1="0" x2="1">
             <stop offset="0" stop-color="var(--pink)" />
             <stop offset="0.55" stop-color="var(--lilac)" />
             <stop offset="1" stop-color="var(--blue)" />
           </linearGradient>
+          <radialGradient id="globe" cx="0.38" cy="0.32" r="0.75">
+            <stop offset="0" stop-color="#fffafd" />
+            <stop offset="0.5" stop-color="#f6d3e6" />
+            <stop offset="0.82" stop-color="#dccdf6" />
+            <stop offset="1" stop-color="#b9cdf5" />
+          </radialGradient>
+          <radialGradient id="halo">
+            <stop offset="0.55" stop-color="#e6dcfb" stop-opacity="0.7" />
+            <stop offset="1" stop-color="#e6dcfb" stop-opacity="0" />
+          </radialGradient>
+          <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5" /></filter>
         </defs>
-        <path pathLength="1" d="M18 82 C 120 58, 210 96, 310 74 S 500 52, 584 70" />
+        <g transform="rotate(-9 300 150)">
+          <path class="ring ring--back" pathLength="1" d="M-10 130 A310 42 0 0 1 610 130" />
+          <circle cx="300" cy="150" r="250" fill="url(#halo)" />
+          <circle class="globe" cx="300" cy="150" r="168" fill="url(#globe)" filter="url(#soft)" />
+          <path class="ring ring--front" pathLength="1" d="M610 130 A310 42 0 0 1 -10 130" />
+        </g>
       </svg>
       <span>{site.name}</span>
     </h1>
     <p class="hero__role">{site.role}</p>
-
-    <div class="mix" data-style="hand" role="group" aria-label="What I do">
-      <a href={u('/work?filter=strategy')} class="chip" data-pull="pink" style="--c: var(--pink)">
-        <span class="dot"></span>Strategy
-      </a>
-      <span class="mix__op" aria-hidden="true">+</span>
-      <a href={u('/work?filter=ux')} class="chip" data-pull="blue" style="--c: var(--blue)">
-        <span class="dot"></span>Design
-      </a>
-      <span class="mix__result">
-        <span class="mix__op" aria-hidden="true">=</span>
-        <a href={u('/work')} class="chip chip--mix" data-pull="lilac">
-          <span class="dot"></span>the full picture
-        </a>
-      </span>
     </div>
 
     <div class="hero__cta">
@@ -81,6 +82,7 @@ const cards = [
       </a>
       <a href={u('/about')} class="btn btn--ghost">About me</a>
     </div>
+    <Badge class="hero__badge--mobile" size={150} />
   </div>
 </section>
 
@@ -101,42 +103,89 @@ const cards = [
     -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent);
     mask-image: linear-gradient(to bottom, #000 65%, transparent);
   }
-  .blob {
-    position: absolute; width: 46vmax; aspect-ratio: 1; border-radius: 50%;
-    filter: blur(70px); opacity: 0.5; mix-blend-mode: multiply;
-    transition: opacity 0.8s var(--ease), scale 0.9s var(--ease);
-    translate: calc(var(--px) * var(--k) * 1px) calc(var(--py) * var(--k) * 1px);
+  /* Aurora: soft bands of seven shades that sway and shift in place (no drifting blobs) */
+  .aurora {
+    position: absolute; inset: -25% -15%;
+    filter: blur(60px) saturate(1.15);
+    opacity: 0.6;
+    transition: opacity 0.8s var(--ease), filter 0.8s var(--ease);
   }
-  .blob--pink { --k: 120; background: var(--pink); left: -6vmax; top: 4%; animation: drift-a 22s ease-in-out infinite alternate; }
-  .blob--blue { --k: -100; background: var(--blue); right: -8vmax; top: 18%; animation: drift-b 26s ease-in-out infinite alternate; }
-  .blob--lilac { --k: 70; background: var(--lilac); left: 32%; bottom: -24vmax; opacity: 0.4; animation: drift-c 30s ease-in-out infinite alternate; }
-  @keyframes drift-a { to { transform: translate(14vw, 10vh) scale(1.08); } }
-  @keyframes drift-b { to { transform: translate(-12vw, 12vh) scale(0.94); } }
-  @keyframes drift-c { to { transform: translate(-8vw, -14vh) scale(1.12); } }
+  .aurora--a {
+    background:
+      linear-gradient(115deg, transparent 8%, #f7a8c8 22%, #f9c6dc 30%, transparent 44%),
+      linear-gradient(100deg, transparent 38%, #d6b4f2 50%, #b9a2ef 58%, transparent 70%),
+      linear-gradient(120deg, transparent 56%, #a9c8f7 68%, #7fa8ef 78%, #9fc1f6 86%, #cfe0fb 92%, transparent 100%);
+    background-size: 160% 100%;
+    animation: sway-a 24s ease-in-out infinite alternate;
+  }
+  .aurora--b {
+    background:
+      linear-gradient(70deg, transparent 15%, #fbd3e4 28%, transparent 40%),
+      linear-gradient(80deg, transparent 45%, #e5c9fa 55%, transparent 66%),
+      linear-gradient(60deg, transparent 68%, #bcd5fa 78%, transparent 90%);
+    background-size: 180% 100%;
+    mix-blend-mode: multiply; opacity: 0.45;
+    animation: sway-b 31s ease-in-out infinite alternate;
+  }
+  /* Soft color blobs that breathe in place (they grow and fade, they never travel) */
+  .glow { position: absolute; border-radius: 50%; filter: blur(70px); animation: breathe 14s ease-in-out infinite alternate; }
+  .glow--blue1 { width: 46vw; height: 38vw; right: -10vw; top: 2%; background: #9ec2f7; opacity: 0.55; }
+  .glow--blue2 { width: 38vw; height: 30vw; left: 18%; bottom: -14vw; background: #a8c6f8; opacity: 0.5; animation-delay: -5s; }
+  .glow--pink { width: 34vw; height: 30vw; left: -8vw; top: -6%; background: #f6a9c9; opacity: 0.45; animation-delay: -9s; }
+  @keyframes breathe { from { transform: scale(0.92); opacity: 0.38; } to { transform: scale(1.08); } }
+  /* Keeps the middle, behind the name, light for contrast */
+  .veil { position: absolute; inset: 0; background: radial-gradient(ellipse 34% 30% at 50% 47%, rgb(255 253 250 / 0.85), rgb(255 253 250 / 0.45) 55%, transparent 100%); }
+  @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
+  .grain {
+    position: absolute; inset: 0; opacity: 0.06; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  @keyframes sway-a {
+    0% { background-position: 0% 50%; transform: skewY(-4deg) scaleY(1); filter: blur(60px) hue-rotate(0deg) saturate(1.15); }
+    100% { background-position: 100% 50%; transform: skewY(5deg) scaleY(1.08); filter: blur(60px) hue-rotate(-14deg) saturate(1.25); }
+  }
+  @keyframes sway-b {
+    0% { background-position: 100% 50%; transform: skewY(6deg); }
+    100% { background-position: 0% 50%; transform: skewY(-5deg) scaleY(1.1); }
+  }
+  @media (prefers-reduced-motion: reduce) { .aurora { animation: none; } }
 
-  /* Hovering a chip pulls its color forward, like dipping a brush */
-  .hero[data-focus] .blob { opacity: 0.22; }
-  .hero[data-focus='pink'] .blob--pink,
-  .hero[data-focus='blue'] .blob--blue { opacity: 0.75; scale: 1.25; }
-  .hero[data-focus='lilac'] .blob { opacity: 0.6; scale: 1.1; }
+  /* Hovering a word warms or cools the whole sky a little */
+  .hero[data-focus='pink'] .aurora--a { filter: blur(60px) hue-rotate(12deg) saturate(1.4); }
+  .hero[data-focus='blue'] .aurora--a { filter: blur(60px) hue-rotate(-24deg) saturate(1.3); }
+  .hero[data-focus='lilac'] .aurora { opacity: 0.8; }
 
   /* ---- Center ---- */
   .hero__content { text-align: center; position: relative; z-index: 2; }
-  .arc { width: 230px; margin: 0 auto -6px; overflow: visible; }
+  .arc { width: 340px; margin: 0 auto 12px; overflow: visible; }
   .arc text { font-family: var(--sans); font-size: 17px; fill: var(--ink); }
   h1 { font-size: clamp(3.2rem, 8.6vw, 11rem); line-height: 1; padding-inline: 0.05em; position: relative; }
   h1 span { position: relative; }
 
-  /* A brush stroke of the three paints, swept in behind the name */
-  .stroke { position: absolute; left: -4%; width: 108%; top: 18%; height: 80%; overflow: visible; }
-  .stroke path {
-    fill: none; stroke: url(#brush); stroke-width: 34; stroke-linecap: round;
-    opacity: 0.45; mix-blend-mode: multiply;
+  /* A faded planet behind the name; the ring is the old brush swash */
+  .saturn { position: absolute; left: 50%; top: 62%; width: 112%; translate: -50% -50%; overflow: visible; z-index: -1; pointer-events: none; }
+  .orbit { position: relative; }
+  .mini { display: none; position: absolute; z-index: 3; }
+  .mini img { width: 100%; display: block; filter: drop-shadow(0 6px 8px rgb(20 26 77 / 0.22)); }
+  .mini--card { background: #fff; padding: 4px; border-radius: 8px; box-shadow: 0 8px 16px -6px rgb(20 26 77 / 0.3); }
+  .mini--card img { filter: none; border-radius: 5px; aspect-ratio: 4 / 3; object-fit: cover; }
+  .mini--tl { width: 14vw; left: 5%; top: 18px; rotate: -10deg; }
+  .mini--tr { width: 21vw; right: 3%; top: 26px; rotate: 8deg; }
+  .mini--bl { width: 19vw; left: 6%; bottom: 0; rotate: 6deg; }
+  .mini--br { width: 19vw; right: 6%; bottom: 6px; rotate: -5deg; }
+  .globe { opacity: 0.8; animation: globe 9s ease-in-out infinite alternate; transform-origin: 300px 150px; }
+  @keyframes globe { from { scale: 0.98; } to { scale: 1.02; } }
+  .ring {
+    fill: none; stroke: url(#ring); stroke-width: 20; stroke-linecap: butt;
+    opacity: 0.5; mix-blend-mode: multiply;
     stroke-dasharray: 1; stroke-dashoffset: 1;
-    animation: brush 1.6s var(--ease) 0.35s forwards;
+    animation: brush 1s var(--ease) forwards;
   }
+  .ring--back { opacity: 0.38; animation-delay: 0.3s; }
+  .ring--front { animation-delay: 1.2s; }
+  @media (prefers-reduced-motion: reduce) { .globe { animation: none; } .ring { animation: none; stroke-dashoffset: 0; } }
   @keyframes brush { to { stroke-dashoffset: 0; } }
-  .hero__role { margin: 18px 0 0; font-size: clamp(16px, 2vw, 19px); color: var(--ink); }
+  .hero__role { margin: 34px 0 0; font-size: clamp(16px, 2vw, 19px); color: var(--ink); }
 
   .mix { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 30px; }
   .mix__op { color: var(--muted); font-size: 18px; }
@@ -152,18 +201,12 @@ const cards = [
   .mix { gap: 12px; margin-top: 22px; }
   .mix__op { font-size: 15px; font-weight: 300; color: var(--muted); }
 
-  /* Smooth handwritten cursive */
-  .mix[data-style='hand'] .dot { display: none; }
-  .mix[data-style='hand'] { gap: 10px; }
-  .mix[data-style='hand'] .chip { font-family: 'Dancing Script', var(--hand); font-size: 30px; font-weight: 500; line-height: 1; color: var(--c, #8a5cd6); filter: brightness(0.85) saturate(1.3); }
-  .mix[data-style='hand'] .chip--mix { color: var(--navy); filter: none; }
-  .mix[data-style='hand'] .mix__op { font-family: 'Dancing Script', var(--hand); font-size: 28px; color: var(--navy); }
 
   .hero__cta { display: flex; gap: 12px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
 
   /* ---- Floating cards ---- */
   .cards { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
-  .card, .player, .cards :global(.hero__badge) { pointer-events: auto; position: absolute; }
+  .card, .deck, .cards :global(.hero__badge) { pointer-events: auto; position: absolute; }
   .card {
     width: clamp(150px, 15vw, 400px); border-radius: 14px; overflow: hidden;
     background: #fff; padding: 6px;
@@ -180,7 +223,7 @@ const cards = [
   .card--cutout { background: none; padding: 0; box-shadow: none; overflow: visible; border-radius: 0; width: clamp(130px, 12vw, 320px); }
   .card--wide { width: clamp(180px, 17vw, 440px); }
   .card--cutout img { aspect-ratio: auto; object-fit: contain; border-radius: 0; filter: drop-shadow(0 14px 18px rgb(20 26 77 / 0.25)); }
-  .c1 { --r: -8deg; --k: -26; --d: -1s; left: 7%; top: 5%; }
+  .c1 { --r: -8deg; --k: -26; --d: -1s; left: 7%; top: 5%; width: clamp(112px, 10vw, 270px); }
   .c2 { --r: 6deg; --k: -16; --d: -3s; left: 2%; top: 42%; }
   .c3 { --r: 7deg; --k: 22; --d: -2s; right: 5%; top: 10%; }
   .c4 { --r: -4deg; --k: 30; --d: -4s; right: 3%; top: 40%; }
@@ -190,20 +233,20 @@ const cards = [
   .cards :global(.hero__badge) { left: 9%; bottom: 6%; }
   .hero__content :global(.hero__badge--mobile) { display: none; margin: 0 auto 6px; }
 
-  /* A real (compact) Spotify player for what's on repeat */
-  .player {
-    right: 4%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 84px), calc(100% - 220px)); width: clamp(320px, 22vw, 480px);
-    padding: 8px 8px 8px; border-radius: 16px; background: #fff; rotate: 2deg;
-    box-shadow: 0 18px 40px -18px rgb(20 26 77 / 0.35);
+  /* Music: a photo-real turntable that plays the song when tapped */
+  .deck {
+    right: 16%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 72px), calc(100% - clamp(215px, 15.5vw, 310px)));
+    width: clamp(160px, 11vw, 230px); rotate: 3deg;
     transition: rotate 0.5s var(--ease);
   }
-  .player:hover { rotate: 0deg; }
-  .player__label { display: flex; align-items: center; gap: 8px; margin: 2px 6px 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-  .player iframe { display: block; width: 100%; height: 152px; border: 0; border-radius: 12px; }
-  .eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
-  .eq i { width: 3px; background: var(--pink); border-radius: 2px; animation: eq 1s ease-in-out infinite alternate; }
-  .eq i:nth-child(2) { background: var(--lilac); animation-delay: -0.4s; }
-  .eq i:nth-child(3) { background: var(--blue); animation-delay: -0.7s; }
+  .deck:hover { rotate: 0deg; }
+  .deck :global(.eq i) { animation-play-state: paused; }
+  .deck :global(.is-playing .eq i) { animation-play-state: running; }
+
+  :global(.eq) { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
+  :global(.eq i) { width: 3px; background: var(--pink); border-radius: 2px; animation: eq 1s ease-in-out infinite alternate; }
+  :global(.eq i:nth-child(2)) { background: var(--lilac); animation-delay: -0.4s; }
+  :global(.eq i:nth-child(3)) { background: var(--blue); animation-delay: -0.7s; }
   @keyframes eq { from { height: 3px; } to { height: 12px; } }
 
   @media (max-width: 1100px) {
@@ -212,9 +255,104 @@ const cards = [
   }
   @media (max-width: 860px) {
     .cards { display: none; }
-    .hero__content :global(.hero__badge--mobile) { display: block; }
+    .hero__content :global(.hero__badge--mobile) { display: block; margin: 44px auto 0; }
+    .mini { display: block; }
+    .orbit { padding: 64px 0 84px; }
+    .arc { width: 240px; }
+    h1 { font-size: 2.6rem; }
+    .saturn { width: 96%; }
+    .hero__role { margin-top: 26px; font-size: 15px; }
+    .hero__cta { margin-top: 22px; }
     .hero { min-height: auto; padding-top: 48px; }
-    .blob { width: 60vmax; opacity: 0.35; filter: blur(50px); }
-    .blob--lilac { opacity: 0.25; }
+    .aurora { opacity: 0.45; filter: blur(40px); }
   }
 </style>
+
+<script>
+  // Turntable: drives a hidden Spotify player through Spotify's Embed iFrame API.
+  // Logged-in visitors hear the full song; everyone else gets Spotify's 30-second preview.
+  type Ctrl = { togglePlay(): void; addListener(e: string, cb: (e: any) => void): void };
+  let api: Promise<any> | null = null;
+  const loadApi = () =>
+    (api ??= new Promise((resolve) => {
+      (window as any).onSpotifyIframeApiReady = (IFrameAPI: any) => resolve(IFrameAPI);
+      const s = document.createElement('script');
+      s.src = 'https://open.spotify.com/embed/iframe-api/v1';
+      s.async = true;
+      document.head.appendChild(s);
+    }));
+
+  const boot = () => {
+    document.querySelectorAll<HTMLElement>('[data-deck]').forEach((deck) => {
+      const btn = deck.querySelector<HTMLButtonElement>('[data-play]');
+      const host = deck.querySelector<HTMLElement>('[data-player]');
+      if (!btn || !host || deck.dataset.ready) return;
+      deck.dataset.ready = '1';
+      let ctrl: Ctrl | null = null;
+      let pending = false;
+      const set = (on: boolean) => {
+        deck.classList.toggle('is-playing', on);
+        btn.setAttribute('aria-pressed', String(on));
+      };
+      const prepare = () =>
+        loadApi().then((IFrameAPI) => {
+          if (ctrl || host.dataset.made) return;
+          host.dataset.made = '1';
+          const el = document.createElement('div');
+          host.appendChild(el);
+          IFrameAPI.createController(el, { uri: deck.dataset.uri, width: 300, height: 80 }, (c: Ctrl) => {
+            ctrl = c;
+            c.addListener('playback_update', (e) => set(!e.data.isPaused));
+            if (pending) { pending = false; c.togglePlay(); }
+          });
+        });
+      // Warm up the player as soon as someone shows interest, so the tap can start sound.
+      deck.addEventListener('pointerenter', prepare, { once: true });
+      deck.addEventListener('focusin', prepare, { once: true });
+      const toggle = () => {
+        set(!deck.classList.contains('is-playing'));
+        if (ctrl) ctrl.togglePlay();
+        else { pending = true; prepare(); }
+      };
+      btn.addEventListener('click', (e) => {
+        if (dragged) { dragged = false; e.preventDefault(); return; }
+        toggle();
+      });
+
+      // Spin the record by hand: drag it around and let go to start the song.
+      const vinyl = deck.querySelector<HTMLElement>('.tt__vinyl');
+      let turn = 0, last = 0, moved = 0, dragging = false, dragged = false;
+      const angle = (e: PointerEvent) => {
+        const r = vinyl!.getBoundingClientRect();
+        return Math.atan2(e.clientY - (r.top + r.height / 2), e.clientX - (r.left + r.width / 2)) * 180 / Math.PI;
+      };
+      btn.addEventListener('pointerdown', (e) => {
+        if (!vinyl) return;
+        prepare();
+        dragging = true; dragged = false; moved = 0; last = angle(e);
+        btn.setPointerCapture(e.pointerId);
+      });
+      btn.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        let d = angle(e) - last;
+        if (d > 180) d -= 360; else if (d < -180) d += 360;
+        last += d; turn += d; moved += Math.abs(d);
+        vinyl!.style.rotate = `${turn}deg`;
+        deck.classList.toggle('is-scratching', moved > 12);
+      });
+      const end = () => {
+        if (!dragging) return;
+        dragging = false;
+        deck.classList.remove('is-scratching');
+        if (moved > 12) {
+          dragged = true;
+          if (!deck.classList.contains('is-playing')) toggle();
+        }
+      };
+      btn.addEventListener('pointerup', end);
+      btn.addEventListener('pointercancel', end);
+    });
+  };
+  boot();
+  document.addEventListener('astro:page-load', boot);
+</script>

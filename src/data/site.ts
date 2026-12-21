@@ -117,4 +117,7 @@ export const onRepeat = {
   artist: 'Tame Impala',
   href: 'https://open.spotify.com/album/31qVWUdRrlb8thMvts0yYL',
   embed: 'https://open.spotify.com/embed/album/31qVWUdRrlb8thMvts0yYL',
+  // The song the turntable plays (through a hidden Spotify player)
+  track: 'Borderline',
+  uri: 'spotify:track:5hM5arv9KDbCHS0k9uqwjr',
 };

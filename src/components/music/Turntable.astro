@@ -1,0 +1,46 @@
+---
+// Photo-real pink turntable. Tapping it plays the song through a hidden Spotify player;
+// only the record (with its label) spins, the arm and lighting stay put.
+import { u } from '../../lib/url';
+import { onRepeat } from '../../data/site';
+---
+<div class="tt" data-deck data-uri={onRepeat.uri}>
+  <button class="tt__deck" type="button" data-play aria-pressed="false" aria-label={`Play ${onRepeat.track} by ${onRepeat.artist}`}>
+    <img draggable="false" class="tt__base" src={u('/images/music/turntable.webp')} alt="" width="754" height="738" />
+    <img draggable="false" class="tt__vinyl" src={u('/images/music/vinyl.webp')} alt="" width="599" height="599" />
+    <img draggable="false" class="tt__layer" src={u('/images/music/sheen.webp')} alt="" />
+    <img draggable="false" class="tt__layer" src={u('/images/music/tonearm.webp')} alt="" />
+  </button>
+  <p class="tt__cap">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span><b>{onRepeat.track}</b> · {onRepeat.artist}</span>
+  </p>
+  <p class="tt__hint" data-hint>tap or spin the record to play</p>
+  <div class="tt__player" data-player aria-hidden="true"></div>
+</div>
+
+<style>
+  .tt { display: grid; justify-items: center; gap: 6px; }
+  .tt__deck {
+    position: relative; display: block; width: 100%; aspect-ratio: 754 / 738;
+    padding: 0; border: 0; background: none; cursor: grab; touch-action: none;
+    filter: drop-shadow(0 18px 22px rgb(120 40 80 / 0.28));
+  }
+  .tt__deck img { position: absolute; display: block; user-select: none; -webkit-user-drag: none; pointer-events: none; }
+  .tt__base, .tt__layer { inset: 0; width: 100%; height: 100%; }
+  .tt__vinyl {
+    left: 4.907%; top: 10.163%; width: 79.443%; height: 81.165%;
+    animation: tt-spin 1.8s linear infinite; animation-play-state: paused;
+  }
+  .tt.is-playing .tt__vinyl { animation-play-state: running; }
+  .tt.is-scratching .tt__deck { cursor: grabbing; }
+  .tt.is-scratching .tt__vinyl { animation-play-state: paused; }
+  @keyframes tt-spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .tt__vinyl { animation-duration: 6s; } }
+  .tt__cap { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 13px; color: var(--navy); white-space: nowrap; }
+  .tt__cap b { font-weight: 600; }
+  .tt__hint { margin: -2px 0 0; font-size: 11px; color: var(--muted); }
+  .tt.is-playing .tt__hint { visibility: hidden; }
+  /* The real Spotify player lives off-screen; the turntable is its remote control */
+  .tt__player { position: fixed; left: -10000px; top: 0; width: 300px; height: 80px; }
+</style>
