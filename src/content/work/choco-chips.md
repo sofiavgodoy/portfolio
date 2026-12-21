@@ -14,7 +14,7 @@ lenses:
     - label: "The business"
       text: "Thrifting and reselling on Depop and eBay."
     - label: "Growth"
-      text: "A 1,000-person audience and a few thousand dollars in profit on Depop; $1,000 on eBay from August to September 2023."
+      text: "1,000+ followers, a 65% sell-through rate, a 20% profit margin and 35+ five-star reviews. On eBay, $1,000 in sales from August to September 2023."
     - label: "Skills"
       text: "Pricing, advertising, audience targeting, inventory, customer service, and fulfillment."
   designer:

@@ -1,9 +1,9 @@
 ---
 title: "Universal Destinations & Experiences"
-kicker: "Digital Asset Management Intern · Global Brand & Commercial"
+kicker: "Digital Asset Librarian Intern · Global Brand & Commercial"
 disciplines: ["strategy", "ux"]
 year: "2026"
-summary: "Researched 35 years of Halloween Horror Nights imagery and kept creative teams around the world supplied from a library of 8M+ assets."
+summary: "Researched 35 years of Halloween Horror Nights imagery and filled about 35 asset requests for teams around the world from a library of 8M+ assets."
 card: "35 years of Halloween Horror Nights imagery, from 8M+ assets."
 featured: true
 order: 2
@@ -16,7 +16,7 @@ lenses:
     - label: "HHN 35th anniversary"
       text: "Found archived imagery from every year of Halloween Horror Nights since 1991 for an anniversary news segment."
     - label: "Global requests"
-      text: "Sourced assets for teams across Islands of Adventure, Epic Universe, and Universal Japan."
+      text: "Filled about 35 asset requests for domestic and international teams, including Beijing and Universal Studios Japan, and recommended intake and metadata workflow improvements."
     - label: "Takeaway"
       text: "Creative storytelling depends on the systems behind it: clear information, careful research, reliable handoffs."
   designer:
@@ -35,7 +35,7 @@ lenses:
 
 During my time at Universal Destinations and Experiences, I worked under the old team name of BrimWorks in the Marketing and Sales Department, which is now called the Global Brand and Commercial team.
 
-I was a Digital Asset Management Intern for the Summer of 2026. My work ranged from researching decades of Halloween Horror Nights imagery to fulfilling asset requests, preparing metadata, and improving how files were organized for upload. Working within a library of more than 8 million assets taught me that creative storytelling depends on the systems behind it: clear information, careful research, and reliable handoffs.
+I was a Digital Asset Librarian Intern from June to August 2026. My work ranged from researching decades of Halloween Horror Nights imagery to fulfilling asset requests, preparing metadata, and improving how files were organized for upload. Working within a library of more than 8 million assets taught me that creative storytelling depends on the systems behind it: clear information, careful research, and reliable handoffs.
 
 </div>
 

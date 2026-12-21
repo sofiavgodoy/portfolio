@@ -4,7 +4,7 @@ kicker: "Brand Ambassador · Short-form video"
 disciplines: ["strategy", "visual"]
 year: "2026"
 summary: "About 20 TikToks introducing the Ditto app to college students, in my own voice."
-card: "About 20 TikToks introducing Ditto to college students."
+card: "About 20 TikToks, around 1,000 views each."
 featured: true
 order: 6
 cover: "/images/ditto/cover.webp"
@@ -15,7 +15,7 @@ lenses:
     - label: "Approach"
       text: "Short-form storytelling from a college student's point of view."
     - label: "Output"
-      text: "About 20 TikTok videos in Spring 2026."
+      text: "About 20 TikTok videos in Spring 2026, averaging around 1,000 views each, and about 100 followers."
   designer:
     - label: "Format"
       text: "Short-form vertical video."

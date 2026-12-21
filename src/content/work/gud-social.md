@@ -4,7 +4,7 @@ kicker: "Social Media Director · UF's UX/UI club"
 disciplines: ["visual", "strategy"]
 year: "2025"
 summary: "Templates, collab posts, and analytics-driven content for UF's user design club."
-card: "Templates, collabs and analytics-driven posts for UF's design club."
+card: "126K Instagram views in a month for UF's design club."
 featured: false
 order: 7
 cover: "/images/social-media/cover.webp"
@@ -14,6 +14,8 @@ lenses:
       text: "Social Media Director for UF's UX/UI club for one semester."
     - label: "Growth"
       text: "Used Instagram and LinkedIn analytics, keywords for SEO, and grids for GEO to improve outreach."
+    - label: "Results"
+      text: "In one month (Aug 28 to Sep 26, 2025) the Instagram got about 126K views and reached 9,378 accounts, up 376%. LinkedIn page traffic grew 114% over the same period."
     - label: "Partnerships"
       text: "Collaboration posts with other UF organizations for events."
   designer:
