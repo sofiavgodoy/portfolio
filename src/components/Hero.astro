@@ -235,7 +235,7 @@ const cards = [
 
   /* Music: a photo-real turntable that plays the song when tapped */
   .deck {
-    right: 13%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 40px), calc(100% - clamp(230px, 17vw, 330px)));
+    right: 16%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 72px), calc(100% - clamp(215px, 15.5vw, 310px)));
     width: clamp(160px, 11vw, 230px); rotate: 3deg;
     transition: rotate 0.5s var(--ease);
   }
@@ -309,11 +309,48 @@ const cards = [
       // Warm up the player as soon as someone shows interest, so the tap can start sound.
       deck.addEventListener('pointerenter', prepare, { once: true });
       deck.addEventListener('focusin', prepare, { once: true });
-      btn.addEventListener('click', () => {
+      const toggle = () => {
         set(!deck.classList.contains('is-playing'));
         if (ctrl) ctrl.togglePlay();
         else { pending = true; prepare(); }
+      };
+      btn.addEventListener('click', (e) => {
+        if (dragged) { dragged = false; e.preventDefault(); return; }
+        toggle();
       });
+
+      // Spin the record by hand: drag it around and let go to start the song.
+      const vinyl = deck.querySelector<HTMLElement>('.tt__vinyl');
+      let turn = 0, last = 0, moved = 0, dragging = false, dragged = false;
+      const angle = (e: PointerEvent) => {
+        const r = vinyl!.getBoundingClientRect();
+        return Math.atan2(e.clientY - (r.top + r.height / 2), e.clientX - (r.left + r.width / 2)) * 180 / Math.PI;
+      };
+      btn.addEventListener('pointerdown', (e) => {
+        if (!vinyl) return;
+        prepare();
+        dragging = true; dragged = false; moved = 0; last = angle(e);
+        btn.setPointerCapture(e.pointerId);
+      });
+      btn.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        let d = angle(e) - last;
+        if (d > 180) d -= 360; else if (d < -180) d += 360;
+        last += d; turn += d; moved += Math.abs(d);
+        vinyl!.style.rotate = `${turn}deg`;
+        deck.classList.toggle('is-scratching', moved > 12);
+      });
+      const end = () => {
+        if (!dragging) return;
+        dragging = false;
+        deck.classList.remove('is-scratching');
+        if (moved > 12) {
+          dragged = true;
+          if (!deck.classList.contains('is-playing')) toggle();
+        }
+      };
+      btn.addEventListener('pointerup', end);
+      btn.addEventListener('pointercancel', end);
     });
   };
   boot();
