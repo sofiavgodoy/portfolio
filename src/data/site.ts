@@ -2,9 +2,6 @@
 // Leave a value as '' to hide it from the site.
 
 export const site = {
-  // Work cards: 'role' puts the job title big; 'project' puts the project name big.
-  // Preview the other one on any page with ?cards=role or ?cards=project.
-  cards: 'project' as 'role' | 'project',
   name: 'Sofia Godoy',
   role: 'Research-driven marketer & UX/UI designer',
   school: 'University of Florida · Marketing + Digital Arts & Sciences · Graduating August 2027',

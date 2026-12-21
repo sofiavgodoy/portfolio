@@ -5,7 +5,7 @@ disciplines: ["strategy", "ux"]
 year: "2026"
 summary: "Researched 35 years of Halloween Horror Nights imagery and filled about 35 asset requests for teams around the world from a library of 8M+ assets."
 card: "35 years of Halloween Horror Nights imagery, from 8M+ assets."
-role: "Digital Asset Librarian Intern"
+role: "Digital Asset Librarian"
 org: "Universal Destinations & Experiences"
 logo: "/images/logos/li/universal.webp"
 when: "Jun – Aug 2026"

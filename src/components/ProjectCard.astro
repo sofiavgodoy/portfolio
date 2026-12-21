@@ -28,16 +28,8 @@ const wash = colors.length > 1 ? `linear-gradient(135deg, ${colors.join(', ')})`
     <div class="pcard__body">
       {role ? (
         <>
-          <div class="pcard__who">
-            {logo ? <img class="pcard__logo" src={u(logo)} alt="" loading="lazy" /> : <span class="pcard__logo pcard__logo--blank" aria-hidden="true">{(org ?? title).charAt(0)}</span>}
-            <span class="pcard__whotext">
-              <span class="v-project"><b>{role}</b>{org && ` · ${org}`}</span>
-              <span class="v-role"><b>{org ?? title}</b>{when && ` · ${when}`}</span>
-            </span>
-          </div>
-          <h3><span class="v-project">{title}</span><span class="v-role">{role}</span></h3>
-          <p class="pcard__kicker v-role">{list.length > 0 && <Swatches list={list} />}<span>{title}</span></p>
-          <p class="pcard__kicker v-project">{list.length > 0 && <Swatches list={list} />}<span>{when ?? kicker}</span></p>
+          <p class="pcard__kicker">{list.length > 0 && <Swatches list={list} />}<span>{org ?? title}</span></p>
+          <h3>{role}</h3>
         </>
       ) : (
         <>
@@ -71,13 +63,4 @@ const wash = colors.length > 1 ? `linear-gradient(135deg, ${colors.join(', ')})`
   .pcard__kicker { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 12px; color: var(--muted); }
   h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); margin-top: 6px; }
   .pcard__summary { margin: 8px 0 0; font-size: 14px; color: var(--ink); opacity: 0.85; }
-  .pcard__who { display: flex; align-items: center; gap: 10px; }
-  .pcard__logo { flex: none; width: 30px; height: 30px; border-radius: 8px; object-fit: cover; box-shadow: 0 0 0 1px var(--line); background: #fff; }
-  .pcard__logo--blank { display: grid; place-items: center; font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--navy); background: var(--surface-2); }
-  .pcard__whotext { font-size: 12px; line-height: 1.35; color: var(--muted); }
-  .pcard__whotext b { font-weight: 600; color: var(--navy); }
-  .pcard__who + h3 { margin-top: 10px; }
-  .pcard__kicker.v-role, .pcard__kicker.v-project { margin-top: 6px; }
-  /* Two layouts, picked by the grid's data-cards attribute */
-  :global([data-cards='project']) .v-role, :global([data-cards='role']) .v-project { display: none; }
 </style>
