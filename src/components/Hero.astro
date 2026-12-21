@@ -192,7 +192,7 @@ const cards = [
 
   /* A real (compact) Spotify player for what's on repeat */
   .player {
-    right: 4%; top: calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 84px); width: clamp(320px, 22vw, 480px);
+    right: 4%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 84px), calc(100% - 220px)); width: clamp(320px, 22vw, 480px);
     padding: 8px 8px 8px; border-radius: 16px; background: #fff; rotate: 2deg;
     box-shadow: 0 18px 40px -18px rgb(20 26 77 / 0.35);
     transition: rotate 0.5s var(--ease);
