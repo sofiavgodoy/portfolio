@@ -1,6 +1,11 @@
 ---
 import { u } from '../lib/url';
 import Badge from './Badge.astro';
+import Turntable from './music/Turntable.astro';
+import IPod from './music/IPod.astro';
+
+// Music card style: 'turntable' or 'ipod'
+const music: 'turntable' | 'ipod' = 'turntable';
 import { site, onRepeat } from '../data/site';
 
 // Tilted "polaroid" cards that float around the name, linking into the work.
@@ -25,17 +30,8 @@ const cards = [
       </a>
     ))}
     <Badge class="hero__badge" size="clamp(200px, 15vw, 360px)" />
-    <div class="deck" data-deck>
-      <button class="deck__table" type="button" aria-pressed="false" aria-label={`Play ${onRepeat.track} by ${onRepeat.artist}`}>
-        <span class="deck__vinyl"><span class="deck__label"></span></span>
-        <span class="deck__arm" aria-hidden="true"></span>
-      </button>
-      <div class="deck__meta">
-        <p class="deck__kicker"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>On repeat</p>
-        <p class="deck__title">{onRepeat.track}</p>
-        <p class="deck__artist">{onRepeat.artist}</p>
-        <a class="deck__link" href={onRepeat.href} target="_blank" rel="noopener">Open in Spotify ↗</a>
-      </div>
+    <div class={`deck deck--${music}`} data-deck>
+      {music === 'turntable' ? <Turntable /> : <IPod />}
       <div class="deck__bar" hidden data-src={onRepeat.trackEmbed}></div>
     </div>
   </div>
@@ -211,60 +207,23 @@ const cards = [
   .cards :global(.hero__badge) { left: 9%; bottom: 6%; }
   .hero__content :global(.hero__badge--mobile) { display: none; margin: 0 auto 6px; }
 
-  /* Record player: tap the vinyl to spin it, drop the arm and open a small Spotify bar */
+  /* Music card: a pink turntable (or music player). Pressing play opens a small Spotify bar */
   .deck {
-    right: 4%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 70px), calc(100% - 190px));
-    display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 14px;
-    width: clamp(250px, 17vw, 340px); padding: 12px 14px 12px 12px;
-    border-radius: 18px; background: #fff; rotate: 2deg;
-    box-shadow: 0 18px 40px -18px rgb(20 26 77 / 0.35);
-    transition: rotate 0.5s var(--ease);
+    right: 3%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 60px), calc(100% - 200px));
+    width: clamp(300px, 21vw, 420px); rotate: 2deg;
+    transition: rotate 0.5s var(--ease), translate 0.5s var(--ease);
   }
   .deck:hover { rotate: 0deg; }
-  .deck.is-playing { translate: 0 -92px; z-index: 3; }
-  .deck__table {
-    position: relative; width: 96px; aspect-ratio: 1; border: 0; padding: 8px; cursor: pointer;
-    border-radius: 14px; background: linear-gradient(145deg, #f6eef6, #e7e2f3);
-    box-shadow: inset 0 0 0 1px var(--line);
-  }
-  .deck__vinyl {
-    display: block; width: 100%; height: 100%; border-radius: 50%;
-    background:
-      radial-gradient(circle, transparent 0 30%, rgb(255 255 255 / 0.06) 31% 32%, transparent 33% 40%, rgb(255 255 255 / 0.05) 41% 42%, transparent 43% 52%, rgb(255 255 255 / 0.06) 53% 54%, transparent 55% 64%, rgb(255 255 255 / 0.05) 65% 66%, transparent 67%),
-      conic-gradient(from 30deg, #1d1b2e, #2c2a40, #1d1b2e 25%, #34314a 40%, #1d1b2e 55%, #2c2a40 75%, #1d1b2e);
-    box-shadow: 0 4px 10px -4px rgb(20 26 77 / 0.5);
-    display: grid; place-items: center;
-    animation: spin-vinyl 2.4s linear infinite; animation-play-state: paused;
-  }
-  .deck__label {
-    width: 36%; aspect-ratio: 1; border-radius: 50%;
-    background: radial-gradient(circle, #fff 0 9%, transparent 10%), linear-gradient(160deg, #f2a35e, #d9583b 55%, #8c2f2a);
-  }
-  .deck__arm {
-    position: absolute; top: 6px; right: 5px; width: 4px; height: 52px; border-radius: 3px;
-    background: linear-gradient(#cfc8dc, #9e96b3); transform-origin: 50% 4px; rotate: -4deg;
-    transition: rotate 0.6s var(--ease);
-  }
-  .deck__arm::before { content: ''; position: absolute; top: -4px; left: -4px; width: 12px; height: 12px; border-radius: 50%; background: #b9b1cc; }
-  .deck__arm::after { content: ''; position: absolute; bottom: -3px; left: -2px; width: 8px; height: 10px; border-radius: 2px; background: var(--navy); }
-  .deck.is-playing .deck__vinyl { animation-play-state: running; }
-  .deck.is-playing .deck__arm { rotate: 24deg; }
-  .deck__meta p { margin: 0; }
-  .deck__kicker { display: flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-  .deck__title { margin-top: 6px !important; font-family: var(--serif); font-size: 18px; color: var(--navy); line-height: 1.1; }
-  .deck__artist { font-size: 13px; color: var(--muted); }
-  .deck__link { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 600; color: var(--navy); }
-  .deck__bar { grid-column: 1 / -1; }
+  .deck.is-playing { translate: 0 -96px; z-index: 3; }
+  .deck__bar { margin-top: 8px; padding: 6px; border-radius: 16px; background: #fff; box-shadow: 0 12px 28px -16px rgb(20 26 77 / 0.35); }
   .deck__bar :global(iframe) { display: block; width: 100%; height: 80px; border: 0; border-radius: 12px; }
-  .eq i { animation-play-state: paused; }
-  .deck.is-playing .eq i { animation-play-state: running; }
-  @keyframes spin-vinyl { to { transform: rotate(360deg); } }
-  @media (prefers-reduced-motion: reduce) { .deck__vinyl { animation: none; } }
+  .deck :global(.eq i) { animation-play-state: paused; }
+  .deck.is-playing :global(.eq i) { animation-play-state: running; }
 
-  .eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
-  .eq i { width: 3px; background: var(--pink); border-radius: 2px; animation: eq 1s ease-in-out infinite alternate; }
-  .eq i:nth-child(2) { background: var(--lilac); animation-delay: -0.4s; }
-  .eq i:nth-child(3) { background: var(--blue); animation-delay: -0.7s; }
+  :global(.eq) { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
+  :global(.eq i) { width: 3px; background: var(--pink); border-radius: 2px; animation: eq 1s ease-in-out infinite alternate; }
+  :global(.eq i:nth-child(2)) { background: var(--lilac); animation-delay: -0.4s; }
+  :global(.eq i:nth-child(3)) { background: var(--blue); animation-delay: -0.7s; }
   @keyframes eq { from { height: 3px; } to { height: 12px; } }
 
   @media (max-width: 1100px) {
@@ -283,7 +242,7 @@ const cards = [
   // Record player: first tap loads the small Spotify bar; each tap toggles the spin.
   const boot = () => {
     document.querySelectorAll<HTMLElement>('[data-deck]').forEach((deck) => {
-      const btn = deck.querySelector<HTMLButtonElement>('.deck__table');
+      const btn = deck.querySelector<HTMLButtonElement>('[data-play]');
       const bar = deck.querySelector<HTMLElement>('.deck__bar');
       if (!btn || !bar || btn.dataset.ready) return;
       btn.dataset.ready = '1';

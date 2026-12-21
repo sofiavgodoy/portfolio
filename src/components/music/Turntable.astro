@@ -1,0 +1,91 @@
+---
+// Pink turntable, seen from above. The record spins and the tonearm drops while playing.
+import { onRepeat } from '../../data/site';
+---
+<div class="tt">
+  <button class="tt__deck" type="button" data-play aria-pressed="false" aria-label={`Play ${onRepeat.track} by ${onRepeat.artist}`}>
+    <svg viewBox="0 0 230 180" aria-hidden="true">
+      <defs>
+        <radialGradient id="tt-vinyl" cx="50%" cy="50%" r="50%">
+          <stop offset="0.3" stop-color="#e9a9c0" />
+          <stop offset="0.85" stop-color="#d98aa8" />
+          <stop offset="1" stop-color="#c97898" />
+        </radialGradient>
+        <linearGradient id="tt-sheen" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity="0" />
+          <stop offset="0.45" stop-color="#fff" stop-opacity="0.45" />
+          <stop offset="0.55" stop-color="#fff" stop-opacity="0" />
+        </linearGradient>
+        <linearGradient id="tt-label" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f2a35e" />
+          <stop offset="0.55" stop-color="#d9583b" />
+          <stop offset="1" stop-color="#8c2f2a" />
+        </linearGradient>
+      </defs>
+      <!-- platter shadow + rim -->
+      <circle cx="92" cy="92" r="80" fill="#000" opacity="0.12" transform="translate(2 4)" />
+      <circle cx="92" cy="92" r="80" fill="#e7b3c6" stroke="#d79ab2" stroke-width="1.2" />
+      <g class="tt__vinyl">
+        <circle cx="92" cy="92" r="76" fill="url(#tt-vinyl)" />
+        {[70, 64, 58, 52, 46, 40].map((r) => (
+          <circle cx="92" cy="92" r={r} fill="none" stroke="#b86d8c" stroke-opacity="0.28" stroke-width="0.8" />
+        ))}
+        <circle cx="92" cy="92" r="76" fill="url(#tt-sheen)" opacity="0.6" />
+        <circle cx="92" cy="92" r="28" fill="url(#tt-label)" />
+        <circle cx="92" cy="92" r="28" fill="none" stroke="#fff" stroke-opacity="0.35" />
+        <path d="M76 86 q16 -8 32 0" stroke="#fff" stroke-opacity="0.45" stroke-width="1.2" fill="none" />
+      </g>
+      <circle cx="92" cy="92" r="2.4" fill="#cfd3da" stroke="#8d93a0" stroke-width="0.6" />
+      <!-- tonearm: base, counterweight, arm, headshell -->
+      <circle cx="190" cy="34" r="13" fill="#2a2730" />
+      <circle cx="190" cy="34" r="7" fill="#45414d" />
+      <g class="tt__arm">
+        <rect x="183" y="6" width="14" height="16" rx="3" fill="#24212a" />
+        <path d="M190 34 L190 112 L168 146" fill="none" stroke="#2a2730" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M190 34 L190 112 L168 146" fill="none" stroke="#fff" stroke-opacity="0.25" stroke-width="1" />
+        <rect x="158" y="142" width="16" height="11" rx="2" fill="#1f1c24" transform="rotate(-34 166 147)" />
+        <rect x="160" y="150" width="6" height="4" fill="#d9d9de" transform="rotate(-34 166 147)" />
+      </g>
+      <!-- arm rest -->
+      <rect x="205" y="98" width="8" height="18" rx="2" fill="#d99db4" />
+    </svg>
+  </button>
+  <div class="tt__side">
+    <p class="tt__kicker"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>On repeat</p>
+    <p class="tt__title">{onRepeat.track}</p>
+    <p class="tt__artist">{onRepeat.artist}</p>
+    <div class="tt__controls" aria-hidden="true"><span class="knob"></span><span class="switch"><i></i><i></i></span></div>
+    <a class="tt__link" href={onRepeat.href} target="_blank" rel="noopener">Open in Spotify ↗</a>
+  </div>
+  <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+</div>
+
+<style>
+  .tt {
+    position: relative; display: grid; grid-template-columns: 58% 1fr; align-items: center;
+    padding: 12px 14px 12px 10px; border-radius: 16px;
+    background: linear-gradient(160deg, #fad6e3 0%, #f4c2d4 55%, #eeb2c7 100%);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.7), inset 0 -3px 0 rgb(170 80 120 / 0.12), 0 18px 34px -16px rgb(120 40 80 / 0.45);
+  }
+  .tt__deck { display: block; padding: 0; border: 0; background: none; cursor: pointer; }
+  .tt__deck svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .tt__vinyl { transform-box: fill-box; transform-origin: center; animation: tt-spin 1.8s linear infinite; animation-play-state: paused; }
+  .tt__arm { transform-box: view-box; transform-origin: 190px 34px; rotate: -9deg; transition: rotate 0.7s cubic-bezier(.3,.7,.2,1); }
+  :global(.is-playing) .tt__vinyl { animation-play-state: running; }
+  :global(.is-playing) .tt__arm { rotate: 15deg; }
+  @keyframes tt-spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .tt__vinyl { animation: none; } }
+  .tt__side { padding-left: 4px; }
+  .tt__side p { margin: 0; }
+  .tt__kicker { display: flex; align-items: center; gap: 6px; font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #a8577a; }
+  .tt__title { margin-top: 6px !important; font-family: var(--serif); font-size: 17px; line-height: 1.1; color: var(--navy); }
+  .tt__artist { font-size: 12px; color: #8e5a74; }
+  .tt__controls { display: flex; align-items: center; gap: 10px; margin: 10px 0 8px; }
+  .knob { width: 16px; height: 16px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #f1c4d4 60%, #d99db4); box-shadow: 0 1px 2px rgb(0 0 0 / 0.2); }
+  .switch { display: inline-flex; gap: 3px; padding: 3px; border-radius: 3px; background: #2a2730; }
+  .switch i { width: 5px; height: 8px; border-radius: 1px; background: #8c8796; }
+  :global(.is-playing) .switch i:first-child { background: #7ee0a0; }
+  .tt__link { font-size: 11px; font-weight: 700; color: var(--navy); }
+  .screw { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff, #d99db4); box-shadow: inset 0 0 0 1px rgb(160 80 110 / 0.25); }
+  .s1 { top: 7px; left: 7px; } .s2 { top: 7px; right: 7px; } .s3 { bottom: 7px; left: 7px; } .s4 { bottom: 7px; right: 7px; }
+</style>
