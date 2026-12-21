@@ -4,6 +4,7 @@ kicker: "Project Coordinator · App design & 3D outfits"
 disciplines: ["ux", "strategy", "visual"]
 year: "2026"
 summary: "Led an 8-person team to research, design, and build “The Dressing Room,” a digital closet app with 3D avatar outfits."
+card: "Led an 8-person team to build a 3D digital closet app."
 featured: true
 order: 4.5
 cover: "/images/digital-closet/cover.webp"

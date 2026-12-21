@@ -22,8 +22,8 @@ const keys = Object.keys(disciplines) as Discipline[];
       <ProjectCard
         href={`/work/${p.id}`}
         title={p.data.title}
-        kicker={p.data.kicker}
-        summary={p.data.summary}
+        kicker={p.data.kicker.split(' · ')[0]}
+        summary={p.data.card ?? p.data.summary}
         cover={p.data.cover}
         list={p.data.disciplines}
         delay={(i % 2) * 0.08}

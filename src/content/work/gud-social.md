@@ -4,6 +4,7 @@ kicker: "Social Media Director · UF's UX/UI club"
 disciplines: ["visual", "strategy"]
 year: "2025"
 summary: "Templates, collab posts, and analytics-driven content for UF's user design club."
+card: "Templates, collabs and analytics-driven posts for UF's design club."
 featured: false
 order: 7
 cover: "/images/social-media/cover.webp"

@@ -4,6 +4,7 @@ kicker: "Adobe · Campus ambassador"
 disciplines: ["strategy", "visual"]
 year: "2026"
 summary: "Adobe Student Ambassador at the University of Florida. Full case study coming soon."
+card: "Student ambassador for Adobe at UF."
 featured: false
 order: 2.7
 cover: "/images/adobe/cover.webp"

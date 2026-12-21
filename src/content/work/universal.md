@@ -4,6 +4,7 @@ kicker: "Digital Asset Management Intern · Global Brand & Commercial"
 disciplines: ["strategy", "ux"]
 year: "2026"
 summary: "Researched 35 years of Halloween Horror Nights imagery and kept creative teams around the world supplied from a library of 8M+ assets."
+card: "35 years of Halloween Horror Nights imagery, from 8M+ assets."
 featured: true
 order: 2
 cover: "/images/universal/cover.webp"
