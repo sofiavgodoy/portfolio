@@ -41,7 +41,8 @@ npm run build      # outputs to dist/
 
 | What | Where |
 | --- | --- |
-| Name, contact links, skills, involvement pins, awards, experience | `src/data/site.ts` |
+| Name, contact links, skills, involvement pins, awards, experience, About-page camera roll | `src/data/site.ts` |
+| Logo and favicon | `public/logo/`, `public/favicon.svg` |
 | Work case studies | `src/content/work/*.md` |
 | Playground pieces | `src/content/playground/*.md` |
 | Images | `public/images/<project>/` |

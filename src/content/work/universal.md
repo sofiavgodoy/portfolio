@@ -51,3 +51,15 @@ I was also responsible, with my team, to respond to various asset requests from 
 In my role I also was responsible, with my team, to audit and edit mass batches of assets. We gathered the assets from hard drives from Universal Creative Popcorn teams, and cleaned and categorized metadata in Excel, used VLOOKUP, edited scripts to extract metadata and flatten file views. Then we uploaded the updated metadata files into the Digital Asset Management software for widespread use. My intern partner Athena Alonso and I also contributed ideas about intake and metadata practices.
 
 ![](/images/universal/02.webp)
+
+### Life as an intern
+
+<div class="gallery">
+
+![Sofia in front of the Universal globe](/images/universal/03.webp)
+
+![The intern team outside Universal Orlando](/images/universal/04.webp)
+
+![Welcome to BrimWorks: Sofia's intern desk sign](/images/universal/05.webp)
+
+</div>

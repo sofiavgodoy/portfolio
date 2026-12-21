@@ -9,12 +9,13 @@ export const site = {
   badge: 'UF STUDENT · MARKETING · DIGITAL ARTS · ',
 };
 
-// TODO(Sofia): fill in email, LinkedIn and resume, and confirm Instagram handles.
+// Contact links match the ones on the Adobe Portfolio site. TODO(Sofia): add the resume PDF.
 export const contact = [
-  { label: 'Email', value: '', href: '' },
-  { label: 'LinkedIn', value: '', href: '' },
+  { label: 'Email', value: 'sofia.godoy@ufl.edu', href: 'mailto:sofia.godoy@ufl.edu' },
+  { label: 'LinkedIn', value: 'in/sofiavgodoy', href: 'https://www.linkedin.com/in/sofiavgodoy/' },
+  { label: 'Instagram', value: '@sofiavgodoy', href: 'https://www.instagram.com/sofiavgodoy/' },
   { label: 'TikTok', value: '@sofia_gator', href: 'https://www.tiktok.com/@sofia_gator' },
-  { label: 'Instagram', value: '', href: '' },
+  { label: 'GitHub', value: 'sofiavgodoy', href: 'https://github.com/sofiavgodoy' },
   { label: 'Resume', value: 'Download PDF', href: '' },
 ].filter((c) => c.href);
 
@@ -65,8 +66,8 @@ export const experience = [
 export const involvement = [
   { pin: 'DSSD', org: 'Data Science for Sustainability', role: 'Co-founder', d: 'ux' as Discipline },
   { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline },
-  { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Grace Hopper, Chicago', d: 'visual' as Discipline },
-  { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip', d: 'strategy' as Discipline },
+  { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Grace Hopper, Chicago', d: 'visual' as Discipline, logo: '/images/logos/wicse.webp', href: '/work/wicse-merch' },
+  { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip', d: 'strategy' as Discipline, logo: '/images/logos/ama.webp', dark: true },
   { pin: 'NHS', org: 'National Honor Society', role: 'Math & reading tutor', d: 'strategy' as Discipline },
 ];
 
@@ -75,6 +76,31 @@ export const awards = [
   { title: 'Runner-up, Best Design', where: 'UF Design-A-thon (Bloom)' },
   { title: 'Runner-up team', where: 'NCDMC, Nashville' },
   { title: 'Class winner, digital marketing case study', where: 'Cordelia Biosciences' },
+];
+
+// "Camera roll" on the About page: photos from events, trips and everyday life.
+// Leave a caption as '' for no label.
+export const cameraRoll: { src: string; caption: string }[] = [
+  { src: '/images/camera-roll/01.webp', caption: 'Grace Hopper Celebration 2025' },
+  { src: '/images/camera-roll/02.webp', caption: 'GHC 2025' },
+  { src: '/images/camera-roll/03.webp', caption: 'Runner-up team, NCDMC' },
+  { src: '/images/camera-roll/04.webp', caption: 'Microsoft' },
+  { src: '/images/camera-roll/05.webp', caption: 'IAAPA Expo' },
+  { src: '/images/camera-roll/06.webp', caption: 'Adobe portfolio workshop' },
+  { src: '/images/camera-roll/07.webp', caption: '' },
+  { src: '/images/camera-roll/08.webp', caption: '' },
+  { src: '/images/camera-roll/09.webp', caption: '' },
+  { src: '/images/camera-roll/10.webp', caption: '' },
+  { src: '/images/camera-roll/11.webp', caption: '' },
+  { src: '/images/camera-roll/12.webp', caption: '' },
+  { src: '/images/camera-roll/13.webp', caption: '' },
+  { src: '/images/camera-roll/14.webp', caption: 'The Met, NYC' },
+  { src: '/images/camera-roll/15.webp', caption: 'Brooklyn Bridge' },
+  { src: '/images/camera-roll/16.webp', caption: '' },
+  { src: '/images/camera-roll/17.webp', caption: '' },
+  { src: '/images/camera-roll/18.webp', caption: '' },
+  { src: '/images/camera-roll/19.webp', caption: '' },
+  { src: '/images/camera-roll/20.webp', caption: '' },
 ];
 
 export const offTheClock = ['Junk journaling', 'Art', 'Movies', 'Gaming', 'Thrifting'];

@@ -1,5 +1,6 @@
 ---
 import { contact, site } from '../data/site';
+import { u } from '../lib/url';
 const year = new Date().getFullYear();
 ---
 <footer class="footer" id="contact">
@@ -20,7 +21,7 @@ const year = new Date().getFullYear();
     </ul>
   </div>
   <div class="footer__base">
-    <span class="footer__name">{site.name}</span>
+    <span class="footer__name"><img src={u('/logo/sg-logo.svg')} alt="" width="38" height="24" />{site.name}</span>
     <span>© {year} · Designed & built from scratch</span>
   </div>
 </footer>
@@ -52,5 +53,6 @@ const year = new Date().getFullYear();
     display: flex; flex-direction: column; align-items: center; gap: 4px;
     padding: 80px 16px 36px; font-size: 13px; color: var(--muted);
   }
-  .footer__name { font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--pink-ink); }
+  .footer__name { font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--pink-ink); display: inline-flex; align-items: center; gap: 8px; }
+  .footer__name img { height: 24px; width: auto; }
 </style>

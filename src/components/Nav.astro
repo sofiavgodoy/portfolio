@@ -7,7 +7,10 @@ const is = (p: string) => (p === '/' ? path === '/' : path.startsWith(p));
   <nav class="nav__inner" aria-label="Main">
     <a href={u('/work')} class:list={['nav__link', { active: is('/work') }]}>Work</a>
     <a href={u('/about')} class:list={['nav__link', { active: is('/about') }]}>About</a>
-    <a href={u('/')} class="nav__name" aria-label="Sofia Godoy, home">Sofia Godoy</a>
+    <a href={u('/')} class="nav__name" aria-label="Sofia Godoy, home">
+      <img class="nav__logo" src={u('/logo/sg-logo.svg')} alt="" width="52" height="33" />
+      <span>Sofia Godoy</span>
+    </a>
     <a href={u('/playground')} class:list={['nav__link', { active: is('/playground') }]}>Playground</a>
     <a href="#contact" class="nav__link">Contact</a>
   </nav>
@@ -42,12 +45,19 @@ const is = (p: string) => (p === '/' ? path === '/' : path.startsWith(p));
   .nav__name {
     font-family: var(--serif); font-style: italic; font-size: 21px;
     color: var(--pink-ink); text-decoration: none; white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 8px;
   }
+  .nav__logo { height: 33px; width: auto; transition: rotate 0.6s var(--ease), scale 0.6s var(--ease); }
+  .nav__name:hover .nav__logo { rotate: -12deg; scale: 1.08; }
   @media (max-width: 560px) {
     .nav__inner { gap: 14px; }
     .nav__name { order: -1; font-size: 18px; margin-right: auto; }
     .nav__inner { justify-content: flex-end; }
     .nav__link { font-size: 13px; }
+    .nav__logo { height: 28px; }
+  }
+  @media (max-width: 440px) {
+    .nav__name span { display: none; }
   }
   @media (max-width: 380px) {
     .nav__link[href='#contact'] { display: none; }
