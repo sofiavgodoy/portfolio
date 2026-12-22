@@ -6,19 +6,18 @@ import Hero from '../components/Hero.astro';
 import Marquee from '../components/Marquee.astro';
 import WorkGrid from '../components/WorkGrid.astro';
 import Skills from '../components/Skills.astro';
-import { kindWords } from '../data/site';
+import { kindWords, peek } from '../data/site';
 
 const work = (await getCollection('work', (p) => !p.data.draft && p.data.listed)).sort((a, b) => a.data.order - b.data.order);
 const featured = work.filter((p) => p.data.featured);
-const play = (await getCollection('playground', (p) => !p.data.draft)).sort((a, b) => a.data.order - b.data.order);
 
-const peek = [
-  ...work.map((p) => ({ src: p.data.peek ?? p.data.cover, href: `/work/${p.id}`, alt: p.data.title })),
-  ...play.map((p) => ({ src: p.data.cover, href: `/playground/${p.id}`, alt: p.data.title })),
-];
 ---
 <Base>
   <Hero />
+
+  <section class="intro wrap" aria-label="About Sofia">
+    <p data-reveal><span class="intro__hi">Hi, I’m Sofia.</span> I’m a Marketing and Digital Arts & Sciences student at UF, and I like doing both halves of a project: the research that figures out what people need, and the design that shows it to them. Right now I design web pages for the UF College of Medicine Office of Research and analyze data at The Agency at UF. This past summer I was a Digital Asset Librarian intern at Universal.</p>
+  </section>
 
   <section class="peek">
     <p class="peek__title" data-reveal>Sneak peek of my work</p>
@@ -52,6 +51,9 @@ const peek = [
 </Base>
 
 <style>
+  .intro { padding: clamp(36px, 6vw, 64px) var(--gutter) clamp(8px, 2vw, 16px); }
+  .intro p { max-width: 62ch; margin: 0 auto; text-align: center; font-size: clamp(1.02rem, 1.6vw, 1.15rem); line-height: 1.7; color: var(--ink); }
+  .intro__hi { display: block; margin-bottom: 6px; font-family: var(--serif); font-style: italic; font-size: clamp(1.5rem, 2.8vw, 2rem); color: var(--navy); }
   .peek { padding-top: 20px; }
   .peek__title {
     text-align: center; font-family: var(--serif); font-style: italic;

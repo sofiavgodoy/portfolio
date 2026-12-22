@@ -3,6 +3,7 @@ title: "Product Label Design"
 kicker: "Pattern & packaging · Photoshop"
 kind: "Coursework"
 order: 11
+draft: true
 cover: "/images/product-label/05.webp"
 ---
 

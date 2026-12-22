@@ -1,6 +1,6 @@
 ---
 import { u } from '../lib/url';
-interface Props { items: { src: string; href: string; alt: string }[] }
+interface Props { items: { src: string; href: string; alt: string; video?: string }[] }
 const { items } = Astro.props;
 ---
 <!-- Slow, steady scroll: about 6 seconds per picture, however many there are. -->
@@ -9,7 +9,11 @@ const { items } = Astro.props;
     {[...items, ...items].map((it, i) => (
       <li aria-hidden={i >= items.length ? 'true' : undefined}>
         <a href={u(it.href)} tabindex={i >= items.length ? -1 : undefined}>
-          <img src={u(it.src)} alt={i >= items.length ? '' : it.alt} loading="lazy" decoding="async" />
+          {it.video ? (
+            <video src={u(it.video)} poster={u(it.src)} muted loop playsinline autoplay preload="metadata" aria-label={i >= items.length ? undefined : it.alt} aria-hidden={i >= items.length ? 'true' : undefined}></video>
+          ) : (
+            <img src={u(it.src)} alt={i >= items.length ? '' : it.alt} loading="lazy" decoding="async" />
+          )}
         </a>
       </li>
     ))}
@@ -29,11 +33,27 @@ const { items } = Astro.props;
   .marquee li:nth-child(odd) { translate: 0 10px; }
   .marquee a { display: block; border-radius: 16px; overflow: hidden; transition: scale 0.5s var(--ease); }
   .marquee a:hover { scale: 1.04; }
-  .marquee img { height: clamp(170px, 22vw, 250px); width: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--surface); }
+  .marquee img, .marquee video { display: block; height: clamp(170px, 22vw, 250px); width: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--surface); }
   /* Tablets: smaller peek tiles */
-  @media (min-width: 700px) and (max-width: 1180px) { .marquee img { height: clamp(130px, 15vw, 170px); } }
+  @media (min-width: 700px) and (max-width: 1180px) { .marquee img, .marquee video { height: clamp(130px, 15vw, 170px); } }
   @keyframes scroll { to { transform: translateX(calc(-50% - 9px)); } }
   @media (prefers-reduced-motion: reduce) {
     .marquee { overflow-x: auto; }
   }
 </style>
+
+<script>
+  // Clips play only while on screen, and stay on their first frame for reduced motion.
+  const vids = document.querySelectorAll<HTMLVideoElement>('.marquee video');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    vids.forEach((v) => { v.autoplay = false; v.pause(); });
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        const v = e.target as HTMLVideoElement;
+        if (e.isIntersecting) v.play().catch(() => {}); else v.pause();
+      });
+    });
+    vids.forEach((v) => { v.muted = true; io.observe(v); });
+  }
+</script>

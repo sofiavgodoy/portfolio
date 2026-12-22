@@ -2,7 +2,7 @@
 title: "Text Masking"
 kicker: "Typography & motion · After Effects"
 kind: "Motion"
-order: 6
+order: 11.5
 cover: "/images/text-masking/01.webp"
 ---
 
