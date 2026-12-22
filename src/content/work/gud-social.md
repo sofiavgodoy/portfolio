@@ -11,7 +11,8 @@ logo: "/images/logos/li/gud.webp"
 when: "Aug 2025 – Jan 2026"
 featured: false
 order: 7
-cover: "/images/social-media/cover.webp"
+cover: "/images/social-media/card.webp"
+peek: "/images/social-media/cover.webp"
 brief:
   who: "Gator User Design (GUD), UF's UX/UI club."
   what: "Social Media Director: templates, collab posts and analytics-driven content."

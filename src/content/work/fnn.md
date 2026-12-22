@@ -14,7 +14,7 @@ order: 1
 cover: "/images/fnn/cover.webp"
 brief:
   who: "Fire Neural Network (FNN), a wildfire and outage-prevention tech company. Two designers, including me, plus FNN's developer."
-  what: "Marketing and Design Intern. I redesigned FNN's website after its rebrand, and made LinkedIn posts, newsletters and brand assets."
+  what: "Marketing and Design Intern. I redesigned FNN's website after its rebrand, worked on the rebrand and brand guidelines, and made LinkedIn posts and newsletters."
   when: "Sep 2024 – Jun 2026"
   where: "UF Innovate, Gainesville, FL"
   why: "The old site only spoke to wildfire agencies. After the rebrand, FNN also needed to reach utility companies."
@@ -80,7 +80,7 @@ We completed this redesign and implementation project in 2 months, for a live we
 
 ### Also at FNN: LinkedIn posts and newsletters
 
-Alongside the website, I designed FNN's LinkedIn posts and newsletters: partnership announcements, promos for the conferences and courses the team spoke at, and data posts like the 2025 lightning season recap. Those social campaigns are part of what drove the 120% increase in engagement.
+Alongside the website, I designed FNN's LinkedIn posts: partnership announcements, promos for the conferences and courses the team spoke at, and data posts like the 2025 lightning season recap. Those social posts and the newsletters below are part of what drove the 120% increase in engagement.
 
 <div class="gallery gallery--three">
 
@@ -98,9 +98,63 @@ Alongside the website, I designed FNN's LinkedIn posts and newsletters: partners
 
 </div>
 
-<!-- Newsletters go here when Sofia sends them, e.g.
-![Newsletter: ...](/images/fnn/newsletter-01.webp)
+### Newsletters: how the design grew
+
+I designed FNN's monthly newsletters in Figma with Luis Pagan, Nicole Williams and Ariana Valle, under Caroline Comeau, and they went out through Brevo. Seeing them in order shows how the look changed as the brand did. The screenshots use placeholder text for privacy.
+
+**Before the rebrand.** Dark and warm, with the original mountain-and-flame logo.
+
+<div class="gallery">
+
+![Early FNN newsletter header: Finding fires lightning fast](/images/fnn/newsletter-v1-header.webp)
+
+![Early FNN newsletter: 2024 Technology Company of the Year finalist](/images/fnn/newsletter-v1-award.webp)
+
+![Early FNN newsletter: operational HRL detector world map](/images/fnn/newsletter-v1-world-map.webp)
+
+![Early FNN newsletter: recent hotspots](/images/fnn/newsletter-v1-hotspots.webp)
+
+</div>
+
+**After the rebrand.** Light blue, the new FNN mark, and more room for photos and events.
+
+<div class="gallery gallery--three">
+
+![FNN newsletter header after the rebrand: Stay ahead of the storm](/images/fnn/newsletter-v2-header.webp)
+
+![FNN newsletter announcing the rebrand, old logo to new](/images/fnn/newsletter-v2-rebrand.webp)
+
+![FNN newsletter: DistribuTech International 2025](/images/fnn/newsletter-v2-distributech.webp)
+
+</div>
+
+<!-- Most recent newsletters (Sofia is sending full-page screenshots). Add as:
+<div class="gallery gallery--three">
+
+![Recent FNN newsletter: ...](/images/fnn/newsletter-v3-01.webp)
+
+</div>
 -->
+
+### The FNN rebrand
+
+I worked heavily on FNN's rebrand as part of the team: the move from Fire Neural Network's mountain-and-flame logo to the FNN lightning mark, plus the brand guidelines that explain how to use it. The guidelines live in the company's onboarding booklet and cover the logo system, logo do's and don'ts, color palette, Montserrat typography and photography. I also researched new merch orders and office decor in the new branding, and designed internal presentation templates.
+
+<div class="gallery gallery--slides">
+
+![Brand guidelines: Identity, evolution through time from the old logo to FNN](/images/fnn/brand-identity.webp)
+
+![Brand guidelines: the FNN logo system, main, secondary and alternate logos](/images/fnn/brand-logo.webp)
+
+![Brand guidelines: logo usage and common incorrect uses](/images/fnn/brand-logo-usage.webp)
+
+![Brand guidelines: color palette, FNN blue, black and white](/images/fnn/brand-palette.webp)
+
+![Brand guidelines: primary typography, Montserrat](/images/fnn/brand-typography.webp)
+
+![Brand guidelines: photography principles](/images/fnn/brand-photography.webp)
+
+</div>
 
 ### Women in Tech & Entrepreneurship conference
 
