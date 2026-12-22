@@ -103,6 +103,8 @@ function lightbox() {
     img.alt = el.alt;
     cap.textContent = el.alt;
     dlg.dataset.single = all.length < 2 ? 'true' : 'false';
+    dlg.dataset.tall = el.naturalWidth && el.naturalHeight / el.naturalWidth > 2.2 ? 'true' : 'false';
+    dlg.querySelector('.lightbox__fig')?.scrollTo(0, 0);
   };
   all.forEach((el, i) => el.addEventListener('click', () => { show(i); dlg.showModal(); }));
   dlg.querySelector('.lightbox__nav--prev')?.addEventListener('click', () => show(at - 1));
@@ -116,7 +118,7 @@ function lightbox() {
 
 // Case-study media eases in as you scroll to it, like the rest of the page.
 function proseMedia() {
-  document.querySelectorAll<HTMLElement>('.cs .prose > p:has(> img), .cs .prose .gallery > p, .cs .prose > .split, .cs .prose > .embed').forEach((el, i) => {
+  document.querySelectorAll<HTMLElement>('.cs .prose > p:has(> img), .cs .prose .gallery > p, .cs .prose > .split, .cs .prose > .embed, .cs .prose .mail').forEach((el, i) => {
     if (!el.hasAttribute('data-reveal')) {
       el.setAttribute('data-reveal', '');
       el.style.setProperty('--delay', `${(i % 3) * 0.06}s`);

@@ -100,41 +100,20 @@ Alongside the website, I designed FNN's LinkedIn posts: partnership announcement
 
 ### Newsletters: how the design grew
 
-I designed FNN's monthly newsletters in Figma with Luis Pagan, Nicole Williams and Ariana Valle, under Caroline Comeau, and they went out through Brevo. Seeing them in order shows how the look changed as the brand did. The screenshots use placeholder text for privacy.
+I designed FNN's monthly newsletters in Figma with Luis Pagan, Nicole Williams and Ariana Valle, under Caroline Comeau, and they went out through Brevo. Seeing them in order shows how the look changed as the brand did. The older ones use placeholder text for privacy.
 
-**Before the rebrand.** Dark and warm, with the original mountain-and-flame logo.
+Scroll inside each email to read it, or tap it to open the whole thing.
 
-<div class="gallery">
-
-![Early FNN newsletter header: Finding fires lightning fast](/images/fnn/newsletter-v1-header.webp)
-
-![Early FNN newsletter: 2024 Technology Company of the Year finalist](/images/fnn/newsletter-v1-award.webp)
-
-![Early FNN newsletter: operational HRL detector world map](/images/fnn/newsletter-v1-world-map.webp)
-
-![Early FNN newsletter: recent hotspots](/images/fnn/newsletter-v1-hotspots.webp)
-
+<div class="mails mails--two">
+<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Before the rebrand</span></div><div class="mail__subj">Finding fires lightning fast</div><div class="mail__body" tabindex="0" aria-label="Finding fires lightning fast, scrollable"><img src="/portfolio/images/fnn/newsletter-v1-full.webp" alt="Early FNN newsletter, before the rebrand: Finding fires lightning fast, Technology Company of the Year finalist, global HRL detector map and recent hotspots" loading="lazy" decoding="async" /></div><figcaption>Before the rebrand: dark and warm, with the original mountain-and-flame logo.</figcaption></figure>
+<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">After the rebrand</span></div><div class="mail__subj">Stay ahead of the storm</div><div class="mail__body" tabindex="0" aria-label="Stay ahead of the storm, scrollable"><img src="/portfolio/images/fnn/newsletter-v2-header.webp" alt="FNN newsletter header after the rebrand: Stay ahead of the storm" loading="lazy" decoding="async" /><img src="/portfolio/images/fnn/newsletter-v2-rebrand.webp" alt="FNN newsletter section announcing the rebrand, old logo to new" loading="lazy" decoding="async" /><img src="/portfolio/images/fnn/newsletter-v2-distributech.webp" alt="FNN newsletter section: DistribuTech International 2025" loading="lazy" decoding="async" /></div><figcaption>After the rebrand: light blue, the new FNN mark, more room for photos and events.</figcaption></figure>
 </div>
 
-**After the rebrand.** Light blue, the new FNN mark, and more room for photos and events.
-
-<div class="gallery gallery--three">
-
-![FNN newsletter header after the rebrand: Stay ahead of the storm](/images/fnn/newsletter-v2-header.webp)
-
-![FNN newsletter announcing the rebrand, old logo to new](/images/fnn/newsletter-v2-rebrand.webp)
-
-![FNN newsletter: DistribuTech International 2025](/images/fnn/newsletter-v2-distributech.webp)
-
+<div class="mails mails--three">
+<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Latest</span></div><div class="mail__subj">Verizon-MIT Disaster Resilience Award</div><div class="mail__body" tabindex="0" aria-label="Verizon-MIT Disaster Resilience Award, scrollable"><img src="/portfolio/images/fnn/newsletter-latest-a.webp" alt="Recent FNN newsletter: Verizon-MIT Disaster Resilience Award, growth in the South, 40 Under 40, FNN Wildfire Hub and FountaiNN picks" loading="lazy" decoding="async" /></div><figcaption>Latest: the Verizon x MIT Solve prize issue.</figcaption></figure>
+<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Latest</span></div><div class="mail__subj">Scaling coverage to meet risk</div><div class="mail__body" tabindex="0" aria-label="Scaling coverage to meet risk, scrollable"><img src="/portfolio/images/fnn/newsletter-latest-b.webp" alt="Recent FNN newsletter: Scaling coverage to meet risk, full Florida coverage, ForeFlight integration, thank you to Florida Forest Service pilots" loading="lazy" decoding="async" /></div><figcaption>Latest: the full Florida coverage issue.</figcaption></figure>
+<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Latest</span></div><div class="mail__subj">Showcasing our 100% success rate</div><div class="mail__body" tabindex="0" aria-label="Showcasing our 100% success rate, scrollable"><img src="/portfolio/images/fnn/newsletter-latest-c.webp" alt="Recent FNN newsletter: The Weather Channel feature, finding threats before disaster strikes, FNN selects D-Link, Forbes Under 30 Summit" loading="lazy" decoding="async" /></div><figcaption>Latest: The Weather Channel and D-Link issue.</figcaption></figure>
 </div>
-
-<!-- Most recent newsletters (Sofia is sending full-page screenshots). Add as:
-<div class="gallery gallery--three">
-
-![Recent FNN newsletter: ...](/images/fnn/newsletter-v3-01.webp)
-
-</div>
--->
 
 ### The FNN rebrand
 
