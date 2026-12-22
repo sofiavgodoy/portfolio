@@ -3,7 +3,7 @@
 
 export const site = {
   name: 'Sofia Godoy',
-  role: 'Research-driven marketer & UX/UI designer',
+  role: 'Marketing Researcher and UX/UI Designer',
   school: 'University of Florida · Marketing + Digital Arts & Sciences · Graduating August 2027',
   description:
     'Sofia Godoy is a research-driven marketer and UX/UI designer at the University of Florida, blending strategy and design for entertainment, fashion, tech for good, and more.',
