@@ -154,25 +154,25 @@ export const onRepeat = {
 
 // Homepage "Sneak peek" strip, hand-picked: real work rather than logos.
 // `video` tiles are short muted loops made from the project's own screens; `src` is their poster.
-export const peek: { src: string; href: string; alt: string; video?: string }[] = [
-  { src: '/images/fnn/01.webp', href: '/work/fnn', alt: 'The Fire Neural Network homepage I designed' },
-  { src: '/videos/uf-hackathon-scroll.webp', video: '/videos/uf-hackathon-scroll.mp4', href: '/work/uf-office-of-research', alt: 'Scrolling through the IC3 Hackathon 2026 page' },
-  { src: '/images/childrens-book/01.webp', href: '/playground/childrens-book', alt: 'The Butterfly Cycle, my award-winning children’s book' },
-  { src: '/images/universal/cover-work.webp', href: '/work/universal', alt: 'My Universal archive research process' },
-  { src: '/videos/wicse-process.webp', video: '/videos/wicse-process.mp4', href: '/work/wicse-merch', alt: 'The WiCSE shirt going from sketch to final design' },
+export const peek: { src: string; href?: string; alt: string; still?: string; pos?: string }[] = [
+  { src: '/images/fnn/01.webp', pos: 'left center', href: '/work/fnn', alt: 'The Fire Neural Network homepage I designed' },
+  { src: '/images/peek/uf-hackathon-scroll.webp', still: '/images/peek/uf-hackathon-scroll-still.webp', href: '/work/uf-office-of-research', alt: 'Scrolling through the IC3 Hackathon 2026 page' },
+  { src: '/images/uf-research/events/vr-demo.webp', href: '/work/uf-office-of-research', alt: 'A VR demo at a College of Medicine AI event, photographed by me' },
+  { src: '/images/peek/fabric-library.webp', alt: 'Fabric Library app screens, a class project in progress' },
   { src: '/images/animations/cover.webp', href: '/playground/animations', alt: 'Meme Museum character animation' },
   { src: '/images/adobe/presenting.webp', href: '/work/adobe-ambassador', alt: 'Presenting an Adobe workshop' },
   { src: '/images/cordelia/mock-feed.webp', href: '/work/cordelia', alt: 'Mock Instagram feed for Cordelia Biosciences' },
-  { src: '/images/obsession/01.webp', href: '/playground/obsession', alt: 'Still from my Obsession motion piece' },
-  { src: '/videos/bloom-screens.webp', video: '/videos/bloom-screens.mp4', href: '/work/bloom', alt: 'Screens from the Bloom website' },
-  { src: '/images/the-agency/cover-research.webp', href: '/work/inquire-capitalism', alt: 'Client meeting at The Agency at UF' },
+  { src: '/images/peek/fnn-lightning.webp', still: '/images/peek/fnn-lightning-still.webp', href: '/work/fnn', alt: 'My animated FNN post on the 2025 lightning season' },
+  { src: '/images/peek/bloom-screens.webp', still: '/images/peek/bloom-screens-still.webp', href: '/work/bloom', alt: 'Screens from the Bloom website' },
+  { src: '/images/digital-art/06.webp', href: '/playground/digital-art', alt: 'A digital illustration of a red-haired girl' },
   { src: '/images/games/cover.webp', href: '/playground/games', alt: 'Waddle Hero, a game I built' },
   { src: '/images/ditto/peek.webp', href: '/work/ditto', alt: 'My Ditto TikTok videos' },
-  { src: '/images/digital-closet/peek.webp', href: '/work/digital-closet', alt: 'Digital Closet app screens' },
+  { src: '/images/digital-closet/17.webp', pos: 'left center', href: '/work/digital-closet', alt: '3D outfit models for the Digital Closet app' },
+  { src: '/images/adobe/student-spaces-flyer.webp', pos: 'center 22%', href: '/work/adobe-ambassador', alt: 'The Adobe Student Spaces flyer I designed' },
+  { src: '/images/digital-closet/peek.webp', pos: 'left center', href: '/work/digital-closet', alt: 'Digital Closet app screens' },
   { src: '/images/digital-art/cover.webp', href: '/playground/digital-art', alt: 'Strawberry sheep illustration' },
+  { src: '/images/photography/18.webp', href: '/playground/photography', alt: 'A photo I took at an aquarium window' },
   { src: '/images/vero-beach-film-festival/cover-festival.webp', href: '/work/vero-beach-film-festival', alt: 'The Vero Beach Film Festival white party' },
   { src: '/images/social-media/02.webp', href: '/work/gud-social', alt: 'A GUD event graphic I designed' },
-  { src: '/images/jellycat/cover.webp', href: '/work/jellycat-passport', alt: 'Jellycat Passport app home screen' },
-  { src: '/images/healing-eyes-ad/01.webp', href: '/playground/healing-eyes-ad', alt: 'Healing Eyes product ad' },
-  { src: '/images/online-businesses/cover-shop.webp', href: '/work/choco-chips', alt: 'My Depop shop' },
+  { src: '/images/online-businesses/cover-shop.webp', pos: 'left center', href: '/work/choco-chips', alt: 'My Depop shop' },
 ];
