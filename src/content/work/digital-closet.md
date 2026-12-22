@@ -1,6 +1,6 @@
 ---
 title: "Digital Closet"
-kicker: "Project Coordinator · App design & 3D outfits"
+kicker: "Project Coordinator · App design & team lead"
 disciplines: ["ux", "strategy", "visual"]
 year: "2026"
 summary: "Led an 8-person team to research, design, and build “The Dressing Room,” a digital closet app with 3D avatar outfits."
@@ -34,7 +34,7 @@ lenses:
     - label: "Process"
       text: "Interviews → persona → lo-fi and hi-fi screens per flow → 3D avatar studio → coded prototype and usability tests."
     - label: "Tools"
-      text: "Figma, Jira, Discord, Google Docs, Maya, and Blender."
+      text: "Figma, Jira, Discord and Google Docs. The team's 3D work used Maya and Blender."
     - label: "Deliverable"
       text: "A live web prototype, a demo video, and two 3D avatar models with outfit samples."
 ---
@@ -99,7 +99,7 @@ With eight people, communication was everything. I set up roles for each member 
 
 ### 3D modeling
 
-Our avatar studio was modeled in Maya, textured, and exported from Blender as GLB files so the outfits could appear on the website.
+My teammate Jenny built the 3D avatar studio and outfits: modeled in Maya, textured, and exported from Blender as GLB files so the outfits could appear on the website.
 
 <div class="gallery">
 
