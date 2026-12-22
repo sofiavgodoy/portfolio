@@ -82,8 +82,6 @@ Scheduling across eight people and balancing everyone's deadlines was the hardes
 
 ![Assigning roles](/images/digital-closet/04.webp)
 
-![Project timeline](/images/digital-closet/05.webp)
-
 ![Jira task manager](/images/digital-closet/06.webp)
 
 </div>
@@ -98,13 +96,9 @@ I set up the Figma sections and built the persona, user journey and sitemap. The
 
 ![Persona](/images/digital-closet/09.webp)
 
-![Visuals: logo, color palette and mood board](/images/digital-closet/08.webp)
-
 ![Home screen and Recreate a Look](/images/digital-closet/10.webp)
 
 ![My Closet and Add Item pages](/images/digital-closet/12.webp)
-
-![Saved Looks page](/images/digital-closet/14.webp)
 
 ![Recommend a Look](/images/digital-closet/15.webp)
 

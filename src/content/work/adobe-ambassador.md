@@ -55,8 +55,6 @@ Our portfolio workshop walked students through using Adobe tools to build a stro
 
 ![The ambassador team at the portfolio workshop](/images/adobe/workshop-team.webp)
 
-![Team introductions at the start of the workshop](/images/adobe/introductions.webp)
-
 ![Workshop guests with Adobe zines](/images/adobe/workshop-guests.webp)
 
 </div>
@@ -73,12 +71,8 @@ For a bigger social event we ran Adobe Bingo, with snacks, stickers, pins and pr
 
 ![The swag table: popcorn, stickers, pins and pennants](/images/adobe/swag-table.webp)
 
-![Students at Adobe Bingo](/images/adobe/event-crowd.webp)
-
 ![Watching the Adobe MAX opening keynote with the team](/images/adobe/adobe-max.webp)
 
 ![The Adobe Student Spaces event flyer I designed, with Her Campus](/images/adobe/student-spaces-flyer.webp)
-
-![My Adobe Student Ambassador card](/images/adobe/ambassador-card.webp)
 
 </div>

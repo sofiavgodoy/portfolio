@@ -49,13 +49,7 @@ links:
 
 Through The Agency at UF, I researched how the Vero Beach Film Festival and its year-round parent brand, Film Vero, could attract Gen Z moviegoers and emerging filmmakers, without losing their existing patrons and local arts community.
 
-<div class="gallery gallery--pair">
-
-![Vero Beach Film Festival research](/images/vero-beach-film-festival/01.webp)
-
 ![Vero Beach Film Festival research](/images/vero-beach-film-festival/02.webp)
-
-</div>
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Research</span></div>
 

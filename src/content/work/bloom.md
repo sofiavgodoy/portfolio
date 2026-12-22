@@ -51,8 +51,6 @@ links:
 
 At Gator User Design's Design-A-thon, the brief was to create an online platform that serves a community purpose or unites students on campus. My partner and I designed Bloom, a website that connects people with nearby cleanups, climate events and political action, so getting involved feels easy and personal.
 
-![Bloom](/images/bloom/01.webp)
-
 <div class="embed embed--video"><iframe src="https://www-ccv.adobe.io/v1/player/ccv/GLttQgQxar3/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View" loading="lazy" allowfullscreen title="Bloom video"></iframe></div>
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Research and planning</span></div>
@@ -78,10 +76,6 @@ In the 24-hour sprint we designed a full set of pages and a clickable prototype 
 ![Bloom page design](/images/bloom/05.webp)
 
 ![Bloom page design](/images/bloom/06.webp)
-
-![Bloom page design](/images/bloom/07.webp)
-
-![Bloom page design](/images/bloom/08.webp)
 
 </div>
 

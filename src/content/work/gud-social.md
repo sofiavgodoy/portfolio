@@ -54,10 +54,6 @@ For one semester I was Social Media Director for Gator User Design, UF’s UX/UI
 
 ![Intro to Figma workshop](/images/social-media/04.webp)
 
-![Figma Auto Layout workshop](/images/social-media/01.webp)
-
-![GUD’s Instagram grid of event posts](/images/social-media/29.webp)
-
 ![GUD LinkedIn post recapping the first GBM](/images/social-media/06.webp)
 
 </div>
@@ -71,8 +67,6 @@ The goal was better outreach on Instagram and LinkedIn. I used Instagram and Lin
 <div class="gallery gallery--slides gallery--compact">
 
 ![Instagram views dashboard](/images/social-media/12.webp)
-
-![Views trending up](/images/social-media/11.webp)
 
 ![LinkedIn visitor highlights](/images/social-media/14.webp)
 
@@ -107,15 +101,11 @@ I design several versions before picking one. For a Sock-tember drive promotion,
 
 ![Sock-tember variation](/images/social-media/20.webp)
 
-![Sock-tember variation](/images/social-media/22.webp)
-
 ![Sock-tember variation](/images/social-media/23.webp)
 
 ![Sock-tember final poster](/images/social-media/24.webp)
 
 ![Sock-tember variation](/images/social-media/25.webp)
-
-![Sock-tember story variation](/images/social-media/16.webp)
 
 </div>
 
@@ -133,10 +123,6 @@ Before GUD, I designed posts for my high school’s National Honor Society, wher
 
 ![NHS Diapers for Cupid](/images/social-media/08.webp)
 
-![NHS Children’s Book drive](/images/social-media/10.webp)
-
 ![NHS Instagram profile](/images/social-media/26.webp)
-
-![NHS Instagram grid](/images/social-media/28.webp)
 
 </div>

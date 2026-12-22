@@ -114,10 +114,6 @@ The club shared the photos in an Instagram carousel and a set of stories. I didn
 
 ![Story graphic: designed by Sofia Godoy](/images/wicse-merch/02.webp)
 
-![Story graphic: free for members with 4+ points](/images/wicse-merch/05.webp)
-
-![Story graphic: pick up at GBM 3, November 3rd](/images/wicse-merch/03.webp)
-
 ![Instagram post: 26-27 WiCSE t-shirts](/images/wicse-merch/04.webp)
 
 </div>
@@ -130,18 +126,8 @@ I also helped make WiCSE phone charms to go with the shirts. I turned the cat an
 
 <div class="gallery gallery--slides gallery--compact">
 
-![Cat charm artwork](/images/wicse-merch/charm-01.webp)
-
-![Laptop charm artwork](/images/wicse-merch/charm-02.webp)
-
 ![Finished beaded phone charm](/images/wicse-merch/charm-05.webp)
 
-</div>
-
-<div class="gallery gallery--slides gallery--compact">
-
 ![Cat charm colorways](/images/wicse-merch/charm-03.webp)
-
-![Laptop charm colorways](/images/wicse-merch/charm-04.webp)
 
 </div>

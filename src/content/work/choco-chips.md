@@ -67,8 +67,6 @@ Since 2020 I've thrifted and resold clothing, jewelry and books as choco_chips o
 
 ![Depop listings](/images/online-businesses/04.webp)
 
-![Depop reviews](/images/online-businesses/05.webp)
-
 </div>
 
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">eBay</span></div>

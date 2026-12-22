@@ -89,20 +89,10 @@ I photograph the College of Medicine's AI events, including AI Day, workshops an
 
 ![A speaker presenting at College of Medicine AI Day 2026](/images/uf-research/events/ai-day-speaker.webp)
 
-![Another talk at College of Medicine AI Day 2026](/images/uf-research/events/ai-day-talk.webp)
-
 ![An AI Passport session, with the AI Passport banner beside the screen](/images/uf-research/events/ai-passport-talk.webp)
 
 ![The IC3 team at their table during an outdoor AI event](/images/uf-research/events/ic3-table.webp)
 
-![Talking through flyers at an outdoor event table](/images/uf-research/events/tabling.webp)
-
 ![Attendees working together at an AI Passport workshop](/images/uf-research/events/workshop.webp)
-
-![A lecture hall audience during an AI talk](/images/uf-research/events/ai-day-audience.webp)
-
-![A UF Health research building at dusk, before an evening event](/images/uf-research/events/building-dusk.webp)
-
-![UF's Malachowsky Hall and a UF research building](/images/uf-research/campus.webp)
 
 </div>

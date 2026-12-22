@@ -351,3 +351,5 @@ p { text-wrap: pretty; }
 @media (min-width: 900px) { .cs .prose .gallery.gallery--compact { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 14px; } }
 .cs--story .prose > .gallery--three { width: min(980px, 100vw - 2 * var(--gutter)); }
 .cs--story .prose > .mails--two .mail__body { height: clamp(360px, 54vh, 540px); }
+/* Story pages: at most two per row, so slides and posts stay readable */
+@media (min-width: 900px) { .cs.cs--story .prose .gallery.gallery--compact { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 18px; } }

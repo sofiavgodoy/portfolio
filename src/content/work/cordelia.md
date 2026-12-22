@@ -45,8 +45,6 @@ team: "Six marketing students, for a class consulting project."
 
 Cordelia Biosciences is a UF-born startup, founded by two PhDs, that uses ocean microbes to make the chemicals found in everyday products without fossil fuels. They call it Blue Chemistry. For a class consulting project, my team of six marketing students built Cordelia’s first-year social media strategy. Our plan won the class.
 
-![The Cordelia Biosciences social media strategy title slide](/images/cordelia/title.webp)
-
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">The problem</span></div>
 
 ## “People don’t see what we do”
@@ -80,8 +78,6 @@ We defined two audiences. The primary audience is B2B: R&D and sustainability le
 <div class="gallery gallery--slides gallery--compact">
 
 ![Primary audience: B2B chemical, cosmetic and biotech companies](/images/cordelia/primary-audience.webp)
-
-![Secondary audience: environmental advocates and consumers](/images/cordelia/secondary-audience.webp)
 
 ![Persona snapshot: Dr. Adrian Park and Marina Torres](/images/cordelia/personas.webp)
 
@@ -135,8 +131,6 @@ We matched each platform to a job: Instagram for visual storytelling, LinkedIn f
 <div class="gallery gallery--slides gallery--compact">
 
 ![Channel mix](/images/cordelia/channels.webp)
-
-![Landing experience recommendations](/images/cordelia/landing.webp)
 
 ![Editorial calendar, January to April](/images/cordelia/calendar.webp)
 
