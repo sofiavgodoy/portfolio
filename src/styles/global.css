@@ -353,3 +353,31 @@ p { text-wrap: pretty; }
 .cs--story .prose > .mails--two .mail__body { height: clamp(360px, 54vh, 540px); }
 /* Story pages: at most two per row, so slides and posts stay readable */
 @media (min-width: 900px) { .cs.cs--story .prose .gallery.gallery--compact { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 18px; } }
+/* Universal: the HHN research path, drawn in the site's own type (a vertical timeline, no boxes) */
+.prose > .hhn { width: min(860px, 100vw - 2 * var(--gutter)); margin: 2.4em 0 0 50%; translate: -50% 0; }
+.hhn__span { display: flex; align-items: center; gap: 16px; margin: 0; font-family: var(--serif); font-style: italic; font-size: clamp(2rem, 6vw, 3.6rem); line-height: 1; color: var(--navy); }
+.hhn__line { flex: 1; height: 2px; background: linear-gradient(90deg, var(--pink), var(--lilac)); border-radius: 2px; }
+.hhn__goal { margin: 22px 0 0; font-family: var(--serif); font-size: clamp(1.3rem, 2.8vw, 1.75rem); line-height: 1.3; color: var(--navy); }
+.hhn__goal small, .flow__steps small { display: block; margin-bottom: 6px; font-family: var(--sans, inherit); font-size: 11.5px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--pink-ink); }
+.hhn__steps { list-style: none; counter-reset: s; margin: 28px 0 0; padding: 0 0 0 4px; }
+.hhn__steps li { counter-increment: s; position: relative; padding: 0 0 22px 52px; }
+.hhn__steps li::before { content: counter(s); position: absolute; left: 0; top: -4px; font-family: var(--serif); font-style: italic; font-size: 1.7rem; color: var(--lilac-ink); }
+.hhn__steps li::after { content: ''; position: absolute; left: 9px; top: 32px; bottom: 4px; width: 1px; background: var(--line); }
+.hhn__steps li:last-child::after { display: none; }
+.hhn__steps b { display: block; color: var(--navy); font-weight: 600; }
+.hhn__steps span { display: block; margin-top: 2px; color: var(--muted); }
+.hhn__note { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+/* Universal: the upload workflow, as a left-to-right line of steps */
+.prose > .flow { width: min(1120px, 100vw - 2 * var(--gutter)); margin: 2.4em 0 0 50%; translate: -50% 0; }
+.flow__steps { list-style: none; margin: 0; padding: 26px 0 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; position: relative; }
+.flow__steps::before { content: ''; position: absolute; left: 0; right: 0; top: 6px; height: 2px; background: linear-gradient(90deg, var(--pink), var(--lilac), var(--sky, #a9d4f5)); border-radius: 2px; }
+.flow__steps li { position: relative; }
+.flow__steps li::before { content: ''; position: absolute; left: 0; top: -26px; width: 14px; height: 14px; border-radius: 50%; background: #fff; box-shadow: inset 0 0 0 3px var(--lilac); }
+.flow__steps b { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.1; color: var(--navy); }
+.flow__steps span { display: block; margin-top: 8px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.flow__plus { margin: 30px 0 0; padding-left: 16px; border-left: 2px solid var(--pink); color: var(--navy); }
+@media (max-width: 760px) {
+  .flow__steps { grid-template-columns: 1fr; padding: 0 0 0 30px; gap: 20px; }
+  .flow__steps::before { left: 6px; right: auto; top: 0; bottom: 0; width: 2px; height: auto; background: linear-gradient(180deg, var(--pink), var(--lilac)); }
+  .flow__steps li::before { left: -30px; top: 6px; }
+}

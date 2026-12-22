@@ -53,13 +53,13 @@ Through The Agency at UF, I researched how the Vero Beach Film Festival and its 
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Research</span></div>
 
-## Brand, audience, competitors and Gen Z trends
+## Brand, audience and Gen Z trends
 
 I analyzed the festival's brand positioning, local audience demographics, competing festivals and Gen Z engagement trends. A big focus was how the two brands fit together: Film Vero as the year-round home for film and community, and the festival as its annual flagship. Its personal filmmaker access and coastal setting stood out as strengths.
 
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Recommendations</span></div>
 
-## Accessible tickets, college partners and content people join in on
+## Tickets, college partners and social
 
 I turned the findings into recommendations for accessible ticket options, college partnerships, filmmaker programming and participatory social content, with ways to measure each. The report became a starting point for the team's ongoing strategy.
 

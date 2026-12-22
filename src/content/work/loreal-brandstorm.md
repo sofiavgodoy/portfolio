@@ -36,13 +36,13 @@ team: "Christina H. Cho, Stephanie Zhao and me, from The Agency at UF."
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The brief</span></div>
 
-## A fragrance idea that’s sustainable and accessible
+## A sustainable, accessible fragrance
 
 My team entered L'Oréal Brandstorm 2026. The challenge was to create an innovative fragrance idea that would be sustainable and accessible.
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">The problem</span></div>
 
-## Fragrance is hard to use if you can’t see it
+## Hard to use if you can’t see it
 
 Our social listening research showed that many visually impaired consumers struggle to identify or use a fragrance on their own.
 

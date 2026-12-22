@@ -61,7 +61,7 @@ Our portfolio workshop walked students through using Adobe tools to build a stro
 
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Events</span></div>
 
-## Adobe Bingo, a MAX watch party and Student Spaces
+## Bingo, MAX and Student Spaces
 
 For a bigger social event we ran Adobe Bingo, with snacks, stickers, pins and prizes. We also watched the Adobe MAX keynote together, and I designed the flyer for our Adobe Student Spaces event with Her Campus.
 

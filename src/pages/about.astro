@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { u } from '../lib/url';
-import { site, disciplines, experience, involvement, awards, offTheClock, onRepeat, cameraRoll, ambassador } from '../data/site';
+import { site, disciplines, involvement, awards, offTheClock, onRepeat, cameraRoll, ambassador } from '../data/site';
 const tilts = [-3, 2, -1.5, 3.2, -2.4, 1.2, -0.6, 2.6];
 const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
 ---
@@ -71,12 +71,15 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
 
   <section class="wrap cols">
     <div>
-      <p class="eyebrow" data-reveal>Experience</p>
-      <ul class="list">
-        {experience.map((e) => (
-          <li data-reveal><span class="list__main">{e.role}</span><span class="list__sub">{e.org}{e.when && ` · ${e.when}`}</span></li>
-        ))}
-      </ul>
+      <p class="eyebrow" data-reveal>Resume</p>
+      <a class="resume" href={u('/resume/Sofia_Godoy_Resume.pdf')} target="_blank" rel="noopener" data-reveal aria-label="Open my full resume (PDF)">
+        <img src={u('/images/about/resume-preview.webp')} alt="Preview of Sofia Godoy's resume" width="1700" height="2200" loading="lazy" decoding="async" />
+        <span class="resume__hint">Open full resume ↗</span>
+      </a>
+      <p class="resume__links" data-reveal>
+        <a href={u('/resume/Sofia_Godoy_Resume.pdf')} target="_blank" rel="noopener">View PDF ↗</a>
+        <a href={u('/resume/Sofia_Godoy_Resume.pdf')} download="Sofia_Godoy_Resume.pdf">Download PDF ↓</a>
+      </p>
     </div>
     <div>
       <p class="eyebrow" data-reveal>Awards</p>
@@ -217,6 +220,12 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .pins li:hover .pin__tip, .pin:focus-visible + .pin__tip { opacity: 1; translate: -50% 0; }
 
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); padding-top: 20px; }
+  .resume { position: relative; display: block; margin-top: 14px; border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 26px 50px -30px rgb(20 26 77 / 0.45); transition: translate 0.5s var(--ease), box-shadow 0.5s var(--ease); }
+  .resume img { display: block; width: 100%; height: auto; }
+  .resume:hover { translate: 0 -4px; box-shadow: 0 0 0 1px var(--lilac), 0 32px 60px -30px rgb(106 69 214 / 0.45); }
+  .resume__hint { position: absolute; right: 12px; bottom: 12px; padding: 6px 12px; border-radius: 8px; background: rgb(20 26 77 / 0.86); color: #fff; font-size: 13px; }
+  .resume__links { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 15px; }
+  .resume__links a { color: var(--pink-ink); text-underline-offset: 3px; }
   .list { list-style: none; padding: 0; margin: 14px 0 0; }
   .list li { padding: 16px 0; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
   .list__main { color: var(--navy); font-weight: 500; }

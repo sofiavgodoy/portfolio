@@ -47,7 +47,7 @@ links:
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The brief</span></div>
 
-## A platform that brings students together, in 24 hours
+## Bringing students together, in 24 hours
 
 At Gator User Design's Design-A-thon, the brief was to create an online platform that serves a community purpose or unites students on campus. My partner and I designed Bloom, a website that connects people with nearby cleanups, climate events and political action, so getting involved feels easy and personal.
 
@@ -55,7 +55,7 @@ At Gator User Design's Design-A-thon, the brief was to create an online platform
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Research and planning</span></div>
 
-## Asking students what they wished campus had
+## What students wished campus had
 
 We split up the pages, planned in Figma and FigJam, and researched Gainesville's needs by asking students what they wished was available on campus.
 
@@ -63,7 +63,7 @@ We split up the pages, planned in Figma and FigJam, and researched Gainesville's
 
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Design</span></div>
 
-## Complete pages and a prototype in one sprint
+## Full pages and a prototype in one sprint
 
 In the 24-hour sprint we designed a full set of pages and a clickable prototype to present.
 

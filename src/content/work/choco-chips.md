@@ -55,7 +55,7 @@ Since 2020 I've thrifted and resold clothing, jewelry and books as choco_chips o
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Depop</span></div>
 
-## Thrifted clothing, priced and photographed by me
+## Thrifted, priced and photographed by me
 
 <div class="gallery gallery--slides gallery--compact">
 
