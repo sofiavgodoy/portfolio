@@ -109,7 +109,7 @@ The redesign went from first research in March 2025 to a live website in May 202
 <div><b>+120%</b><span>engagement from the social campaigns I made</span></div>
 </div>
 
-> “Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand development.”
+> “Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand&nbsp;development.”
 >
 > **Caroline Comeau, MBA**, Co-Founder & CCO of FNN, Forbes 30 Under 30
 

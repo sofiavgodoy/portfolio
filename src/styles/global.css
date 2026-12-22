@@ -71,6 +71,14 @@ h1, h2, h3, h4 {
 
 p { text-wrap: pretty; }
 
+/* Desktop and iPad: slightly smaller text and pictures, keeping the white space */
+@media (min-width: 768px) {
+  body { font-size: 16.5px; }
+  .prose { max-width: 700px; }
+  .prose > p:has(> img), .prose > .gallery, .prose > .embed { width: min(1040px, 100vw - 2 * var(--gutter)); }
+  .cs--story .prose > p:has(> img) > img { max-height: min(68vh, 700px); }
+}
+
 :focus-visible { outline: 2px solid var(--lilac-ink); outline-offset: 3px; border-radius: 6px; }
 
 ::selection { background: color-mix(in srgb, var(--pink) 35%, transparent); }
@@ -100,9 +108,9 @@ p { text-wrap: pretty; }
   color: var(--muted);
 }
 
-.section { padding-block: clamp(52px, 8vw, 96px); }
+.section { padding-block: clamp(60px, 10vw, 120px); }
 
-.section-head { text-align: center; margin-bottom: clamp(24px, 4vw, 40px); }
+.section-head { text-align: center; margin-bottom: clamp(28px, 5vw, 48px); }
 .section-head h2 { font-size: clamp(1.8rem, 4.2vw, 2.8rem); }
 .section-head p { color: var(--muted); margin: 12px auto 0; max-width: 46ch; }
 
@@ -139,7 +147,7 @@ p { text-wrap: pretty; }
 }
 
 /* ---------- Page headers ---------- */
-.page-head { text-align: center; padding: clamp(40px, 6vw, 72px) 0 clamp(24px, 4vw, 40px); }
+.page-head { text-align: center; padding: clamp(48px, 7.5vw, 92px) 0 clamp(28px, 4.5vw, 48px); }
 .page-head h1 { font-size: clamp(2.3rem, 5.6vw, 4rem); margin-top: 10px; }
 .page-head > p:last-child { color: var(--muted); max-width: 48ch; margin: 16px auto 0; }
 
@@ -177,7 +185,7 @@ p { text-wrap: pretty; }
   width: min(1120px, 100vw - 2 * var(--gutter));
   margin-left: 50%;
   translate: -50% 0;
-  margin-top: 1.6em;
+  margin-top: 1.9em;
 }
 .prose .gallery {
   display: grid;
@@ -344,7 +352,7 @@ p { text-wrap: pretty; }
   .chapnav a.is-current::before { background: var(--pink); box-shadow: 0 0 0 3px color-mix(in srgb, var(--pink) 25%, transparent); }
 }
 /* Story pages: tighter rhythm so long stories stay digestible */
-.cs--story .prose > .chap { margin-top: clamp(44px, 6vw, 72px); }
+.cs--story .prose > .chap { margin-top: clamp(50px, 7vw, 84px); }
 .prose .gallery--pair { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 14px; }
 @media (max-width: 640px) { .prose .gallery--pair { grid-template-columns: 1fr !important; } }
 .prose > .cap { margin-top: 12px; text-align: center; font-size: 14px; line-height: 1.45; color: var(--muted); }
