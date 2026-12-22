@@ -11,6 +11,13 @@ featured: false
 order: 3.7
 cover: "/images/cordelia/card.webp"
 peek: "/images/cordelia/cover.webp"
+brief:
+  who: "Cordelia Biosciences, a UF-born biotech startup. A class team of six."
+  what: "Social Media Marketing Consultant on a first-year social media strategy."
+  when: "2026"
+  where: "University of Florida, Gainesville"
+  why: "The founders said people didn't see what they do, which had cost them funding. Cordelia had almost no social media presence."
+  result: "Our strategy won the class competition, presented to Cordelia's founder."
 lenses:
   strategist:
     - label: "The problem"

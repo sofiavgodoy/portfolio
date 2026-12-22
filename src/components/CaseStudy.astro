@@ -2,6 +2,7 @@
 import { u } from '../lib/url';
 import Swatches from './Swatches.astro';
 import Lens from './Lens.astro';
+import Brief from './Brief.astro';
 import type { Discipline } from '../data/site';
 interface Props {
   back: { href: string; label: string };
@@ -14,8 +15,9 @@ interface Props {
   next?: { href: string; title: string; cover: string };
   lenses?: { strategist: { label: string; text: string }[]; designer: { label: string; text: string }[] };
   journal?: boolean;
+  brief?: { who: string; what: string; when: string; where?: string; why: string; result: string };
 }
-const { back, kicker, title, summary, list = [], meta, cover, next, lenses, journal = false } = Astro.props;
+const { back, kicker, title, summary, list = [], meta, cover, next, lenses, journal = false, brief } = Astro.props;
 ---
 <article class:list={['cs', { 'cs--journal': journal }]}>
   <header class="cs__head wrap">
@@ -36,6 +38,7 @@ const { back, kicker, title, summary, list = [], meta, cover, next, lenses, jour
     {journal && <span class="tape" style="--tc: var(--lilac)"></span>}
     <img src={u(cover)} alt="" />
   </div>
+  {brief && <Brief brief={brief} />}
   {lenses && <Lens {...lenses} />}
   <div class="prose wrap">
     <slot />

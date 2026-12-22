@@ -85,13 +85,13 @@ export const experience = [
 
 // "Pin collection" on the About page. Initials show on the pin; role shows on hover/focus.
 export const involvement = [
-  { pin: 'DSSD', org: 'Data Science for Sustainable Development', role: 'Co-founder', d: 'ux' as Discipline, logo: '/images/logos/dssd.webp' },
   { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline, logo: '/images/logos/gud.webp', dark: true, href: '/work/gud-social' },
   { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Grace Hopper, Chicago', d: 'visual' as Discipline, logo: '/images/logos/wicse.webp', href: '/work/wicse-merch' },
   { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip', d: 'strategy' as Discipline, logo: '/images/logos/ama.webp', dark: true },
   { pin: 'Agency', org: 'The Agency at UF', role: 'Data Lead · Research department', d: 'strategy' as Discipline, logo: '/images/logos/li/agency.webp', href: '/work/inquire-capitalism' },
   { pin: 'Adobe', org: 'Adobe Student Ambassadors at UF', role: 'Vice President · Workshops & campus events', d: 'visual' as Discipline, logo: '/images/logos/li/adobe.webp', href: '/work/adobe-ambassador' },
-  { pin: 'NHS', org: 'National Honor Society (high school)', role: 'President, high school · Math & reading tutor', d: 'strategy' as Discipline },
+  { pin: 'DSSD', org: 'Data Science for Sustainable Development', role: 'Co-founder', d: 'ux' as Discipline, logo: '/images/logos/dssd.webp' },
+  { pin: 'NHS', org: 'National Honor Society (high school)', role: 'President, high school · Math & reading tutor', d: 'strategy' as Discipline, logo: '/images/logos/nhs.webp' },
 ];
 
 export const awards = [
@@ -110,6 +110,8 @@ export const cameraRoll: { src: string; caption: string }[] = [
   { src: '/images/camera-roll/05.webp', caption: 'IAAPA Expo' },
   { src: '/images/camera-roll/06.webp', caption: 'Adobe portfolio workshop' },
   { src: '/images/camera-roll/dssd-meeting.webp', caption: 'DSSD meeting' },
+  { src: '/images/camera-roll/women-in-tech-awards.webp', caption: 'Women in Tech & Entrepreneurship 2026, with FNN' },
+  { src: '/images/camera-roll/sport-media-technology.webp', caption: 'Sport Media Technology visit, Jacksonville' },
   { src: '/images/camera-roll/07.webp', caption: 'Chick-fil-A' },
   { src: '/images/camera-roll/12.webp', caption: 'Universal' },
   { src: '/images/camera-roll/13.webp', caption: 'Universal' },
@@ -123,7 +125,16 @@ export const ambassador = [
     role: 'Brand Ambassador',
     text: 'I share Princess Polly outfits and my student discount code with my followers.',
     img: '/images/princess-polly/01.webp',
+    alt: 'Princess Polly post by Sofia',
     href: 'https://www.instagram.com/sofiavgodoy/',
+  },
+  {
+    brand: 'Adobe',
+    role: 'Student Ambassador · incoming Vice President',
+    text: 'I plan and run Adobe workshops and campus events for UF students with my ambassador team, and I design the flyers, like this one for Student Spaces.',
+    img: '/images/adobe/student-spaces-flyer.webp',
+    alt: 'Adobe Student Spaces event flyer I designed',
+    href: '/work/adobe-ambassador',
   },
 ];
 

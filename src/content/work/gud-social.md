@@ -11,7 +11,15 @@ logo: "/images/logos/li/gud.webp"
 when: "Aug 2025 – Jan 2026"
 featured: false
 order: 7
-cover: "/images/social-media/cover.webp"
+cover: "/images/social-media/card.webp"
+peek: "/images/social-media/cover.webp"
+brief:
+  who: "Gator User Design (GUD), UF's UX/UI club."
+  what: "Social Media Director: templates, collab posts and analytics-driven content."
+  when: "Aug 2025 – Jan 2026"
+  where: "University of Florida, Gainesville"
+  why: "Improve the club's outreach on Instagram and LinkedIn."
+  result: "About 126K Instagram views in one month, reach up 376%, LinkedIn traffic up 114%, and engagement up 165% per month on average."
 lenses:
   strategist:
     - label: "Role"

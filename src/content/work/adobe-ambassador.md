@@ -12,6 +12,13 @@ when: "Oct 2026 – present"
 featured: false
 order: 2.7
 cover: "/images/adobe/cover.webp"
+brief:
+  who: "Adobe Student Ambassadors at UF."
+  what: "Student Ambassador: planning and running Adobe workshops and campus events with my team."
+  when: "Oct 2026 – present"
+  where: "University of Florida, Gainesville"
+  why: "Bring Adobe tools to UF students."
+  result: "A portfolio workshop, Adobe Bingo, an Adobe Student Spaces event with Her Campus and a MAX keynote watch party. I'm the team's incoming Vice President."
 lenses:
   strategist:
     - label: "The role"
@@ -76,7 +83,7 @@ For a bigger social event we ran Adobe Bingo, with snacks, stickers, pins and pr
 
 ![Watching the Adobe MAX opening keynote with the team](/images/adobe/adobe-max.webp)
 
-![Adobe Student Spaces event flyer, with Her Campus](/images/adobe/student-spaces-flyer.webp)
+![The Adobe Student Spaces event flyer I designed, with Her Campus](/images/adobe/student-spaces-flyer.webp)
 
 ![My Adobe Student Ambassador card](/images/adobe/ambassador-card.webp)
 

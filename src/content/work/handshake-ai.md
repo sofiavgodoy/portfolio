@@ -12,6 +12,13 @@ when: "Oct 2025 – Feb 2026"
 featured: false
 order: 6.8
 cover: "/images/handshake/cover.webp"
+brief:
+  who: "Handshake AI."
+  what: "AI Fellow on Project Spectra: training image editing software and grading its outputs."
+  when: "Oct 2025 – Feb 2026"
+  where: "Remote, outside of class"
+  why: "Image editing models need to follow user prompts more closely."
+  result: "A rubric that grades outputs on image quality, consistency and how well they follow instructions. Other work is confidential."
 lenses:
   strategist:
     - label: "The role"

@@ -13,6 +13,13 @@ featured: true
 order: 2
 cover: "/images/universal/cover.webp"
 peek: "/images/universal/cover-work.webp"
+brief:
+  who: "Universal Destinations & Experiences, Global Brand & Commercial (formerly Brimworks)."
+  what: "Digital Asset Librarian Intern in a library of 8M+ assets."
+  when: "Jun – Aug 2026"
+  where: "Universal Orlando"
+  why: "Teams around the world needed the right images fast, and the Halloween Horror Nights 35th anniversary needed one image from every year since 1991."
+  result: "About 35 asset requests filled, including for Beijing and Universal Studios Japan, imagery for every HHN year since 1991, and 8,000 combined MediaValet uploads."
 lenses:
   strategist:
     - label: "Context"

@@ -46,8 +46,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     </main>
     <Footer />
     <dialog class="lightbox" id="lightbox" aria-label="Image preview">
-      <form method="dialog"><button aria-label="Close">×</button></form>
-      <img alt="" />
+      <form method="dialog"><button class="lightbox__close" aria-label="Close">×</button></form>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Previous image">‹</button>
+      <figure class="lightbox__fig"><img alt="" /><figcaption></figcaption></figure>
+      <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Next image">›</button>
     </dialog>
     <script>
       import { initMotion } from '../scripts/motion';

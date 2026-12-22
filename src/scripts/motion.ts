@@ -92,14 +92,38 @@ function lightbox() {
   const dlg = document.getElementById('lightbox') as HTMLDialogElement | null;
   if (!dlg) return;
   const img = dlg.querySelector('img')!;
-  document.querySelectorAll<HTMLImageElement>('.prose img, img[data-zoom]').forEach((el) => {
-    el.addEventListener('click', () => {
-      img.src = el.currentSrc || el.src;
-      img.alt = el.alt;
-      dlg.showModal();
-    });
+  const cap = dlg.querySelector('figcaption')!;
+  // Every zoomable image on the page, in reading order, so the arrows can step through them.
+  const all = [...document.querySelectorAll<HTMLImageElement>('.prose img:not(.wordmark img), img[data-zoom]')];
+  let at = 0;
+  const show = (i: number) => {
+    at = (i + all.length) % all.length;
+    const el = all[at];
+    img.src = el.currentSrc || el.src;
+    img.alt = el.alt;
+    cap.textContent = el.alt;
+    dlg.dataset.single = all.length < 2 ? 'true' : 'false';
+    dlg.dataset.tall = el.naturalWidth && el.naturalHeight / el.naturalWidth > 2.2 ? 'true' : 'false';
+    dlg.querySelector('.lightbox__fig')?.scrollTo(0, 0);
+  };
+  all.forEach((el, i) => el.addEventListener('click', () => { show(i); dlg.showModal(); }));
+  dlg.querySelector('.lightbox__nav--prev')?.addEventListener('click', () => show(at - 1));
+  dlg.querySelector('.lightbox__nav--next')?.addEventListener('click', () => show(at + 1));
+  dlg.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') show(at - 1);
+    if (e.key === 'ArrowRight') show(at + 1);
   });
   dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+}
+
+// Case-study media eases in as you scroll to it, like the rest of the page.
+function proseMedia() {
+  document.querySelectorAll<HTMLElement>('.cs .prose > p:has(> img), .cs .prose .gallery > p, .cs .prose > .split, .cs .prose > .embed, .cs .prose .mail').forEach((el, i) => {
+    if (!el.hasAttribute('data-reveal')) {
+      el.setAttribute('data-reveal', '');
+      el.style.setProperty('--delay', `${(i % 3) * 0.06}s`);
+    }
+  });
 }
 
 // Remember the reader's lens across case studies.
@@ -129,6 +153,7 @@ function tiktok() {
 
 
 export function initMotion() {
+  proseMedia();
   tiktok();
   reveal();
   navShadow();

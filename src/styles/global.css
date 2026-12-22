@@ -165,20 +165,24 @@ p { text-wrap: pretty; }
   border-radius: var(--radius-sm);
   background: var(--surface);
   cursor: zoom-in;
+  box-shadow: 0 0 0 1px var(--line), 0 22px 44px -32px rgb(20 26 77 / 0.5);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
+/* Hover: the picture lifts a little and hints that it opens bigger */
+.prose img:hover { transform: translateY(-4px); box-shadow: 0 0 0 1px var(--lilac), 0 30px 54px -30px rgb(106 69 214 / 0.5); }
 .prose > p:has(> img),
 .prose > .gallery,
 .prose > .embed {
   /* media breaks out wider than the text column */
-  width: min(1040px, 100vw - 2 * var(--gutter));
+  width: min(1120px, 100vw - 2 * var(--gutter));
   margin-left: 50%;
-  transform: translateX(-50%);
-  margin-top: 2em;
+  translate: -50% 0;
+  margin-top: 2.2em;
 }
 .prose .gallery {
   display: grid;
-  gap: 14px;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   align-items: start;
 }
 .prose .gallery p { margin: 0; }
@@ -192,11 +196,20 @@ p { text-wrap: pretty; }
   border: 0; padding: 0; background: transparent; max-width: 94vw; max-height: 92vh;
 }
 .lightbox::backdrop { background: rgb(252 250 248 / 0.92); backdrop-filter: blur(6px); }
-.lightbox img { max-width: 94vw; max-height: 92vh; border-radius: var(--radius-sm); box-shadow: 0 30px 80px -30px rgb(20 26 77 / 0.35); }
-.lightbox button {
-  position: fixed; top: 16px; right: 16px; width: 44px; height: 44px; border-radius: 50%;
-  border: 0; background: var(--navy); color: #fff; font-size: 22px; cursor: pointer;
+.lightbox__fig { margin: 0; display: grid; justify-items: center; gap: 12px; }
+.lightbox img { max-width: 86vw; max-height: 84vh; border-radius: var(--radius-sm); box-shadow: 0 30px 80px -30px rgb(20 26 77 / 0.35); }
+.lightbox figcaption { max-width: 60ch; text-align: center; font-size: 14px; color: var(--navy); }
+.lightbox figcaption:empty { display: none; }
+.lightbox__close, .lightbox__nav {
+  position: fixed; width: 44px; height: 44px; border-radius: 50%;
+  border: 0; background: var(--navy); color: #fff; font-size: 22px; line-height: 1; cursor: pointer;
 }
+.lightbox__close { top: 16px; right: 16px; }
+.lightbox__nav { top: 50%; translate: 0 -50%; font-size: 28px; transition: scale 0.3s var(--ease); }
+.lightbox__nav:hover { scale: 1.08; }
+.lightbox__nav--prev { left: 16px; }
+.lightbox__nav--next { right: 16px; }
+.lightbox[data-single='true'] .lightbox__nav { display: none; }
 
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
@@ -211,7 +224,7 @@ p { text-wrap: pretty; }
 
 /* A club or brand logo inside a case study, shown small instead of full-width. */
 .prose .wordmark { margin: 8px 0 28px; text-align: center; }
-.prose .wordmark img { display: block; margin: 0 auto; width: min(260px, 60%); background: none; border-radius: 0; cursor: default; }
+.prose .wordmark img { display: block; margin: 0 auto; width: min(260px, 60%); background: none; border-radius: 0; cursor: default; box-shadow: none; transform: none; }
 
 /* Text beside an image, for photos that belong with a paragraph. */
 .prose > .split {
@@ -259,3 +272,37 @@ p { text-wrap: pretty; }
 .prose .gallery--slides,
 .cs .prose .gallery.gallery--slides { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)) !important; }
 .prose .gallery--slides img { width: 100%; height: auto; }
+
+/* Tall photos stay on screen instead of filling the full width */
+.prose > p:has(> img) { text-align: center; }
+.prose > p:has(> img) > img { width: auto; max-width: 100%; max-height: min(82vh, 900px); }
+/* Looping clips inside case-study galleries look like the images next to them */
+.prose .gallery video { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 22px 44px -32px rgb(20 26 77 / 0.5); }
+.prose > p:has(> img) > img { display: block; margin-inline: auto; }
+@media (min-width: 1000px) { .cs .prose .gallery.gallery--three { grid-template-columns: repeat(3, 1fr) !important; } }
+
+/* Newsletters shown as little email windows that scroll inside */
+.prose > .mails { width: min(1120px, 100vw - 2 * var(--gutter)); margin-left: 50%; translate: -50% 0; margin-top: 2em; display: grid; gap: 22px; align-items: start; }
+.prose > .mails--two { grid-template-columns: repeat(2, minmax(0, 1fr)); width: min(860px, 100vw - 2 * var(--gutter)); }
+.prose > .mails--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.mail { margin: 0; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 26px 50px -30px rgb(20 26 77 / 0.45); transition: translate 0.5s var(--ease), box-shadow 0.5s var(--ease); }
+.mail:hover { translate: 0 -4px; box-shadow: 0 0 0 1px var(--lilac), 0 32px 60px -30px rgb(106 69 214 / 0.45); }
+.mail__bar { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
+.mail__dots { width: 42px; height: 10px; flex: none; background: radial-gradient(circle 5px at 5px 50%, #f4a6c0 98%, transparent), radial-gradient(circle 5px at 21px 50%, #c9b6f2 98%, transparent), radial-gradient(circle 5px at 37px 50%, #a9d4f5 98%, transparent); }
+.mail__from { font-weight: 600; color: var(--navy); }
+.mail__tag { margin-left: auto; padding: 2px 8px; border-radius: 4px; background: color-mix(in srgb, var(--lilac) 22%, #fff); color: var(--lilac-ink); font-size: 11.5px; white-space: nowrap; }
+.mail__subj { padding: 10px 14px; font-weight: 600; color: var(--navy); font-size: 14.5px; border-bottom: 1px solid var(--line); }
+.mail__body { height: clamp(380px, 62vh, 620px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--lilac) transparent; background: #f4f4f4; }
+.mail__body:focus-visible { outline: 2px solid var(--lilac-ink); outline-offset: -2px; }
+.prose .mail__body img { display: block; width: 100%; height: auto; border-radius: 0; box-shadow: none; cursor: zoom-in; }
+.prose .mail__body img:hover { transform: none; box-shadow: none; }
+.mail figcaption { padding: 10px 14px 14px; font-size: 13.5px; line-height: 1.4; color: var(--muted); border-top: 1px solid var(--line); }
+@media (max-width: 860px) {
+  /* Phones: swipe sideways between emails instead of stacking tall boxes */
+  .prose > .mails--two, .prose > .mails--three { width: 100vw; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(82vw, 380px); overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px var(--gutter) 18px; scroll-padding: 0 var(--gutter); }
+  .mail { scroll-snap-align: start; }
+  .mail__body { height: 440px; }
+}
+/* Tall images (whole newsletters) open full width and scroll in the lightbox */
+.lightbox[data-tall='true'] .lightbox__fig { max-height: 92vh; overflow-y: auto; align-content: start; overscroll-behavior: contain; }
+.lightbox[data-tall='true'] img { max-height: none; width: min(720px, 86vw); max-width: none; }

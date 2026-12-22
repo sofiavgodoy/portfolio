@@ -12,6 +12,13 @@ when: "Jan – Jul 2026"
 featured: true
 order: 6
 cover: "/images/ditto/cover.webp"
+brief:
+  who: "Ditto, a list-sharing app."
+  what: "Campus Growth Creator making short-form TikToks in my own voice."
+  when: "Jan – Jul 2026"
+  where: "University of Florida campus and TikTok"
+  why: "Introduce the Ditto app to college students."
+  result: "About 20 TikToks, around 1,000 views each, and about 100 followers."
 lenses:
   strategist:
     - label: "The brief"
