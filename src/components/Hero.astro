@@ -181,7 +181,7 @@ const cards = [
   .mini--card img { filter: none; border-radius: 5px; aspect-ratio: 4 / 3; object-fit: cover; }
   .mini--tl { width: 15%; left: 5%; top: 18px; rotate: -10deg; }
   .mini--tr { width: 22%; right: 3%; top: 26px; rotate: 8deg; }
-  .mini--bl { width: 20%; left: 6%; bottom: 0; rotate: 6deg; }
+  .mini--bl { width: 23%; left: 7%; bottom: -3%; rotate: 6deg; }
   .mini--br { width: 20%; right: 6%; bottom: 6px; rotate: -5deg; }
   .globe { opacity: 0.8; animation: globe 9s ease-in-out infinite alternate; transform-origin: 300px 150px; }
   @keyframes globe { from { scale: 0.98; } to { scale: 1.02; } }
@@ -235,6 +235,7 @@ const cards = [
   /* Freeform sticker: no frame, the drawing's own white edge carries it */
   .card--cutout { background: none; padding: 0; box-shadow: none; overflow: visible; border-radius: 0; width: clamp(120px, 10vw, 240px); }
   .card--wide { width: clamp(170px, 14.5vw, 340px); }
+  .card--flower { width: clamp(150px, 13.5vw, 320px); }
   .card--cutout img { aspect-ratio: auto; object-fit: contain; border-radius: 0; filter: drop-shadow(0 14px 18px rgb(20 26 77 / 0.25)); }
   /* The hibiscus photo has no sticker edge of its own, so give it a thin white one */
   .card--flower img, .mini--bl img { filter: drop-shadow(0 0 0.6px #fff) drop-shadow(0 0 0.6px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 14px 18px rgb(20 26 77 / 0.25)); }
@@ -270,6 +271,7 @@ const cards = [
     .card { width: clamp(118px, 15vw, 170px); }
     .card--cutout { width: clamp(100px, 12vw, 140px); }
     .card--wide { width: clamp(140px, 17vw, 190px); }
+    .card--flower { width: clamp(130px, 16vw, 180px); }
     .c1 { left: 5%; top: 5%; width: clamp(88px, 10.5vw, 120px); }
     .c2 { left: 3%; top: 40%; }
     .c3 { right: 4%; top: 6%; }
