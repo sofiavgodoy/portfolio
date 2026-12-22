@@ -140,19 +140,22 @@ export const ambassador = [
 
 // ---------- About page ----------
 export const aboutBio = [
-  'I’m an immigrant, and that’s a big part of who I am. Venezuela and Miami both made me the person I am today, and I speak Spanish and English.',
-  'I study marketing and digital arts at UF. Right now I design web pages for the College of Medicine Office of Research and analyze data for The Agency at UF.',
-  'I want to work in entertainment, fashion, or tech and health, on things that make people’s lives easier. I’d like to do that for a company that’s ethical, takes sustainability seriously and actually helps people.',
-  'I’m still growing as a professional, and I’m really grateful for the great school, clubs, people and teams that got me here.',
+  'I’m a marketer, a UX/UI designer and an immigrant who calls both Venezuela and Miami home. I’m fluent in Spanish and English.',
+  'I like turning research into something people can see and use. Right now I design web pages for UF’s College of Medicine Office of Research and analyze data for The Agency at UF.',
+  'I’m looking for a team in entertainment, fashion, tech or health where the work makes people’s lives easier. I care about ethical companies and sustainable practices, and I want what I make to help people.',
+  'I’m grateful for the school, clubs and teammates who helped me get this far, and I’m excited to keep growing with my next team.',
 ];
 
 // Photo rows on the About page. `ar` is the photo's shape (width ÷ height).
 export const roots = [
-  { src: '/images/about/me/avila.webp', alt: 'El Ávila mountain rising over Caracas', caption: 'El Ávila, Caracas', ar: 1.4 },
-  { src: '/images/about/me/angel-falls.webp', alt: 'Angel Falls dropping down a red cliff into the clouds', caption: 'Angel Falls, Venezuela', ar: 0.75 },
+  { src: '/images/about/me/avila.webp', alt: 'El Ávila mountain rising over Caracas', caption: 'El Ávila, Caracas', ar: 1.5 },
+  {
+    src: '/images/about/me/angel-falls.webp', alt: 'Angel Falls in the morning light, above the clouds and the jungle', caption: 'Angel Falls, Venezuela', ar: 1.5,
+    // Free to use with credit (Creative Commons), so keep the credit line
+    credit: { name: 'Jeanpaul Razzouk', href: 'https://commons.wikimedia.org/wiki/File:Angel_Falls_in_the_morning_light.jpg', license: 'CC BY 3.0', licenseHref: 'https://creativecommons.org/licenses/by/3.0/' },
+  },
   { src: '/images/about/me/miami-skyline.webp', alt: 'Miami high-rises over the water at sunset', caption: 'Miami at sunset', ar: 0.95 },
   { src: '/images/about/me/miami-palms.webp', alt: 'A tall white sculpture of a face among palm trees in Miami', caption: 'Miami palm trees', ar: 0.8 },
-  { src: '/images/about/me/beach.webp', alt: 'Sofia smiling on the beach', caption: 'Beach day', ar: 0.8 },
 ];
 
 export const outside = {
