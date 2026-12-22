@@ -16,6 +16,7 @@ brief:
   who: "Fire Neural Network (FNN), a wildfire and outage-prevention tech company. Two designers, including me, plus FNN's developer."
   what: "Marketing and Design Intern. I redesigned FNN's website after its rebrand, and made LinkedIn posts, newsletters and brand assets."
   when: "Sep 2024 – Jun 2026"
+  where: "UF Innovate, Gainesville, FL"
   why: "The old site only spoke to wildfire agencies. After the rebrand, FNN also needed to reach utility companies."
   result: "A redesigned site, tested with about 25 people and live in two months. Two live websites and portals serving 2,400+ firefighters, and a 120% lift in engagement from social campaigns."
 lenses:
