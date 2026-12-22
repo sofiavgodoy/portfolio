@@ -8,7 +8,7 @@ cover: "/images/healing-eyes-ad/01.webp"
 
 ### Social Media Ad - Graphic
 
-For this digital work I partnered with [Graham Johnston](https://ufl.instructure.com/groups/760141/users/1313127) to create a motion graphic social media post for Instagram, using his product "Healing Eyes"
+For this digital work I partnered with Graham Johnston to create a motion graphic social media post for Instagram, using his product "Healing Eyes"
 
 I used Adobe Photoshop and Adobe After Effects to do this.
 

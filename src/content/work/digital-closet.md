@@ -15,8 +15,6 @@ links:
     href: "https://dressing-room-theta.vercel.app/#home"
   - label: "Figma file"
     href: "https://www.figma.com/design/mJTxXsZ60IOMVaHyb7vQSh/Group-Project-B---Dressing-Room?node-id=0-1&p=f&t=bQTz70EsFRIkzBFC-0"
-  - label: "3D models"
-    href: "https://drive.google.com/drive/folders/1MCjcNEiSynI-uuZ7PljtqXCIl6xd4FNS"
   - label: "Demo video"
     href: "https://youtu.be/rY0wE7K9ANU?si=pVgcnWMe5uKJ0a4G"
 order: 4.5

@@ -14,7 +14,7 @@ const { entry, next } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
 ---
-<Base title={d.title} description={d.kicker} image={d.cover}>
+<Base title={d.title} description={`${d.title}: ${d.kicker}. From Sofia Godoy’s creative playground.`} og={`playground/${entry.id}`} section={{ label: 'Playground', href: '/playground' }}>
   <CaseStudy
     back={{ href: '/playground', label: 'Playground' }}
     kicker={d.kind}
