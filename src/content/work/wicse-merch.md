@@ -27,8 +27,6 @@ lenses:
       text: "Shirts were free for members with 4+ points, which rewarded people for coming to events."
     - label: "Rollout"
       text: "A styled photoshoot, where I was one of the models, then pickup at GBM 3 on November 3."
-    - label: "Result"
-      text: "About 200 shirts went out to members."
   designer:
     - label: "Design"
       text: "Original t-shirt illustration and layout, credited “designed by Sofia Godoy” in the launch posts."
