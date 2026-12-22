@@ -34,14 +34,17 @@ lenses:
       text: "Filmed outdoor footage used to train AI models."
     - label: "Note"
       text: "Project details are confidential."
+story: true
 ---
 
-As a Handshake AI Fellow, I worked on projects that help train AI models. On **Project Spectra** (October 2025 to February 2026), I oversaw the training of image editing software so it responded better to user prompts, and I developed a rubric to evaluate its outputs on image quality, consistency and how closely they followed instructions. I also filmed outdoor videos used as training data.
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The project</span></div>
 
-<div class="wordmark">
+## Project Spectra: teaching image editing AI to follow prompts
 
-![Handshake AI logo](/images/logos/handshake-ai.webp)
+As a Handshake AI Fellow, I worked on projects that help train AI models. On Project Spectra, I oversaw training of image editing software so it responded better to user prompts.
 
-</div>
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">What I did</span></div>
 
-The projects are covered by confidentiality agreements, so I can't share the work itself. I'm happy to talk about the experience in an interview.
+## A rubric for judging the outputs
+
+I developed a rubric to evaluate outputs on image quality, consistency and how closely they followed instructions. I also filmed outdoor videos used as training data. The projects are covered by confidentiality agreements, so I can't share the work itself, but I'm happy to talk about it in an interview.

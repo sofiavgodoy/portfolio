@@ -10,6 +10,15 @@ org: "Fire Neural Network"
 logo: "/images/logos/li/fnn.webp"
 when: "Sep 2024 – Jun 2026"
 featured: true
+story: true
+team: "Two designers, including me, and FNN's developer. Newsletters with Luis Pagan, Nicole Williams and Ariana Valle, under Caroline Comeau."
+links:
+  - label: "Live FNN website"
+    href: "https://www.fireneuralnetwork.com/"
+  - label: "Figma file"
+    href: "https://www.figma.com/design/HsDhlTa0yBNjOfmYOL6MOs/FNN-Website-Design?node-id=0-1&t=nAgc3KtNCDttFx4t-1"
+  - label: "Mood board"
+    href: "https://www.figma.com/board/dUko8Ik93MsEhorRxPaNWo/Fire-Neural-Network-Website-Mood-Board?node-id=0-1&t=roKFZZv2gfUvbw93-1"
 order: 1
 cover: "/images/fnn/cover.webp"
 brief:
@@ -40,47 +49,97 @@ lenses:
       text: "Two designers, including me, plus the on-site developer."
 ---
 
-I worked with Fire Neural Network and designed their new website following a rebrand. They wanted to capture a more modern look, attracting new customers. I drafted, researched, and learned many rules of design and worked with the development team to publish this site live, connected to back-end data bases and servers.
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The problem</span></div>
+
+## The website only spoke to wildfire agencies
+
+After its rebrand, FNN was also offering outage prevention to utility companies. The old site didn't speak to them at all, so FNN needed a new one that showed both sides of the business.
+
+<div class="gallery gallery--pair">
+
+![The old FNN homepage: Fire Neural Network over white line-art mountains on black](/images/fnn/old-site-home.webp)
+
+![The old FNN site: Finding Fires Lightning Fast, with two boxes of text about lightning-initiated wildfires](/images/fnn/old-site-about.webp)
+
+</div>
+<p class="cap">The old site: black, orange and the mountain-and-flame logo, with menus for the HRL Detector, Mapping and Firebird.</p>
+
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Research</span></div>
+
+## First, I mapped who the site was for
+
+I reviewed every page of the old site, ran a quick competitive analysis of the main competitors' websites, and walked the customer journey with FNN's executive team. That narrowed the audience to two personas: mid-age wildfire professionals and mid-age utility professionals.
+
+![My Figma mood board: website examples, key notes, current pages, a new color palette and hero inspiration](/images/fnn/02.webp)
+
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">The challenge</span></div>
+
+## Modern, but easy to read for an older audience
+
+Many of FNN's customers are older and find small text hard to read. So the whole site runs a size larger than average, while a Tesla-inspired video hero keeps it feeling like a tech company.
+
+![The redesigned FNN homepage, after: Stay Ahead of the Storm, with a lightning video hero and partner logos](/images/fnn/01.webp)
+
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">Design and build</span></div>
+
+## Eight pages, designed in Figma and built with the developer
+
+With one other designer, I designed the home, about, wildfire, utilities, news, blog, detector and login pages. Then I worked with FNN's on-site developer to ship the details I wanted, like hover animations and an interactive header.
+
+<div class="embed embed--figma"><iframe src="https://embed.figma.com/design/3NcE3JBTpCbCfSyS4N92O8/Website-Design--Current---Copy-?node-id=0-1&embed-host=share" loading="lazy" allowfullscreen title="Figma file"></iframe></div>
+
+<div class="chap"><span class="chap__n">05</span><span class="chap__t">Testing</span></div>
+
+## Tested with about 25 people, then refined
+
+Before launch, we ran user testing with about 25 people, took notes on their feedback and quickly iterated on the design.
+
+<div class="embed embed--video"><iframe src="https://www-ccv.adobe.io/v1/player/ccv/IwBzS_NW2sf/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View" loading="lazy" allowfullscreen title="Video"></iframe></div>
+
+<div class="chap"><span class="chap__n">06</span><span class="chap__t">The result</span></div>
+
+## A live site in two months
+
+The redesign went from first research in March 2025 to a live website in May 2025.
+
+<div class="stats">
+<div><b>2 months</b><span>from research to a live website</span></div>
+<div><b>~25</b><span>people in user testing</span></div>
+<div><b>2,400+</b><span>firefighters served by the two sites and portals I designed</span></div>
+<div><b>+120%</b><span>engagement from the social campaigns I made</span></div>
+</div>
 
 > “Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand development.”
 >
 > **Caroline Comeau, MBA**, Co-Founder & CCO of FNN, Forbes 30 Under 30
 
-The problem: Their old website was only targeting wildfire prevention agencies, so they wanted a new website that showcased all their new utility outage prevention features as well to new clients.
+<div class="chap"><span class="chap__n">07</span><span class="chap__t">Brand</span></div>
 
-### March 2025 - May 2025
+## Helping shape the new FNN brand
 
-[FNN Website](https://www.fireneuralnetwork.com/) — [Figma File](https://www.figma.com/design/HsDhlTa0yBNjOfmYOL6MOs/FNN-Website-Design?node-id=0-1&t=nAgc3KtNCDttFx4t-1) — [Figma Mood Board](https://www.figma.com/board/dUko8Ik93MsEhorRxPaNWo/Fire-Neural-Network-Website-Mood-Board?node-id=0-1&t=roKFZZv2gfUvbw93-1)
+I worked heavily on the rebrand as part of the team: the move to the FNN lightning mark and the brand guidelines for using it, which live in the company's onboarding booklet. I also researched merch orders and office decor in the new branding, and designed internal presentation templates.
 
-![](/images/fnn/01.webp)
+<div class="gallery gallery--slides gallery--compact">
 
-### Planning Phase: Mood Board
+![Brand guidelines: identity, the move from the mountain-and-flame logo to the FNN mark](/images/fnn/brand-identity.webp)
 
-Following the rebrand principles, I conducted a deep research on the current pages on their website. Conducted a quick competitive analysis on the main competitors websites, and features they had. Then I talked with FNN’s Executive suite and ran through the consumer journey through the website. We narrowed down to two personas. Mid-age wildfire and utility professionals.
+![Brand guidelines: the FNN logo system, main, secondary and alternate logos](/images/fnn/brand-logo.webp)
 
-After conducting the research and drafting inspiration from various technology forward sources. I created the Mood Board and Planning Sheet for this project
+![Brand guidelines: logo usage and common incorrect uses](/images/fnn/brand-logo-usage.webp)
 
-<div class="embed embed--figma"><iframe src="https://embed.figma.com/board/dUko8Ik93MsEhorRxPaNWo/Fire-Neural-Network-Website-Mood-Board?node-id=0-1&embed-host=share" loading="lazy" allowfullscreen title="Figma file"></iframe></div>
+![Brand guidelines: color palette, FNN blue, black and white](/images/fnn/brand-palette.webp)
 
-![](/images/fnn/02.webp)
+![Brand guidelines: primary typography, Montserrat](/images/fnn/brand-typography.webp)
 
-### Development & Testing Phase
+![Brand guidelines: photography principles](/images/fnn/brand-photography.webp)
 
-Once I finalized the wireframes and consumer journeys for the website. The design process in Figma began. I took inspiration from technological forward websites hero sections like Tesla, and chose to have a high-quality video as the background of the hero section. We also had agreed to have everything in a slightly bigger size than the average as most of the customer base was older, and have a hard time reading small text.
+</div>
 
-I included a home, about us, wildfire, utilities, news, blog, detector, and login pages. I worked in a team of two designers including myself. I also worked with the on-site developer to publish this website and include interactive effects I wanted to showcase on the website. Such as hover animations, and an interactive header bar. Lastly, we ran the website through user testings for about 25 individuals. We took notes of their feedback, and quickly iterated the design before publishing.
+<div class="chap"><span class="chap__n">08</span><span class="chap__t">Social</span></div>
 
-We completed this redesign and implementation project in 2 months, for a live website.
+## LinkedIn posts that kept FNN in the conversation
 
-<div class="embed embed--figma"><iframe src="https://embed.figma.com/design/3NcE3JBTpCbCfSyS4N92O8/Website-Design--Current---Copy-?node-id=0-1&embed-host=share" loading="lazy" allowfullscreen title="Figma file"></iframe></div>
-
-### Final Result
-
-<div class="embed embed--video"><iframe src="https://www-ccv.adobe.io/v1/player/ccv/IwBzS_NW2sf/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View" loading="lazy" allowfullscreen title="Video"></iframe></div>
-
-### Also at FNN: LinkedIn posts and newsletters
-
-Alongside the website, I designed FNN's LinkedIn posts: partnership announcements, promos for the conferences and courses the team spoke at, and data posts like the 2025 lightning season recap. Those social posts and the newsletters below are part of what drove the 120% increase in engagement.
+I designed FNN's LinkedIn posts: partnership news, promos for the conferences and courses the team spoke at, and data posts like the 2025 lightning season recap.
 
 <div class="gallery gallery--three">
 
@@ -98,44 +157,20 @@ Alongside the website, I designed FNN's LinkedIn posts: partnership announcement
 
 </div>
 
-### Newsletters: how the design grew
+<div class="chap"><span class="chap__n">09</span><span class="chap__t">Newsletters</span></div>
 
-I designed FNN's monthly newsletters in Figma with Luis Pagan, Nicole Williams and Ariana Valle, under Caroline Comeau, and they went out through Brevo. Seeing them in order shows how the look changed as the brand did. The older ones use placeholder text for privacy.
+## Monthly newsletters, before and after the rebrand
 
-Scroll inside each email to read it, or tap it to open the whole thing.
+I designed FNN's monthly newsletters in Figma with Luis Pagan, Nicole Williams and Ariana Valle, under Caroline Comeau, and they went out through Brevo. Here's one from before the rebrand and one from after, so you can see how the look changed. The older one uses placeholder text for privacy. Scroll inside each email, or tap it to open the whole thing.
 
 <div class="mails mails--two">
 <figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Before the rebrand</span></div><div class="mail__subj">Finding fires lightning fast</div><div class="mail__body" tabindex="0" aria-label="Finding fires lightning fast, scrollable"><img src="/portfolio/images/fnn/newsletter-v1-full.webp" alt="Early FNN newsletter, before the rebrand: Finding fires lightning fast, Technology Company of the Year finalist, global HRL detector map and recent hotspots" loading="lazy" decoding="async" /></div><figcaption>Before the rebrand: dark and warm, with the original mountain-and-flame logo.</figcaption></figure>
-<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">After the rebrand</span></div><div class="mail__subj">Stay ahead of the storm</div><div class="mail__body" tabindex="0" aria-label="Stay ahead of the storm, scrollable"><img src="/portfolio/images/fnn/newsletter-v2-header.webp" alt="FNN newsletter header after the rebrand: Stay ahead of the storm" loading="lazy" decoding="async" /><img src="/portfolio/images/fnn/newsletter-v2-rebrand.webp" alt="FNN newsletter section announcing the rebrand, old logo to new" loading="lazy" decoding="async" /><img src="/portfolio/images/fnn/newsletter-v2-distributech.webp" alt="FNN newsletter section: DistribuTech International 2025" loading="lazy" decoding="async" /></div><figcaption>After the rebrand: light blue, the new FNN mark, more room for photos and events.</figcaption></figure>
+<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">After the rebrand</span></div><div class="mail__subj">Verizon-MIT Disaster Resilience Award</div><div class="mail__body" tabindex="0" aria-label="Verizon-MIT Disaster Resilience Award, scrollable"><img src="/portfolio/images/fnn/newsletter-latest-a.webp" alt="Recent FNN newsletter: Verizon-MIT Disaster Resilience Award, growth in the South, 40 Under 40, FNN Wildfire Hub and FountaiNN picks" loading="lazy" decoding="async" /></div><figcaption>After the rebrand: the new FNN mark, with the Verizon x MIT Solve prize as the lead story.</figcaption></figure>
 </div>
 
-<div class="mails mails--three">
-<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Latest</span></div><div class="mail__subj">Verizon-MIT Disaster Resilience Award</div><div class="mail__body" tabindex="0" aria-label="Verizon-MIT Disaster Resilience Award, scrollable"><img src="/portfolio/images/fnn/newsletter-latest-a.webp" alt="Recent FNN newsletter: Verizon-MIT Disaster Resilience Award, growth in the South, 40 Under 40, FNN Wildfire Hub and FountaiNN picks" loading="lazy" decoding="async" /></div><figcaption>Latest: the Verizon x MIT Solve prize issue.</figcaption></figure>
-<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Latest</span></div><div class="mail__subj">Scaling coverage to meet risk</div><div class="mail__body" tabindex="0" aria-label="Scaling coverage to meet risk, scrollable"><img src="/portfolio/images/fnn/newsletter-latest-b.webp" alt="Recent FNN newsletter: Scaling coverage to meet risk, full Florida coverage, ForeFlight integration, thank you to Florida Forest Service pilots" loading="lazy" decoding="async" /></div><figcaption>Latest: the full Florida coverage issue.</figcaption></figure>
-<figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Latest</span></div><div class="mail__subj">Showcasing our 100% success rate</div><div class="mail__body" tabindex="0" aria-label="Showcasing our 100% success rate, scrollable"><img src="/portfolio/images/fnn/newsletter-latest-c.webp" alt="Recent FNN newsletter: The Weather Channel feature and finding threats before disaster strikes with the Florida Forest Service" loading="lazy" decoding="async" /></div><figcaption>Latest: The Weather Channel issue.</figcaption></figure>
-</div>
+<div class="chap"><span class="chap__n">10</span><span class="chap__t">Out in the field</span></div>
 
-### The FNN rebrand
-
-I worked heavily on FNN's rebrand as part of the team: the move from Fire Neural Network's mountain-and-flame logo to the FNN lightning mark, plus the brand guidelines that explain how to use it. The guidelines live in the company's onboarding booklet and cover the logo system, logo do's and don'ts, color palette, Montserrat typography and photography. I also researched new merch orders and office decor in the new branding, and designed internal presentation templates.
-
-<div class="gallery gallery--slides">
-
-![Brand guidelines: Identity, evolution through time from the old logo to FNN](/images/fnn/brand-identity.webp)
-
-![Brand guidelines: the FNN logo system, main, secondary and alternate logos](/images/fnn/brand-logo.webp)
-
-![Brand guidelines: logo usage and common incorrect uses](/images/fnn/brand-logo-usage.webp)
-
-![Brand guidelines: color palette, FNN blue, black and white](/images/fnn/brand-palette.webp)
-
-![Brand guidelines: primary typography, Montserrat](/images/fnn/brand-typography.webp)
-
-![Brand guidelines: photography principles](/images/fnn/brand-photography.webp)
-
-</div>
-
-### Women in Tech & Entrepreneurship conference
+## Representing FNN at Women in Tech & Entrepreneurship
 
 FNN sent me to the Women in Tech & Entrepreneurship 2026 conference, and I wrote about it for the company blog. [Read my post on the FNN blog →](https://www.fireneuralnetwork.com/fountainn/blog/FNN_Women_In_Tech_Entrepreneurship)
 

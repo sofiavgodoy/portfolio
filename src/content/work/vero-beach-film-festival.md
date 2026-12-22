@@ -37,32 +37,38 @@ lenses:
       text: "Brand analysis → audience research → strategy report."
     - label: "Deliverable"
       text: "A research report connecting audience insights to marketing initiatives (embedded below)."
+story: true
+links:
+  - label: "Festival website"
+    href: "https://vbfilmfest.org/"
 ---
 
-Problem: Vero Beach Film Festival needed to expand their audience and wanted to attract Gen Z
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The problem</span></div>
 
-Website: [https://vbfilmfest.org/](https://vbfilmfest.org/)
+## A film festival that wanted a younger crowd
 
-Through The Agency at the University of Florida, I contributed research and strategic recommendations for the Vero Beach Film Festival and its year-round parent brand, Film Vero. My work explored how the organization could attract younger audiences and emerging filmmakers while maintaining its relationships with existing patrons and the local arts community. I analyzed the festival’s brand positioning, local audience demographics, competing festivals, and Gen Z engagement trends. I translated these findings into recommendations for accessible ticket options, college partnerships, filmmaker programming, and social content that encourages participation.
+Through The Agency at UF, I researched how the Vero Beach Film Festival and its year-round parent brand, Film Vero, could attract Gen Z moviegoers and emerging filmmakers, without losing their existing patrons and local arts community.
 
-A central focus was clarifying how the two brands work together: Film Vero as a year-round home for film, arts, and community engagement, and the Vero Beach Film Festival as its annual flagship event. My recommendations emphasized the festival’s personal filmmaker access and coastal setting as strengths that could help distinguish it. The resulting research report connected audience insights with proposed marketing initiatives and measurement approaches, providing a foundation for the team’s ongoing strategy development.
+![Vero Beach Film Festival research](/images/vero-beach-film-festival/02.webp)
 
-<div class="gallery">
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Research</span></div>
 
-![](/images/vero-beach-film-festival/01.webp)
+## Brand, audience, competitors and Gen Z trends
 
-![](/images/vero-beach-film-festival/02.webp)
+I analyzed the festival's brand positioning, local audience demographics, competing festivals and Gen Z engagement trends. A big focus was how the two brands fit together: Film Vero as the year-round home for film and community, and the festival as its annual flagship. Its personal filmmaker access and coastal setting stood out as strengths.
 
-</div>
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">Recommendations</span></div>
 
-### Research Document
+## Accessible tickets, college partners and content people join in on
+
+I turned the findings into recommendations for accessible ticket options, college partnerships, filmmaker programming and participatory social content, with ways to measure each. The report became a starting point for the team's ongoing strategy.
 
 <div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1A7lJVEAmgf3qtZRdngTC3WLC5LLbXeHz/preview" loading="lazy" title="Research document"></iframe></div>
 
-<div class="gallery">
+<div class="gallery gallery--pair">
 
-![](/images/vero-beach-film-festival/03.webp)
+![Vero Beach Film Festival recommendations](/images/vero-beach-film-festival/03.webp)
 
-![](/images/vero-beach-film-festival/04.webp)
+![Vero Beach Film Festival recommendations](/images/vero-beach-film-festival/04.webp)
 
 </div>

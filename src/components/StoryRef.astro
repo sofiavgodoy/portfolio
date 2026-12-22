@@ -1,0 +1,32 @@
+---
+// Short reference card at the top of a story case study: role, dates, team, place, links.
+import { u } from '../lib/url';
+interface Props { role?: string; org?: string; when?: string; team?: string; where?: string; links?: { label: string; href: string }[] }
+const { role, org, when, team, where, links = [] } = Astro.props;
+const rows = [
+  { k: 'Role', v: role && org ? `${role}, ${org}` : role },
+  { k: 'When', v: when },
+  { k: 'Team', v: team },
+  { k: 'Where', v: where },
+].filter((r) => r.v);
+---
+<section class="ref wrap" aria-label="Project at a glance" data-reveal>
+  <dl>
+    {rows.map((r) => (<div><dt>{r.k}</dt><dd>{r.v}</dd></div>))}
+  </dl>
+  {links.length > 0 && (
+    <p class="ref__links">
+      {links.map((l) => (<a href={l.href.startsWith('/') ? u(l.href) : l.href} target={l.href.startsWith('http') ? '_blank' : undefined} rel="noopener">{l.label} ↗</a>))}
+    </p>
+  )}
+</section>
+
+<style>
+  .ref { margin-top: clamp(28px, 4vw, 44px); max-width: 980px; padding: 22px clamp(18px, 3vw, 30px); border-radius: var(--radius); background: #fff; box-shadow: 0 0 0 1px var(--line), 0 20px 40px -34px rgb(20 26 77 / 0.5); }
+  dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 16px 28px; margin: 0; }
+  dt { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  dd { margin: 6px 0 0; font-size: 15px; line-height: 1.45; color: var(--navy); }
+  .ref__links { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; }
+  .ref__links a { color: var(--pink-ink); text-underline-offset: 3px; }
+  .ref__links a:hover { color: var(--lilac-ink); }
+</style>

@@ -37,92 +37,92 @@ lenses:
       text: "Made several variations of each design (like the “Sock Tember” drive), gathered stakeholder feedback, and refined."
     - label: "Tools"
       text: "Instagram and LinkedIn analytics, plus the design work shown below."
+story: true
 ---
 
-For the UX/UI organization at the University of Florida I was the Social Media director for one semester. I used Design Principles, created templates, and worked with other organizations at the university to do collaboration posts for events.
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>
 
-<div class="gallery">
+## Running social for UF’s UX/UI club
 
-![](/images/social-media/01.webp)
+For one semester I was Social Media Director for Gator User Design, UF’s UX/UI organization. I built templates using design principles, designed the event posts, and worked with other UF organizations on collaboration posts.
 
-![](/images/social-media/02.webp)
+<div class="gallery gallery--slides gallery--compact">
 
-![](/images/social-media/03.webp)
+![GBM #2 with a Microsoft senior designer](/images/social-media/02.webp)
 
-![](/images/social-media/04.webp)
+![Portfolio Open Hours](/images/social-media/03.webp)
 
-![](/images/social-media/05.webp)
+![Intro to Figma workshop](/images/social-media/04.webp)
 
-![](/images/social-media/06.webp)
-
-![](/images/social-media/07.webp)
-
-![](/images/social-media/08.webp)
-
-![](/images/social-media/09.webp)
-
-![](/images/social-media/10.webp)
+![GUD LinkedIn post recapping the first GBM](/images/social-media/06.webp)
 
 </div>
 
-### Social Media Analytics
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">The challenge</span></div>
 
-I used social media analytics tools like in Instagram and LinkedIn to improve our viewer outreach, I used keywords for search engine optimization, and grids for GEO as well. Driving engagement forward.
+## Getting more students to see the club
 
-<div class="gallery">
+The goal was better outreach on Instagram and LinkedIn. I used Instagram and LinkedIn analytics to see what was working, keywords for search, and a consistent grid so the feed read as one brand.
 
-![](/images/social-media/11.webp)
+<div class="gallery gallery--slides gallery--compact">
 
-![](/images/social-media/12.webp)
+![Instagram views dashboard](/images/social-media/12.webp)
 
-![](/images/social-media/13.webp)
-
-![](/images/social-media/14.webp)
+![LinkedIn visitor highlights](/images/social-media/14.webp)
 
 </div>
 
-### Variations of Designs for Employers
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">The result</span></div>
 
-In my design process, I focus on creating multiple versions to ensure the final product meets the highest standards. For the “Sock Tember” drive promotion, I began by identifying key elements such as colors, fonts, and images that could be modified. I then created several duplicates of the original design, experimenting with different color schemes, typefaces, and layouts.
+## Views, reach and engagement all went up
 
-By presenting these variations, I was able to gather valuable input from stakeholders and refine the designs accordingly. This iterative approach not only enhances creativity but also ensures that the final design is both visually appealing and effective in conveying the intended message for the audience.
+<div class="stats">
+<div><b>~126K</b><span>Instagram views in one month</span></div>
+<div><b>+376%</b><span>Instagram reach</span></div>
+<div><b>+114%</b><span>LinkedIn traffic</span></div>
+<div><b>+165%</b><span>engagement per month, on average</span></div>
+</div>
 
-<div class="gallery">
+<div class="gallery gallery--pair">
 
-![](/images/social-media/15.webp)
+![Instagram’s August recap: 29K views, up 751% from July](/images/social-media/13.webp)
 
-![](/images/social-media/16.webp)
-
-![](/images/social-media/17.webp)
-
-![](/images/social-media/18.webp)
-
-![](/images/social-media/19.webp)
-
-![](/images/social-media/20.webp)
-
-![](/images/social-media/21.webp)
-
-![](/images/social-media/22.webp)
-
-![](/images/social-media/23.webp)
-
-![](/images/social-media/24.webp)
-
-![](/images/social-media/25.webp)
+![The Gator User Design Instagram profile](/images/social-media/27.webp)
 
 </div>
 
-### Instagram Accounts Managed
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">Process</span></div>
 
-<div class="gallery">
+## Designing in variations
 
-![](/images/social-media/26.webp)
+I design several versions before picking one. For a Sock-tember drive promotion, I changed colors, fonts, images and layouts across duplicates, then used feedback from stakeholders to choose and refine the final.
 
-![](/images/social-media/27.webp)
+<div class="gallery gallery--slides gallery--compact">
 
-![](/images/social-media/28.webp)
+![Sock-tember variation](/images/social-media/20.webp)
 
-![](/images/social-media/29.webp)
+![Sock-tember variation](/images/social-media/23.webp)
+
+![Sock-tember final poster](/images/social-media/24.webp)
+
+![Sock-tember variation](/images/social-media/25.webp)
+
+</div>
+
+<div class="chap"><span class="chap__n">05</span><span class="chap__t">Also</span></div>
+
+## National Honor Society posts
+
+Before GUD, I designed posts for my high school’s National Honor Society, where I was president.
+
+<div class="gallery gallery--slides gallery--compact">
+
+![NHS Pi Day fundraiser](/images/social-media/05.webp)
+
+![NHS Elves for Elders](/images/social-media/07.webp)
+
+![NHS Diapers for Cupid](/images/social-media/08.webp)
+
+![NHS Instagram profile](/images/social-media/26.webp)
 
 </div>

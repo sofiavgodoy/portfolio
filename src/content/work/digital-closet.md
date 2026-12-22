@@ -1,6 +1,6 @@
 ---
 title: "Digital Closet"
-kicker: "Project Coordinator · App design & 3D outfits"
+kicker: "Project Coordinator · App design & team lead"
 disciplines: ["ux", "strategy", "visual"]
 year: "2026"
 summary: "Led an 8-person team to research, design, and build “The Dressing Room,” a digital closet app with 3D avatar outfits."
@@ -8,6 +8,17 @@ card: "Led an 8-person team to build a 3D digital closet app."
 role: "Project Coordinator"
 org: "Digital Closet app team"
 featured: true
+story: true
+team: "Eight students. I coordinated; Jenny built the 3D avatars and outfits."
+links:
+  - label: "Live website"
+    href: "https://dressing-room-theta.vercel.app/#home"
+  - label: "Figma file"
+    href: "https://www.figma.com/design/mJTxXsZ60IOMVaHyb7vQSh/Group-Project-B---Dressing-Room?node-id=0-1&p=f&t=bQTz70EsFRIkzBFC-0"
+  - label: "3D models"
+    href: "https://drive.google.com/drive/folders/1MCjcNEiSynI-uuZ7PljtqXCIl6xd4FNS"
+  - label: "Demo video"
+    href: "https://youtu.be/rY0wE7K9ANU?si=pVgcnWMe5uKJ0a4G"
 order: 4.5
 cover: "/images/digital-closet/cover.webp"
 peek: "/images/digital-closet/peek.webp"
@@ -34,24 +45,26 @@ lenses:
     - label: "Process"
       text: "Interviews → persona → lo-fi and hi-fi screens per flow → 3D avatar studio → coded prototype and usability tests."
     - label: "Tools"
-      text: "Figma, Jira, Discord, Google Docs, Maya, and Blender."
+      text: "Figma, Jira, Discord and Google Docs. The team's 3D work used Maya and Blender."
     - label: "Deliverable"
       text: "A live web prototype, a demo video, and two 3D avatar models with outfit samples."
 ---
 
-The Dressing Room is a digital closet app that helps users organize their clothing, plan outfits with what they already own, save looks and wishlists, and try outfits on a personalized 3D avatar. It's aimed at Gen Z and young millennials, especially college students interested in fashion, styling, and staying organized.
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The idea</span></div>
 
-I was the project coordinator for a team of eight. I assigned tasks, conducted our research and interviews, set up the Figma sections, and developed the persona, user journey, and sitemap.
+## A closet app you can try outfits on in 3D
 
-[Live website](https://dressing-room-theta.vercel.app/#home) · [Figma file](https://www.figma.com/design/mJTxXsZ60IOMVaHyb7vQSh/Group-Project-B---Dressing-Room?node-id=0-1&p=f&t=bQTz70EsFRIkzBFC-0) · [3D models](https://drive.google.com/drive/folders/1MCjcNEiSynI-uuZ7PljtqXCIl6xd4FNS) · [Demo video](https://youtu.be/rY0wE7K9ANU?si=pVgcnWMe5uKJ0a4G)
+The Dressing Room helps people organize their clothes, plan outfits with what they already own, save looks and wishlists, and try outfits on a personalized 3D avatar. It's for Gen Z and young millennials, especially college students into fashion. I was the project coordinator for a team of eight.
 
 <div class="embed embed--video"><iframe src="https://www-ccv.adobe.io/v1/player/ccv/4PPaprBrBYr/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View" loading="lazy" allowfullscreen title="Digital Closet video"></iframe></div>
 
-### Overview and research
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Research</span></div>
 
-We conducted seven interviews with female college students using a Google Form, asking about wardrobe organization, outfit planning, shopping habits, and fashion inspiration. Three needs stood out: people often forget what clothing they own, outfit planning can be time-consuming and frustrating, and users want more personalized outfit recommendations and visualization.
+## Seven interviews, three clear needs
 
-<div class="gallery">
+I ran our interviews with seven female college students about wardrobe organization, outfit planning, shopping habits and inspiration. People forget what they own, outfit planning is slow and frustrating, and they want recommendations they can actually see.
+
+<div class="gallery gallery--pair">
 
 ![Project overview](/images/digital-closet/02.webp)
 
@@ -59,49 +72,45 @@ We conducted seven interviews with female college students using a Google Form, 
 
 </div>
 
-### Running the team
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">The challenge</span></div>
 
-With eight people, communication was everything. I set up roles for each member and we used Discord for coordination, Figma as our central workspace, Jira for tasks and due dates, and Google Docs to keep track of links, roles, and interviews.
+## Keeping eight people moving together
 
-<div class="gallery">
+Scheduling across eight people and balancing everyone's deadlines was the hardest part. I gave each member a role and set up our system: Discord to talk, Figma as the shared workspace, Jira for tasks and due dates, and Google Docs for links, roles and interviews.
+
+<div class="gallery gallery--slides gallery--compact">
 
 ![Assigning roles](/images/digital-closet/04.webp)
 
-![Project timeline](/images/digital-closet/05.webp)
-
 ![Jira task manager](/images/digital-closet/06.webp)
-
-![Figma sections](/images/digital-closet/07.webp)
 
 </div>
 
-### Brand, persona and screens
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">Design</span></div>
 
-<div class="gallery">
+## From persona to screens
 
-![Visuals: logo, color palette and mood board](/images/digital-closet/08.webp)
+I set up the Figma sections and built the persona, user journey and sitemap. The team then designed each flow: home, Recreate a Look, My Closet, Saved Looks and Recommend a Look.
+
+<div class="gallery gallery--slides gallery--compact">
 
 ![Persona](/images/digital-closet/09.webp)
 
 ![Home screen and Recreate a Look](/images/digital-closet/10.webp)
 
-![Recreate a Look flow](/images/digital-closet/11.webp)
-
 ![My Closet and Add Item pages](/images/digital-closet/12.webp)
-
-![My Closet and Add Item pages](/images/digital-closet/13.webp)
-
-![Saved Looks page](/images/digital-closet/14.webp)
 
 ![Recommend a Look](/images/digital-closet/15.webp)
 
 </div>
 
-### 3D modeling
+<div class="chap"><span class="chap__n">05</span><span class="chap__t">3D</span></div>
 
-Our avatar studio was modeled in Maya, textured, and exported from Blender as GLB files so the outfits could appear on the website.
+## Getting 3D outfits onto a website
 
-<div class="gallery">
+Bringing 3D assets onto a website was our biggest technical hurdle. My teammate Jenny built the avatar studio and outfits: modeled in Maya, textured, and exported from Blender as GLB files so they could load on the site.
+
+<div class="gallery gallery--pair">
 
 ![3D modeling workflow](/images/digital-closet/16.webp)
 
@@ -109,14 +118,10 @@ Our avatar studio was modeled in Maya, textured, and exported from Blender as GL
 
 </div>
 
-### Final prototype and takeaways
+<div class="chap"><span class="chap__n">06</span><span class="chap__t">The result</span></div>
 
-The biggest challenges were scheduling across eight people, technical issues like bringing 3D assets onto a website, and balancing individual deadlines. My main takeaways: communication is essential in a large group, flexibility matters when issues come up, and breaking a project into smaller tasks keeps everyone on track.
+## A live prototype, and what I learned
 
-<div class="gallery">
+We shipped a live web prototype, a demo video and two 3D avatar models with outfit samples. My takeaways: communication is everything in a big group, flexibility matters when things break, and small tasks keep everyone on track.
 
 ![Final prototype](/images/digital-closet/18.webp)
-
-![Challenges and final takeaways](/images/digital-closet/19.webp)
-
-</div>

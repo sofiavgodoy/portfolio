@@ -32,38 +32,53 @@ lenses:
       text: "Product photography and branding that build trust with an online audience."
     - label: "Categories"
       text: "Organizing listings by product category so buyers can find things."
+story: true
+links:
+  - label: "Depop shop"
+    href: "https://www.depop.com/choco_chips/?brandIds=203&productId=342680450"
+  - label: "eBay shop"
+    href: "https://ebay.us/m/7pvUVK"
 ---
 
-### Depop Business choco_chips
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The idea</span></div>
 
-[Depop Link](https://www.depop.com/choco_chips/?brandIds=203&productId=342680450)
+## Turning thrifting into a small business
 
-Thrift and resell clothing, growing an audience of 1,000 people and generating a few thousand dollars in profit through strategic pricing and marketing. Developed skills in advertising, product photography, audience targeting, inventory management, customer service, and order fulfillment.
+Since 2020 I've thrifted and resold clothing, jewelry and books as choco_chips on Depop and eBay, handling the pricing, product photos, advertising, inventory, customer service and shipping myself.
 
-<div class="gallery">
+<div class="stats">
+<div><b>1,000+</b><span>followers on Depop</span></div>
+<div><b>65%</b><span>sell-through rate</span></div>
+<div><b>20%</b><span>profit margin</span></div>
+<div><b>35+</b><span>five-star reviews</span></div>
+</div>
 
-![](/images/online-businesses/01.webp)
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Depop</span></div>
 
-![](/images/online-businesses/02.webp)
+## Thrifted clothing, priced and photographed by me
 
-![](/images/online-businesses/03.webp)
+<div class="gallery gallery--slides gallery--compact">
 
-![](/images/online-businesses/04.webp)
+![My Depop shop](/images/online-businesses/01.webp)
 
-![](/images/online-businesses/05.webp)
+![Depop listings](/images/online-businesses/02.webp)
+
+![Depop listings](/images/online-businesses/03.webp)
+
+![Depop listings](/images/online-businesses/04.webp)
 
 </div>
 
-### eBay Business choco_chips
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">eBay</span></div>
 
-Sell thrifted jewelry, items, and books at fair prices, earning $1,000 from August to September 2023. Developed skills in product categories, customer service, and pricing
+## Jewelry, items and books at fair prices
 
-[eBay Link](https://ebay.us/m/7pvUVK)
+On eBay I earned $1,000 from August to September 2023.
 
-<div class="gallery">
+<div class="gallery gallery--pair">
 
-![](/images/online-businesses/06.webp)
+![My eBay shop](/images/online-businesses/06.webp)
 
-![](/images/online-businesses/07.webp)
+![eBay listings](/images/online-businesses/07.webp)
 
 </div>

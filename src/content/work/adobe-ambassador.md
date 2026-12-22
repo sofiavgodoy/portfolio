@@ -34,57 +34,45 @@ lenses:
       text: "Event visuals that follow Adobe's look, plus my own ambassador card made in Adobe Express."
     - label: "Tools"
       text: "Adobe Express and Creative Cloud."
+story: true
 ---
 
-I'm an Adobe Student Ambassador at the University of Florida. With my ambassador team, I plan and run workshops and events that show students how Adobe's tools can help with their classes, portfolios and side projects. Next semester I'll be the team's Vice President.
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>
 
-<div class="split">
-<div>
+## Bringing Adobe tools to UF students
 
-### How Adobe Can Enhance Your Portfolio
+I'm an Adobe Student Ambassador at UF. With my ambassador team, I plan and run workshops and events that show students how Adobe's tools can help with classes, portfolios and side projects. Next semester I'll be the team's Vice President.
+
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Workshop</span></div>
+
+## Teaching why presentation matters
 
 Our portfolio workshop walked students through using Adobe tools to build a stronger portfolio. I helped build the slides and presented the section on why presentation matters: storytelling and pacing, creative versatility, and choosing the right format for where your work will be seen.
 
-</div>
-
 ![Presenting the "Why it matters" section of our portfolio workshop](/images/adobe/presenting.webp)
 
-</div>
-
-<div class="gallery">
+<div class="gallery gallery--slides gallery--compact">
 
 ![The ambassador team at the portfolio workshop](/images/adobe/workshop-team.webp)
-
-![Team introductions at the start of the workshop](/images/adobe/introductions.webp)
 
 ![Workshop guests with Adobe zines](/images/adobe/workshop-guests.webp)
 
 </div>
 
-### Adobe Bingo
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">Events</span></div>
 
-For a bigger social event we ran Adobe Bingo, with snacks, stickers, pins and prizes for the winners.
+## Adobe Bingo, a MAX watch party and Student Spaces
 
-<div class="gallery">
+For a bigger social event we ran Adobe Bingo, with snacks, stickers, pins and prizes. We also watched the Adobe MAX keynote together, and I designed the flyer for our Adobe Student Spaces event with Her Campus.
+
+<div class="gallery gallery--slides gallery--compact">
 
 ![Adobe Bingo winners on stage](/images/adobe/bingo-winners.webp)
 
 ![The swag table: popcorn, stickers, pins and pennants](/images/adobe/swag-table.webp)
 
-![Students at Adobe Bingo](/images/adobe/event-crowd.webp)
-
-![Snacks and setup at Adobe Bingo](/images/adobe/event-food.webp)
-
-</div>
-
-### More events
-
-<div class="gallery">
-
 ![Watching the Adobe MAX opening keynote with the team](/images/adobe/adobe-max.webp)
 
 ![The Adobe Student Spaces event flyer I designed, with Her Campus](/images/adobe/student-spaces-flyer.webp)
-
-![My Adobe Student Ambassador card](/images/adobe/ambassador-card.webp)
 
 </div>

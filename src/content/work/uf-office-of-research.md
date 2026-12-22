@@ -10,6 +10,7 @@ org: "UF College of Medicine Office of Research"
 logo: "/images/logos/li/uf-research.webp"
 when: "Oct 2026 – present"
 featured: true
+story: true
 order: 1.5
 cover: "/images/uf-research/card.webp"
 peek: "/images/uf-research/cover.webp"
@@ -41,28 +42,57 @@ lenses:
       text: "WordPress and Elementor."
 ---
 
-Since October 2026 I've worked part-time as a UX/UI Designer for the UF College of Medicine Office of Research. I design web pages and internal portals for the Office of Research and the AI for Health Institute, and I help with the institute's marketing through event photography and digital communications.
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>
+
+## Designing for a medical research office
+
+Since October 2026 I've worked part-time as a UX/UI Designer for the UF College of Medicine Office of Research. I design web pages and internal portals for the Office of Research and the AI for Health Institute, and I help with the institute's marketing.
 
 ![Sofia at the Office of Research front desk on her first day, under a "Welcome, Sofia Godoy!" screen](/images/uf-research/cover.webp)
 
-### The IC3 Hackathon 2026 page
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">The challenge</span></div>
 
-My first big project was the webpage for the IC3 Hackathon 2026 & AI Passport Showcase, run by UF's Intelligent Clinical Care Center. Teams of students, postdocs and faculty trained and benchmarked vision-language models on medical imaging data, so the content was very technical. My job was to turn it into a page that people could scan quickly and act on: what the event is, the dates and theme at a glance, who can join, the rules, and the awards.
+## A very technical event, readable at a glance
 
-I designed it in WordPress in about two weeks, shared drafts with the team, and applied their feedback before it went live. About 17 teams applied and competed.
+My first big project was the page for the IC3 Hackathon 2026 & AI Passport Showcase. Teams of students, postdocs and faculty trained and benchmarked vision-language models on medical imaging data, so the content was very technical. The page had to show what the event is, the dates and theme, who can join, the rules and the awards, fast enough that people would act on it.
 
 ![The top of the IC3 Hackathon 2026 page: event summary, flyer, and dates, theme and location cards](/images/uf-research/hackathon-page-top.webp)
 
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">Design and feedback</span></div>
+
+## Built in WordPress in about two weeks
+
+I designed the page in WordPress, shared drafts with the team, and applied their feedback over a few rounds before it went live.
+
 ![Who can participate, the official rules, and finalist awards](/images/uf-research/hackathon-page-rules.webp)
 
-### Refining the AI Passport
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">The result</span></div>
 
-I also worked on the AI Passport site in Elementor. I refined its layout and how the content is presented so it feels visually consistent with the institute's other pages.
+## About 17 teams applied
 
-### Event photography and communications
+<div class="stats">
+<div><b>~2 weeks</b><span>from first draft to a live page</span></div>
+<div><b>~17</b><span>teams applied and competed</span></div>
+</div>
 
-Beyond the web work, I support the AI for Health Institute's marketing by photographing events and helping with digital communications.
+I also refined the AI Passport site in Elementor, so its layout and content feel consistent with the institute's other pages.
 
-![UF College of Medicine research community group photo](/images/uf-research/team.webp)
+<div class="chap"><span class="chap__n">05</span><span class="chap__t">Behind the camera</span></div>
 
-![UF's Malachowsky Hall and a UF research building](/images/uf-research/campus.webp)
+## Photographing the institute's AI events
+
+I photograph the College of Medicine's AI events, including AI Day, workshops and guest speaker sessions, and help with digital communications. All of these photos are mine.
+
+![Trying on a VR headset at the Intelligent Clinical Care Center (IC3) table](/images/uf-research/events/vr-demo.webp)
+
+<div class="gallery gallery--slides gallery--compact">
+
+![A speaker presenting at College of Medicine AI Day 2026](/images/uf-research/events/ai-day-speaker.webp)
+
+![An AI Passport session, with the AI Passport banner beside the screen](/images/uf-research/events/ai-passport-talk.webp)
+
+![The IC3 team at their table during an outdoor AI event](/images/uf-research/events/ic3-table.webp)
+
+![Attendees working together at an AI Passport workshop](/images/uf-research/events/workshop.webp)
+
+</div>

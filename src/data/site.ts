@@ -85,11 +85,11 @@ export const experience = [
 
 // "Pin collection" on the About page. Initials show on the pin; role shows on hover/focus.
 export const involvement = [
-  { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline, logo: '/images/logos/gud.webp', dark: true, href: '/work/gud-social' },
+  { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline, logo: '/images/logos/gud-hd.webp', dark: true, href: '/work/gud-social' },
   { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Grace Hopper, Chicago', d: 'visual' as Discipline, logo: '/images/logos/wicse.webp', href: '/work/wicse-merch' },
   { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip', d: 'strategy' as Discipline, logo: '/images/logos/ama.webp', dark: true },
-  { pin: 'Agency', org: 'The Agency at UF', role: 'Data Lead · Research department', d: 'strategy' as Discipline, logo: '/images/logos/li/agency.webp', href: '/work/inquire-capitalism' },
-  { pin: 'Adobe', org: 'Adobe Student Ambassadors at UF', role: 'Vice President · Workshops & campus events', d: 'visual' as Discipline, logo: '/images/logos/li/adobe.webp', href: '/work/adobe-ambassador' },
+  { pin: 'Agency', org: 'The Agency at UF', role: 'Data Lead · Research department', d: 'strategy' as Discipline, logo: '/images/logos/agency-hd.webp', href: '/work/inquire-capitalism' },
+  { pin: 'Adobe', org: 'Adobe Student Ambassadors at UF', role: 'Vice President · Workshops & campus events', d: 'visual' as Discipline, logo: '/images/logos/adobe-hd.webp', href: '/work/adobe-ambassador' },
   { pin: 'DSSD', org: 'Data Science for Sustainable Development', role: 'Co-founder', d: 'ux' as Discipline, logo: '/images/logos/dssd.webp' },
   { pin: 'NHS', org: 'National Honor Society (high school)', role: 'President, high school · Math & reading tutor', d: 'strategy' as Discipline, logo: '/images/logos/nhs.webp' },
 ];
@@ -154,25 +154,18 @@ export const onRepeat = {
 
 // Homepage "Sneak peek" strip, hand-picked: real work rather than logos.
 // `video` tiles are short muted loops made from the project's own screens; `src` is their poster.
-export const peek: { src: string; href: string; alt: string; video?: string }[] = [
-  { src: '/images/fnn/01.webp', href: '/work/fnn', alt: 'The Fire Neural Network homepage I designed' },
-  { src: '/videos/uf-hackathon-scroll.webp', video: '/videos/uf-hackathon-scroll.mp4', href: '/work/uf-office-of-research', alt: 'Scrolling through the IC3 Hackathon 2026 page' },
-  { src: '/images/childrens-book/01.webp', href: '/playground/childrens-book', alt: 'The Butterfly Cycle, my award-winning children’s book' },
-  { src: '/images/universal/cover-work.webp', href: '/work/universal', alt: 'My Universal archive research process' },
-  { src: '/videos/wicse-process.webp', video: '/videos/wicse-process.mp4', href: '/work/wicse-merch', alt: 'The WiCSE shirt going from sketch to final design' },
+export const peek: { src: string; href?: string; alt: string; still?: string; pos?: string }[] = [
+  { src: '/images/fnn/01.webp', pos: 'left center', href: '/work/fnn', alt: 'The Fire Neural Network homepage I designed' },
+  { src: '/images/peek/social-ditto-tiktok.webp', href: '/work/ditto', alt: 'My Ditto TikTok profile, sofia_gator' },
+  { src: '/images/peek/gud-open-hours.webp', href: '/work/gud-social', alt: 'GUD Portfolio Open Hours event graphic I designed' },
+  { src: '/images/peek/social-fnn-linkedin.webp', href: '/work/fnn', alt: 'Two of my FNN LinkedIn posts on a phone' },
+  { src: '/images/peek/fabric-library.webp', alt: 'Fabric Library app screens, a class project in progress' },
   { src: '/images/animations/cover.webp', href: '/playground/animations', alt: 'Meme Museum character animation' },
+  { src: '/images/peek/social-gud-posts.webp', href: '/work/gud-social', alt: 'GUD posts I made: GBM #2 on Instagram and a GBM recap on LinkedIn' },
   { src: '/images/adobe/presenting.webp', href: '/work/adobe-ambassador', alt: 'Presenting an Adobe workshop' },
+  { src: '/images/peek/fnn-dtech.webp', href: '/work/fnn', alt: 'My FNN LinkedIn post: Join FNN at D-Tech 2026' },
   { src: '/images/cordelia/mock-feed.webp', href: '/work/cordelia', alt: 'Mock Instagram feed for Cordelia Biosciences' },
-  { src: '/images/obsession/01.webp', href: '/playground/obsession', alt: 'Still from my Obsession motion piece' },
-  { src: '/videos/bloom-screens.webp', video: '/videos/bloom-screens.mp4', href: '/work/bloom', alt: 'Screens from the Bloom website' },
-  { src: '/images/the-agency/cover-research.webp', href: '/work/inquire-capitalism', alt: 'Client meeting at The Agency at UF' },
-  { src: '/images/games/cover.webp', href: '/playground/games', alt: 'Waddle Hero, a game I built' },
-  { src: '/images/ditto/peek.webp', href: '/work/ditto', alt: 'My Ditto TikTok videos' },
-  { src: '/images/digital-closet/peek.webp', href: '/work/digital-closet', alt: 'Digital Closet app screens' },
-  { src: '/images/digital-art/cover.webp', href: '/playground/digital-art', alt: 'Strawberry sheep illustration' },
-  { src: '/images/vero-beach-film-festival/cover-festival.webp', href: '/work/vero-beach-film-festival', alt: 'The Vero Beach Film Festival white party' },
-  { src: '/images/social-media/02.webp', href: '/work/gud-social', alt: 'A GUD event graphic I designed' },
-  { src: '/images/jellycat/cover.webp', href: '/work/jellycat-passport', alt: 'Jellycat Passport app home screen' },
-  { src: '/images/healing-eyes-ad/01.webp', href: '/playground/healing-eyes-ad', alt: 'Healing Eyes product ad' },
-  { src: '/images/online-businesses/cover-shop.webp', href: '/work/choco-chips', alt: 'My Depop shop' },
+  { src: '/images/digital-closet/peek.webp', pos: 'left center', href: '/work/digital-closet', alt: 'Digital Closet app screens' },
+  { src: '/images/peek/fnn-logo-system.webp', href: '/work/fnn', alt: 'FNN brand guidelines: the logo system' },
+  { src: '/images/online-businesses/cover-shop.webp', pos: 'left center', href: '/work/choco-chips', alt: 'My Depop shop' },
 ];

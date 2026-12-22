@@ -38,7 +38,12 @@ lenses:
       text: "Turned the cat and laptop from the shirt into charm artwork in several colorways."
     - label: "Tools"
       text: "Procreate and t-shirt mockups."
+story: true
 ---
+
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The brief</span></div>
+
+## A club shirt members would actually wear
 
 As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I designed the club's 2026–27 t-shirt. The shirts were free for members who earned 4 or more points, and members picked them up at our third general body meeting on November 3.
 
@@ -48,7 +53,9 @@ As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I desig
 
 </div>
 
-### From draft to final design
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Design</span></div>
+
+## From first sketch to final print
 
 **1. The first concept.** I started with a sketch of the front and back: a cat on a laptop for the front, and a "thank you to our sponsors" list on the back, laid out like a computer window.
 
@@ -60,7 +67,7 @@ As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I desig
 
 **3. Testing colors.** I placed the design on shirt mockups in blue, pink, lilac and cream to compare them side by side.
 
-<div class="gallery">
+<div class="gallery gallery--slides gallery--compact">
 
 ![Color test: blue](/images/wicse-merch/process-03.webp)
 
@@ -83,11 +90,13 @@ As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I desig
 
 </div>
 
-### The launch photoshoot
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">Launch</span></div>
+
+## Modeling it in the launch shoot
 
 To show the shirt off, the club did a styled outdoor photoshoot in the park, and I was one of the models wearing the design.
 
-<div class="gallery">
+<div class="gallery gallery--slides gallery--compact">
 
 ![Three members wearing the WiCSE shirt outdoors](/images/wicse-merch/01.webp)
 
@@ -95,40 +104,30 @@ To show the shirt off, the club did a styled outdoor photoshoot in the park, and
 
 </div>
 
-### Instagram rollout
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">Rollout</span></div>
+
+## Shared on the club’s Instagram
 
 The club shared the photos in an Instagram carousel and a set of stories. I didn't design these posts. I modeled in the photos, and the posts credit me for the shirt design.
 
-<div class="gallery">
+<div class="gallery gallery--slides gallery--compact">
 
 ![Story graphic: designed by Sofia Godoy](/images/wicse-merch/02.webp)
-
-![Story graphic: free for members with 4+ points](/images/wicse-merch/05.webp)
-
-![Story graphic: pick up at GBM 3, November 3rd](/images/wicse-merch/03.webp)
 
 ![Instagram post: 26-27 WiCSE t-shirts](/images/wicse-merch/04.webp)
 
 </div>
 
-### Phone charms
+<div class="chap"><span class="chap__n">05</span><span class="chap__t">Extras</span></div>
+
+## Phone charms to match
 
 I also helped make WiCSE phone charms to go with the shirts. I turned the cat and the laptop from the shirt into standalone charm artwork, tried them in several colorways, and the finished charms were strung into beaded phone straps.
 
-<div class="gallery">
-
-![Cat charm artwork](/images/wicse-merch/charm-01.webp)
-
-![Laptop charm artwork](/images/wicse-merch/charm-02.webp)
+<div class="gallery gallery--slides gallery--compact">
 
 ![Finished beaded phone charm](/images/wicse-merch/charm-05.webp)
 
-</div>
-
-<div class="gallery">
-
 ![Cat charm colorways](/images/wicse-merch/charm-03.webp)
-
-![Laptop charm colorways](/images/wicse-merch/charm-04.webp)
 
 </div>
