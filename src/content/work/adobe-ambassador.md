@@ -3,7 +3,7 @@ title: "Adobe Student Ambassador"
 kicker: "Adobe · Campus ambassador team at UF"
 disciplines: ["strategy", "visual"]
 year: "2026"
-summary: "Planning and running Adobe workshops and events for UF students with my ambassador team, from a portfolio workshop to Adobe Bingo and a MAX keynote watch party. Next semester I'll be the team's Vice President."
+summary: "I plan and run Adobe workshops and events for UF students with my ambassador team, from a portfolio workshop to Adobe Bingo and a MAX keynote watch party. Next semester I step up as Vice President."
 card: "Workshops and campus events for Adobe at UF. Incoming Vice President."
 role: "Adobe Student Ambassador"
 org: "Adobe"

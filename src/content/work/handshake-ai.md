@@ -3,7 +3,7 @@ title: "Handshake AI Fellow"
 kicker: "Handshake AI · AI training projects"
 disciplines: ["ux", "strategy"]
 year: "2026"
-summary: "On Project Spectra, I helped train image editing software to follow user prompts and built a rubric to grade its outputs. I also filmed outdoor videos used as training data."
+summary: "On Project Spectra, I helped train image editing AI to follow user prompts, built the rubric to grade its outputs, and filmed outdoor videos used as training data."
 card: "Trained image editing AI and built the rubric to grade it."
 role: "AI Fellow · Project Spectra"
 org: "Handshake"

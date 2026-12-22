@@ -3,7 +3,7 @@ title: "WiCSE Merch"
 kicker: "Merch Chair · UF Women in Computer Science & Engineering"
 disciplines: ["visual", "strategy"]
 year: "2026"
-summary: "Designed WiCSE's 2026–27 club t-shirt from first sketch to final print, helped make matching phone charms, and modeled it in the launch photoshoot."
+summary: "As Merch Chair, I designed WiCSE's 2026–27 club t-shirt from first sketch to final print, helped make matching phone charms, and modeled it in the launch shoot."
 card: "Club t-shirt and phone charms, from first sketch to launch."
 role: "Merchandise Chair"
 org: "UF Women in Computer Science & Engineering"

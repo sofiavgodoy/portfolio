@@ -3,7 +3,7 @@ title: "Jellycat Passport App"
 kicker: "Researcher & Designer · Mobile app concept"
 disciplines: ["ux", "visual"]
 year: "2026"
-summary: "A passport app where Jellycat collectors can show off their collections, connect with other collectors, and track the places they've visited."
+summary: "I interviewed Jellycat collectors and designed a passport app where they can show off their collections, connect with each other and track the places they've visited."
 card: "An app for collectors to share and track their Jellycats."
 role: "Researcher & Designer"
 org: "Mobile app concept"

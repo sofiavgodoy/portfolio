@@ -10,13 +10,12 @@ export const site = {
   badge: 'UF STUDENT · MARKETING · DIGITAL ARTS · ',
 };
 
-// Contact links match the ones on the Adobe Portfolio site. TODO(Sofia): add the resume PDF.
+// Contact links in the footer and on /contact. Kept to the professional ones; TikTok lives on the Ditto case study.
 export const contact = [
-  { label: 'Email', value: 'sofia.godoy@ufl.edu', href: 'mailto:sofia.godoy@ufl.edu' },
-  { label: 'LinkedIn', value: 'in/sofiavgodoy', href: 'https://www.linkedin.com/in/sofiavgodoy/' },
-  { label: 'TikTok', value: '@sofia_gator', href: 'https://www.tiktok.com/@sofia_gator' },
-  { label: 'GitHub', value: 'sofiavgodoy', href: 'https://github.com/sofiavgodoy' },
-  { label: 'Resume', value: 'Download PDF', href: '/resume/Sofia_Godoy_Resume.pdf' },
+  { label: 'Email', icon: 'mail', value: 'sofia.godoy@ufl.edu', href: 'mailto:sofia.godoy@ufl.edu' },
+  { label: 'LinkedIn', icon: 'linkedin', value: 'in/sofiavgodoy', href: 'https://www.linkedin.com/in/sofiavgodoy/' },
+  { label: 'GitHub', icon: 'github', value: 'sofiavgodoy', href: 'https://github.com/sofiavgodoy' },
+  { label: 'Resume', icon: 'resume', value: 'PDF', href: '/resume/Sofia_Godoy_Resume.pdf' },
 ].filter((c) => c.href);
 
 // The paint-mixing system: every discipline is a color, and projects that

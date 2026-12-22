@@ -100,10 +100,10 @@ p { text-wrap: pretty; }
   color: var(--muted);
 }
 
-.section { padding-block: clamp(72px, 12vw, 140px); }
+.section { padding-block: clamp(52px, 8vw, 96px); }
 
-.section-head { text-align: center; margin-bottom: clamp(32px, 6vw, 56px); }
-.section-head h2 { font-size: clamp(2rem, 5vw, 3.4rem); }
+.section-head { text-align: center; margin-bottom: clamp(24px, 4vw, 40px); }
+.section-head h2 { font-size: clamp(1.8rem, 4.2vw, 2.8rem); }
 .section-head p { color: var(--muted); margin: 12px auto 0; max-width: 46ch; }
 
 .btn {
@@ -139,8 +139,8 @@ p { text-wrap: pretty; }
 }
 
 /* ---------- Page headers ---------- */
-.page-head { text-align: center; padding: clamp(56px, 9vw, 110px) 0 clamp(32px, 5vw, 56px); }
-.page-head h1 { font-size: clamp(2.6rem, 7vw, 5rem); margin-top: 12px; }
+.page-head { text-align: center; padding: clamp(40px, 6vw, 72px) 0 clamp(24px, 4vw, 40px); }
+.page-head h1 { font-size: clamp(2.3rem, 5.6vw, 4rem); margin-top: 10px; }
 .page-head > p:last-child { color: var(--muted); max-width: 48ch; margin: 16px auto 0; }
 
 /* ---------- Scroll reveal ---------- */
@@ -177,7 +177,7 @@ p { text-wrap: pretty; }
   width: min(1120px, 100vw - 2 * var(--gutter));
   margin-left: 50%;
   translate: -50% 0;
-  margin-top: 2.2em;
+  margin-top: 1.6em;
 }
 .prose .gallery {
   display: grid;
@@ -311,23 +311,23 @@ p { text-wrap: pretty; }
 .prose > .chap { display: flex; align-items: baseline; gap: 14px; margin-top: clamp(72px, 11vw, 130px); scroll-margin-top: 96px; }
 .prose > .chap:first-child { margin-top: 0; }
 .chap__n {
-  font-family: var(--serif); font-style: italic; font-size: clamp(2.8rem, 6vw, 4.2rem); line-height: 0.9;
+  font-family: var(--serif); font-style: italic; font-size: clamp(2.3rem, 4.8vw, 3.4rem); line-height: 0.9;
   background: linear-gradient(135deg, var(--pink), var(--lilac) 70%); -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .chap__t { font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--lilac-ink); }
-.prose > .chap + h2 { margin-top: 10px; font-size: clamp(1.75rem, 4vw, 2.6rem); line-height: 1.15; max-width: 22ch; }
+.prose > .chap + h2 { margin-top: 8px; font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.15; max-width: 22ch; }
 .prose > h2 + p { margin-top: 0.8em; font-size: clamp(17px, 1.9vw, 19px); line-height: 1.6; }
 /* A row of big numbers for the result */
 .prose > .stats {
   width: min(1120px, 100vw - 2 * var(--gutter)); margin: 2.2em 0 0 50%; translate: -50% 0;
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 14px;
 }
-.stats > div { padding: 22px 22px 20px; border-radius: var(--radius); background: #fff; box-shadow: 0 0 0 1px var(--line), 0 20px 40px -34px rgb(20 26 77 / 0.5); }
+.stats > div { padding: 18px 18px 16px; border-radius: var(--radius); background: #fff; box-shadow: 0 0 0 1px var(--line), 0 20px 40px -34px rgb(20 26 77 / 0.5); }
 .stats > div:last-child { background: linear-gradient(135deg, color-mix(in srgb, var(--pink) 18%, #fff), color-mix(in srgb, var(--lilac) 22%, #fff)); }
 .stats b { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(2.2rem, 4.5vw, 3rem); line-height: 1; color: var(--navy); }
 .stats span { display: block; margin-top: 8px; font-size: 14.5px; line-height: 1.4; color: var(--muted); }
 /* Story pages: media gets more room */
-.cs--story .prose > p:has(> img) > img { max-height: min(86vh, 980px); }
+.cs--story .prose > p:has(> img) > img { max-height: min(72vh, 760px); }
 .cs--story .prose .split { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); width: min(1120px, 100vw - 2 * var(--gutter)); }
 .cs--story .prose .split--flip { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); }
 @media (max-width: 760px) { .cs--story .prose .split, .cs--story .prose .split--flip { grid-template-columns: 1fr; } }
@@ -344,13 +344,13 @@ p { text-wrap: pretty; }
   .chapnav a.is-current::before { background: var(--pink); box-shadow: 0 0 0 3px color-mix(in srgb, var(--pink) 25%, transparent); }
 }
 /* Story pages: tighter rhythm so long stories stay digestible */
-.cs--story .prose > .chap { margin-top: clamp(56px, 8vw, 96px); }
+.cs--story .prose > .chap { margin-top: clamp(44px, 6vw, 72px); }
 .prose .gallery--pair { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 14px; }
 @media (max-width: 640px) { .prose .gallery--pair { grid-template-columns: 1fr !important; } }
 .prose > .cap { margin-top: 12px; text-align: center; font-size: 14px; line-height: 1.45; color: var(--muted); }
 @media (min-width: 900px) { .cs .prose .gallery.gallery--compact { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 14px; } }
 .cs--story .prose > .gallery--three { width: min(980px, 100vw - 2 * var(--gutter)); }
-.cs--story .prose > .mails--two .mail__body { height: clamp(360px, 54vh, 540px); }
+.cs--story .prose > .mails--two .mail__body { height: clamp(340px, 48vh, 480px); }
 /* Story pages: at most two per row, so slides and posts stay readable */
 @media (min-width: 900px) { .cs.cs--story .prose .gallery.gallery--compact { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 18px; } }
 /* Universal: the HHN research path, drawn in the site's own type (a vertical timeline, no boxes) */

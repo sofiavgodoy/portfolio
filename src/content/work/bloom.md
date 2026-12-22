@@ -3,7 +3,7 @@ title: "Bloom"
 kicker: "Design-A-thon · Runner-up, Best Design"
 disciplines: ["ux", "visual"]
 year: "2025"
-summary: "A 24-hour prototype that connects students with cleanups, climate events, and civic action — runner-up for Best Design."
+summary: "My partner and I designed a 24-hour prototype that connects students with cleanups, climate events and civic action. It won runner-up for Best Design."
 card: "24-hour prototype for campus civic action. Runner-up, Best Design."
 role: "Designer"
 org: "UF Design-A-thon"
