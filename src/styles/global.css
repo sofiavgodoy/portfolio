@@ -343,3 +343,11 @@ p { text-wrap: pretty; }
   .chapnav a.is-current { color: var(--navy); font-weight: 600; }
   .chapnav a.is-current::before { background: var(--pink); box-shadow: 0 0 0 3px color-mix(in srgb, var(--pink) 25%, transparent); }
 }
+/* Story pages: tighter rhythm so long stories stay digestible */
+.cs--story .prose > .chap { margin-top: clamp(56px, 8vw, 96px); }
+.prose .gallery--pair { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 14px; }
+@media (max-width: 640px) { .prose .gallery--pair { grid-template-columns: 1fr !important; } }
+.prose > .cap { margin-top: 12px; text-align: center; font-size: 14px; line-height: 1.45; color: var(--muted); }
+@media (min-width: 900px) { .cs .prose .gallery.gallery--compact { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 14px; } }
+.cs--story .prose > .gallery--three { width: min(980px, 100vw - 2 * var(--gutter)); }
+.cs--story .prose > .mails--two .mail__body { height: clamp(360px, 54vh, 540px); }
