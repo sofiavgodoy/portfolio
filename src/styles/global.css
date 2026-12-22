@@ -276,3 +276,7 @@ p { text-wrap: pretty; }
 /* Tall photos stay on screen instead of filling the full width */
 .prose > p:has(> img) { text-align: center; }
 .prose > p:has(> img) > img { width: auto; max-width: 100%; max-height: min(82vh, 900px); }
+/* Looping clips inside case-study galleries look like the images next to them */
+.prose .gallery video { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 22px 44px -32px rgb(20 26 77 / 0.5); }
+.prose > p:has(> img) > img { display: block; margin-inline: auto; }
+@media (min-width: 1000px) { .cs .prose .gallery.gallery--three { grid-template-columns: repeat(3, 1fr) !important; } }

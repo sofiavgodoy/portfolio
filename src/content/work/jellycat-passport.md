@@ -14,6 +14,7 @@ brief:
   who: "Jellycat collectors."
   what: "Researcher and designer of a mobile app concept."
   when: "2026"
+  where: "A class project at the University of Florida"
   why: "Collectors don't have a way to connect, show off their collections or track the places they've visited."
   result: "An app concept with a collection, passport stamps and a wishlist."
 lenses:

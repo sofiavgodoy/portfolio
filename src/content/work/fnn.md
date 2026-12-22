@@ -80,14 +80,30 @@ We completed this redesign and implementation project in 2 months, for a live we
 
 ### Also at FNN: LinkedIn posts and newsletters
 
-Alongside the website, I created FNN's LinkedIn posts and newsletters. Those social campaigns are part of what drove the 120% increase in engagement.
+Alongside the website, I designed FNN's LinkedIn posts and newsletters: partnership announcements, promos for the conferences and courses the team spoke at, and data posts like the 2025 lightning season recap. Those social campaigns are part of what drove the 120% increase in engagement.
 
-<!-- Drop sample LinkedIn posts and newsletters in here, e.g.
-<div class="gallery">
+<div class="gallery gallery--three">
 
-![LinkedIn post about ...](/images/fnn/linkedin-01.webp)
+![LinkedIn post: FNN selects D-Link to support wildfire intelligence and emergency response](/images/fnn/linkedin-dlink.webp)
 
-![Newsletter: ...](/images/fnn/newsletter-01.webp)
+<p><video src="/portfolio/videos/fnn-lightning-season.mp4" poster="/portfolio/videos/fnn-lightning-season.webp" autoplay muted loop playsinline aria-label="Animated LinkedIn post: 2025 lightning season in Florida, 4.6 million lightning events"></video></p>
+
+![LinkedIn post: Join FNN at D-Tech 2026 in San Diego](/images/fnn/linkedin-dtech-2026.webp)
+
+![LinkedIn post: FNN presents at the IRCS Safety Professionals AI Symposium](/images/fnn/linkedin-ircs-symposium.webp)
+
+![LinkedIn post: FNN and Losey CLE virtual course on wildfire liability](/images/fnn/linkedin-losey-cle.webp)
+
+![LinkedIn post: See you at the 2026 Forbes Under 30 Summit](/images/fnn/linkedin-forbes-30u30.webp)
 
 </div>
+
+<!-- Newsletters go here when Sofia sends them, e.g.
+![Newsletter: ...](/images/fnn/newsletter-01.webp)
 -->
+
+### Women in Tech & Entrepreneurship conference
+
+FNN sent me to the Women in Tech & Entrepreneurship 2026 conference, and I wrote about it for the company blog. [Read my post on the FNN blog →](https://www.fireneuralnetwork.com/fountainn/blog/FNN_Women_In_Tech_Entrepreneurship)
+
+![With the FNN team at the Women in Tech & Entrepreneurship 2026 Awards Party](/images/fnn/women-in-tech-awards.webp)

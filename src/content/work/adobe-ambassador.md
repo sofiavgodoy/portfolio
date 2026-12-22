@@ -83,7 +83,7 @@ For a bigger social event we ran Adobe Bingo, with snacks, stickers, pins and pr
 
 ![Watching the Adobe MAX opening keynote with the team](/images/adobe/adobe-max.webp)
 
-![Adobe Student Spaces event flyer, with Her Campus](/images/adobe/student-spaces-flyer.webp)
+![The Adobe Student Spaces event flyer I designed, with Her Campus](/images/adobe/student-spaces-flyer.webp)
 
 ![My Adobe Student Ambassador card](/images/adobe/ambassador-card.webp)
 

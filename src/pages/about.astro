@@ -30,6 +30,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
       <p data-reveal>Hover or tap a pin to see what I did there.</p>
     </div>
     <div class="cork" data-reveal>
+    <div class="cork__board" style={`background-image: url(${u('/images/about/cork.webp')})`}>
     <ul class="pins">
       {involvement.map((p, i) => (
         <li data-reveal style={`--delay:${i * 0.06}s; --c:${disciplines[p.d].color}; --r:${[-8, 5, -3, 9, -6][i % 5]}deg`}>
@@ -47,6 +48,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
         </li>
       ))}
     </ul>
+    </div>
     </div>
   </section>
 
@@ -140,32 +142,37 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .offclock__more a:hover { color: var(--lilac-ink); }
   .pins-section { overflow-x: clip; padding-bottom: clamp(24px, 4vw, 48px); }
   /* Cork board with a wooden frame; pins sit in two centered rows */
+  /* Cork board in a wooden frame; pins sit in two centered rows (4 + 3) */
   .cork {
-    position: relative; max-width: 940px; margin: 0 auto;
-    padding: clamp(28px, 4vw, 44px) clamp(16px, 3vw, 36px) clamp(36px, 4vw, 52px);
-    border-radius: 14px;
-    border: 12px solid #d9b98f;
-    box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.06), inset 0 8px 24px -10px rgb(60 30 0 / 0.35), 0 24px 50px -32px rgb(20 26 77 / 0.5);
-    background-color: #d4a978;
-    background-image:
-      radial-gradient(circle at 20% 30%, rgb(120 70 30 / 0.22) 0 1px, transparent 1.6px),
-      radial-gradient(circle at 70% 60%, rgb(255 240 220 / 0.35) 0 1px, transparent 1.8px),
-      radial-gradient(circle at 40% 80%, rgb(110 60 20 / 0.2) 0 1.2px, transparent 2px),
-      radial-gradient(circle at 85% 15%, rgb(255 235 210 / 0.3) 0 0.8px, transparent 1.4px);
-    background-size: 13px 11px, 17px 19px, 23px 21px, 9px 13px;
+    position: relative; max-width: 900px; margin: 0 auto; padding: 14px; border-radius: 10px;
+    background:
+      linear-gradient(180deg, rgb(255 255 255 / 0.25), transparent 30%, rgb(0 0 0 / 0.12)),
+      repeating-linear-gradient(92deg, rgb(110 64 28 / 0) 0 6px, rgb(110 64 28 / 0.18) 6px 7px, rgb(110 64 28 / 0) 7px 15px, rgb(255 230 190 / 0.18) 15px 16px, rgb(110 64 28 / 0) 16px 23px),
+      repeating-linear-gradient(88deg, transparent 0 41px, rgb(90 50 20 / 0.14) 41px 43px, transparent 43px 70px),
+      linear-gradient(90deg, #c99a66, #b8834f 30%, #cfa271 55%, #b07a46 80%, #c4925c);
+    box-shadow:
+      inset 0 2px 0 rgb(255 240 215 / 0.55), inset 0 -2px 0 rgb(70 38 12 / 0.35),
+      0 2px 3px rgb(60 30 0 / 0.25), 0 30px 50px -30px rgb(20 26 77 / 0.55);
   }
-  .pins { list-style: none; padding: 0; margin: 0 auto; max-width: 780px; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(22px, 4vw, 34px) clamp(18px, 4vw, 40px); }
+  .cork__board {
+    position: relative; border-radius: 3px;
+    padding: clamp(30px, 4vw, 46px) clamp(16px, 3vw, 36px) clamp(34px, 4vw, 50px);
+    background-color: #d6ad7c; background-size: 360px 360px;
+    box-shadow: inset 0 0 0 1px rgb(70 38 12 / 0.35), inset 0 10px 18px -8px rgb(60 30 0 / 0.55), inset 0 -4px 10px -6px rgb(60 30 0 / 0.3), inset 6px 0 12px -8px rgb(60 30 0 / 0.4), inset -6px 0 12px -8px rgb(60 30 0 / 0.4);
+  }
+  .cork__board::after { content: ''; position: absolute; inset: 0; pointer-events: none; border-radius: inherit; background: radial-gradient(ellipse at 50% 35%, rgb(255 240 210 / 0.18), transparent 60%), radial-gradient(ellipse at 50% 100%, rgb(60 30 0 / 0.12), transparent 60%); }
+  .pins { position: relative; z-index: 1; list-style: none; padding: 0; margin: 0 auto; max-width: 640px; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(22px, 4vw, 34px) clamp(18px, 4vw, 40px); }
   /* A push pin holding each button to the board */
   .pins li::before {
-    content: ''; position: absolute; top: -6px; left: 50%; z-index: 2; width: 14px; height: 14px; translate: -50% 0; border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #fff9, transparent 40%), var(--c);
-    box-shadow: 0 3px 4px -1px rgb(40 20 0 / 0.45);
+    content: ''; position: absolute; top: -8px; left: 50%; z-index: 2; width: 18px; height: 18px; translate: -50% 0; border-radius: 50%;
+    background: radial-gradient(circle at 32% 28%, #fffd 0 2px, #fff6 3px, transparent 55%), radial-gradient(circle at 60% 70%, rgb(0 0 0 / 0.25), transparent 60%), color-mix(in srgb, var(--c) 80%, #6a4a7a);
+    box-shadow: 3px 5px 3px -1px rgb(40 20 0 / 0.45), inset 0 -2px 2px rgb(0 0 0 / 0.2);
   }
   .pins li { position: relative; }
   .pin {
     width: 112px; aspect-ratio: 1; border-radius: 50%; border: 0; cursor: pointer; padding: 7px;
     background: linear-gradient(145deg, #fff, #e9e4ec);
-    box-shadow: 0 14px 26px -14px rgb(20 26 77 / 0.5), inset 0 -3px 0 rgb(0 0 0 / 0.06);
+    box-shadow: 4px 10px 10px -4px rgb(50 25 0 / 0.5), 0 2px 3px rgb(50 25 0 / 0.25), inset 0 -3px 0 rgb(0 0 0 / 0.06);
     rotate: var(--r); transition: rotate 0.5s var(--ease), transform 0.5s var(--ease);
   }
   .pin__face {
@@ -219,7 +226,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .award__img img { display: block; width: 96px; aspect-ratio: 4 / 3; object-fit: cover; transition: scale 0.4s var(--ease); }
   .award__img:hover img { scale: 1.06; }
   .pins li { display: grid; justify-items: center; gap: 10px; }
-  .pin__role { max-width: 130px; font-size: 12.5px; line-height: 1.3; text-align: center; color: #3b2716; font-weight: 500; background: rgb(255 250 240 / 0.88); padding: 3px 8px; border-radius: 4px; }
+  .pin__role { max-width: 130px; font-size: 12.5px; line-height: 1.3; text-align: center; color: #3b2716; font-weight: 500; background: #fffaf0; padding: 4px 9px; border-radius: 1px; box-shadow: 1px 3px 4px -1px rgb(50 25 0 / 0.4); rotate: calc(var(--r) * -0.35); }
 
   .collab { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); align-items: stretch; }
   .collab > .eyebrow { grid-column: 1 / -1; }
