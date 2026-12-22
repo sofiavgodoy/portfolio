@@ -7,7 +7,7 @@ import { site, onRepeat } from '../data/site';
 // Tilted "polaroid" cards that float around the name, linking into the work.
 const cards = [
   { src: '/images/digital-art/cutout.webp', href: '/playground/digital-art', alt: 'Strawberry sheep illustration', cls: 'c1 card--cutout', tip: 'Strawberry sheep · my digital art' },
-  { src: '/images/about/me/sticker-hibiscus.webp', href: '/about', alt: 'A pink hibiscus I photographed', cls: 'c2 card--cutout card--flower', tip: 'A hibiscus I photographed · more about me' },
+  { src: '/images/hero/sticker-water-lily.webp', href: '/about', alt: 'A pink water lily I photographed', cls: 'c2 card--cutout card--flower', tip: 'A water lily I photographed · more about me' },
   { src: '/images/bloom/cutout.webp', href: '/work/bloom', alt: 'Bloom website on a laptop', cls: 'c3 card--cutout card--wide', tip: 'Bloom · Design-A-thon runner-up, Best Design' },
   { src: '/images/wicse-merch/01.webp', href: '/work/wicse-merch', alt: 'Friends wearing the WiCSE shirt I designed', cls: 'c4', tip: 'The WiCSE club shirt I designed' },
 ];
@@ -38,7 +38,7 @@ const cards = [
     <div class="orbit">
     <a href={u('/playground/digital-art')} class="mini mini--tl" tabindex="-1" aria-hidden="true"><img src={u('/images/digital-art/cutout.webp')} alt="" /></a>
     <a href={u('/work/bloom')} class="mini mini--tr" tabindex="-1" aria-hidden="true"><img src={u('/images/bloom/cutout.webp')} alt="" /></a>
-    <a href={u('/about')} class="mini mini--bl" tabindex="-1" aria-hidden="true"><img src={u('/images/about/me/sticker-hibiscus.webp')} alt="" /></a>
+    <a href={u('/about')} class="mini mini--bl" tabindex="-1" aria-hidden="true"><img src={u('/images/hero/sticker-water-lily.webp')} alt="" /></a>
     <a href={u('/work/wicse-merch')} class="mini mini--br mini--card" tabindex="-1" aria-hidden="true"><img src={u('/images/wicse-merch/01.webp')} alt="" /></a>
     <svg class="arc" viewBox="0 0 300 60" aria-hidden="true">
       <path id="arc" d="M20,52 Q150,8 280,52" fill="none" />
@@ -237,7 +237,7 @@ const cards = [
   .card--wide { width: clamp(170px, 14.5vw, 340px); }
   .card--flower { width: clamp(150px, 13.5vw, 320px); }
   .card--cutout img { aspect-ratio: auto; object-fit: contain; border-radius: 0; filter: drop-shadow(0 14px 18px rgb(20 26 77 / 0.25)); }
-  /* The hibiscus photo has no sticker edge of its own, so give it a thin white one */
+  /* The flower photo has no sticker edge of its own, so give it a thin white one */
   .card--flower img, .mini--bl img { filter: drop-shadow(0 0 0.6px #fff) drop-shadow(0 0 0.6px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 14px 18px rgb(20 26 77 / 0.25)); }
   .c1 { --r: -8deg; --k: -26; --d: -1s; left: 12%; top: 6%; width: clamp(104px, 9vw, 220px); }
   .c2 { --r: 6deg; --k: -16; --d: -3s; left: 6%; top: 41%; }
