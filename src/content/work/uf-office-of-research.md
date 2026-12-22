@@ -63,6 +63,34 @@ I also worked on the AI Passport site in Elementor. I refined its layout and how
 
 Beyond the web work, I support the AI for Health Institute's marketing by photographing events and helping with digital communications.
 
+I photograph the College of Medicine's AI events, including AI Day, workshops and guest speaker sessions. All of the photos below are mine.
+
+![Trying on a VR headset at the Intelligent Clinical Care Center (IC3) table](/images/uf-research/events/vr-demo.webp)
+
+<div class="gallery gallery--slides">
+
+![A speaker presenting at College of Medicine AI Day 2026](/images/uf-research/events/ai-day-speaker.webp)
+
+![Another talk at College of Medicine AI Day 2026](/images/uf-research/events/ai-day-talk.webp)
+
+</div>
+
+![An AI Passport session, with the AI Passport banner beside the screen](/images/uf-research/events/ai-passport-talk.webp)
+
+<div class="gallery gallery--slides">
+
+![The IC3 team at their table during an outdoor AI event](/images/uf-research/events/ic3-table.webp)
+
+![Talking through flyers at an outdoor event table](/images/uf-research/events/tabling.webp)
+
+![A lecture hall audience during an AI talk](/images/uf-research/events/ai-day-audience.webp)
+
+![Attendees working together at an AI Passport workshop](/images/uf-research/events/workshop.webp)
+
+</div>
+
+![A UF Health research building at dusk, before an evening event](/images/uf-research/events/building-dusk.webp)
+
 ![UF College of Medicine research community group photo](/images/uf-research/team.webp)
 
 ![UF's Malachowsky Hall and a UF research building](/images/uf-research/campus.webp)

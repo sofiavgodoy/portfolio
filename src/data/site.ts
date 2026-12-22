@@ -85,11 +85,11 @@ export const experience = [
 
 // "Pin collection" on the About page. Initials show on the pin; role shows on hover/focus.
 export const involvement = [
-  { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline, logo: '/images/logos/gud.webp', dark: true, href: '/work/gud-social' },
+  { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline, logo: '/images/logos/gud-hd.webp', dark: true, href: '/work/gud-social' },
   { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Grace Hopper, Chicago', d: 'visual' as Discipline, logo: '/images/logos/wicse.webp', href: '/work/wicse-merch' },
   { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip', d: 'strategy' as Discipline, logo: '/images/logos/ama.webp', dark: true },
-  { pin: 'Agency', org: 'The Agency at UF', role: 'Data Lead · Research department', d: 'strategy' as Discipline, logo: '/images/logos/li/agency.webp', href: '/work/inquire-capitalism' },
-  { pin: 'Adobe', org: 'Adobe Student Ambassadors at UF', role: 'Vice President · Workshops & campus events', d: 'visual' as Discipline, logo: '/images/logos/li/adobe.webp', href: '/work/adobe-ambassador' },
+  { pin: 'Agency', org: 'The Agency at UF', role: 'Data Lead · Research department', d: 'strategy' as Discipline, logo: '/images/logos/agency-hd.webp', href: '/work/inquire-capitalism' },
+  { pin: 'Adobe', org: 'Adobe Student Ambassadors at UF', role: 'Vice President · Workshops & campus events', d: 'visual' as Discipline, logo: '/images/logos/adobe-hd.webp', href: '/work/adobe-ambassador' },
   { pin: 'DSSD', org: 'Data Science for Sustainable Development', role: 'Co-founder', d: 'ux' as Discipline, logo: '/images/logos/dssd.webp' },
   { pin: 'NHS', org: 'National Honor Society (high school)', role: 'President, high school · Math & reading tutor', d: 'strategy' as Discipline, logo: '/images/logos/nhs.webp' },
 ];
