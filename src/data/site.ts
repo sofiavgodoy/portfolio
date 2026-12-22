@@ -138,9 +138,55 @@ export const ambassador = [
   },
 ];
 
-export const offTheClock = ['Junk journaling', 'Art', 'Movies', 'Gaming', 'Thrifting'];
+// ---------- About page ----------
+export const aboutBio = [
+  'I’m an immigrant, and that’s a big part of who I am. Venezuela and Miami both made me the person I am today, and I speak Spanish and English.',
+  'I study marketing and digital arts at UF. Right now I design web pages for the College of Medicine Office of Research and analyze data for The Agency at UF.',
+  'I want to work in entertainment, fashion, or tech and health, on things that make people’s lives easier. I’d like to do that for a company that’s ethical, takes sustainability seriously and actually helps people.',
+  'I’m still growing as a professional, and I’m really grateful for the great school, clubs, people and teams that got me here.',
+];
 
-// Spotify album from the old Framer hero (Tame Impala, The Slow Rush), shown on About.
+// Photo rows on the About page. `ar` is the photo's shape (width ÷ height).
+export const roots = [
+  { src: '/images/about/me/avila.webp', alt: 'El Ávila mountain rising over Caracas', caption: 'El Ávila, Caracas', ar: 1.4 },
+  { src: '/images/about/me/angel-falls.webp', alt: 'Angel Falls dropping down a red cliff into the clouds', caption: 'Angel Falls, Venezuela', ar: 0.75 },
+  { src: '/images/about/me/miami-skyline.webp', alt: 'Miami high-rises over the water at sunset', caption: 'Miami at sunset', ar: 0.95 },
+  { src: '/images/about/me/miami-palms.webp', alt: 'A tall white sculpture of a face among palm trees in Miami', caption: 'Miami palm trees', ar: 0.8 },
+  { src: '/images/about/me/beach.webp', alt: 'Sofia smiling on the beach', caption: 'Beach day', ar: 0.8 },
+];
+
+export const outside = {
+  text: [
+    'I volunteer with the Humane Society of North Central Florida, and I love therapeutic gardening.',
+    'The rest of the time I’m junk journaling, making art, thrifting, or doing one of the things below.',
+  ],
+  photos: [
+    { src: '/images/about/me/shelter-kitten.webp', alt: 'Holding a gray kitten while a visitor pets it', caption: 'Shelter volunteering', ar: 0.77 },
+    { src: '/images/about/me/gardening.webp', alt: 'Hands potting seedlings at a table full of plants', caption: 'Therapeutic gardening', ar: 1.17 },
+    { src: '/images/about/me/greenhouse.webp', alt: 'Sunlight in a greenhouse full of plants', caption: 'The greenhouse', ar: 0.77 },
+  ],
+};
+
+export const favorites = {
+  letterboxd: 'https://boxd.it/7BRGx',
+  films: [
+    { title: 'Parasite', src: '/images/about/me/film-parasite.webp' },
+    { title: 'Legally Blonde', src: '/images/about/me/film-legally-blonde.webp' },
+    { title: 'The Hunger Games: Mockingjay Part 2', src: '/images/about/me/film-mockingjay.webp' },
+    { title: 'The Princess and the Frog', src: '/images/about/me/film-princess-frog.webp' },
+  ],
+  games: ['Resident Evil', 'Valorant', 'Animal Crossing', 'Hogwarts Legacy', 'The Legend of Zelda', 'Until Dawn'],
+  // From Spotify Wrapped
+  albums: [
+    { title: 'My 21st Century Blues', artist: 'RAYE' },
+    { title: 'Imaginal Disk', artist: 'Magdalena Bay' },
+    { title: 'THIS MUSIC MAY CONTAIN HOPE.', artist: 'RAYE' },
+    { title: 'Alligator Bites Never Heal', artist: 'Doechii' },
+    { title: 'Back To Black', artist: 'Amy Winehouse' },
+  ],
+};
+
+// Spotify album from the old Framer hero (Tame Impala, The Slow Rush).
 // The turntable plays `track` (Let It Happen, from Currents).
 export const onRepeat = {
   title: 'The Slow Rush',
