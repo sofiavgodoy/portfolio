@@ -77,7 +77,13 @@ I designed the page in WordPress, shared drafts with the team, and applied their
 
 I also refined the AI Passport site in Elementor, so its layout and content feel consistent with the institute's other pages.
 
-<div class="chap"><span class="chap__n">05</span><span class="chap__t">Behind the camera</span></div>
+<div class="chap"><span class="chap__n">05</span><span class="chap__t">Internal tools</span></div>
+
+## Designing screens with a second team
+
+I also work with a second team in the department. I design screens in Figma for internal portal dashboards that manage site access, and I work alongside the developers who build them. The portals are private, so I can't show them here, but this work has taught me a lot about designing tools people use every day.
+
+<div class="chap"><span class="chap__n">06</span><span class="chap__t">Behind the camera</span></div>
 
 ## Photographing the institute's AI events
 
