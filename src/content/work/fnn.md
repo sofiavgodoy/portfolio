@@ -76,13 +76,13 @@ I reviewed every page of the old site, ran a quick competitive analysis of the m
 
 ## Modern, but easy to read for an older audience
 
-Many of FNN's customers are older and find small text hard to read. So the whole site runs a size larger than average, while a Tesla-inspired video hero keeps it feeling like a tech company.
+Many of FNN's customers are older and find small text hard to read, so the whole site runs a size larger than average. A Tesla-inspired video hero keeps it feeling like a tech company.
 
 ![The redesigned FNN homepage, after: Stay Ahead of the Storm, with a lightning video hero and partner logos](/images/fnn/01.webp)
 
 <div class="chap"><span class="chap__n">04</span><span class="chap__t">Design and build</span></div>
 
-## Eight pages, designed in Figma and built with the developer
+## Eight pages, from Figma to live
 
 With one other designer, I designed the home, about, wildfire, utilities, news, blog, detector and login pages. Then I worked with FNN's on-site developer to ship the details I wanted, like hover animations and an interactive header.
 
@@ -137,7 +137,7 @@ I worked heavily on the rebrand as part of the team: the move to the FNN lightni
 
 <div class="chap"><span class="chap__n">08</span><span class="chap__t">Social</span></div>
 
-## LinkedIn posts that kept FNN in the conversation
+## LinkedIn posts that kept FNN visible
 
 I designed FNN's LinkedIn posts: partnership news, promos for the conferences and courses the team spoke at, and data posts like the 2025 lightning season recap.
 
@@ -159,7 +159,7 @@ I designed FNN's LinkedIn posts: partnership news, promos for the conferences an
 
 <div class="chap"><span class="chap__n">09</span><span class="chap__t">Newsletters</span></div>
 
-## Monthly newsletters, before and after the rebrand
+## Newsletters, before and after the rebrand
 
 I designed FNN's monthly newsletters in Figma with Luis Pagan, Nicole Williams and Ariana Valle, under Caroline Comeau, and they went out through Brevo. Here's one from before the rebrand and one from after, so you can see how the look changed. The older one uses placeholder text for privacy. Scroll inside each email, or tap it to open the whole thing.
 
@@ -170,7 +170,7 @@ I designed FNN's monthly newsletters in Figma with Luis Pagan, Nicole Williams a
 
 <div class="chap"><span class="chap__n">10</span><span class="chap__t">Out in the field</span></div>
 
-## Representing FNN at Women in Tech & Entrepreneurship
+## Representing FNN at Women in Tech
 
 FNN sent me to the Women in Tech & Entrepreneurship 2026 conference, and I wrote about it for the company blog. [Read my post on the FNN blog →](https://www.fireneuralnetwork.com/fountainn/blog/FNN_Women_In_Tech_Entrepreneurship)
 

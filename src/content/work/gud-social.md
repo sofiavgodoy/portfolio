@@ -34,7 +34,7 @@ lenses:
     - label: "System"
       text: "Reusable post templates built on design principles."
     - label: "Process"
-      text: "Made several variations of each design (like the “Sock Tember” drive), gathered stakeholder feedback, and refined."
+      text: "Made several variations of each design, gathered feedback, and refined."
     - label: "Tools"
       text: "Instagram and LinkedIn analytics, plus the design work shown below."
 story: true
@@ -88,41 +88,5 @@ The goal was better outreach on Instagram and LinkedIn. I used Instagram and Lin
 ![Instagram’s August recap: 29K views, up 751% from July](/images/social-media/13.webp)
 
 ![The Gator User Design Instagram profile](/images/social-media/27.webp)
-
-</div>
-
-<div class="chap"><span class="chap__n">04</span><span class="chap__t">Process</span></div>
-
-## Designing in variations
-
-I design several versions before picking one. For a Sock-tember drive promotion, I changed colors, fonts, images and layouts across duplicates, then used feedback from stakeholders to choose and refine the final.
-
-<div class="gallery gallery--slides gallery--compact">
-
-![Sock-tember variation](/images/social-media/20.webp)
-
-![Sock-tember variation](/images/social-media/23.webp)
-
-![Sock-tember final poster](/images/social-media/24.webp)
-
-![Sock-tember variation](/images/social-media/25.webp)
-
-</div>
-
-<div class="chap"><span class="chap__n">05</span><span class="chap__t">Also</span></div>
-
-## National Honor Society posts
-
-Before GUD, I designed posts for my high school’s National Honor Society, where I was president.
-
-<div class="gallery gallery--slides gallery--compact">
-
-![NHS Pi Day fundraiser](/images/social-media/05.webp)
-
-![NHS Elves for Elders](/images/social-media/07.webp)
-
-![NHS Diapers for Cupid](/images/social-media/08.webp)
-
-![NHS Instagram profile](/images/social-media/26.webp)
 
 </div>

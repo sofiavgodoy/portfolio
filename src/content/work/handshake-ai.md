@@ -39,7 +39,7 @@ story: true
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The project</span></div>
 
-## Project Spectra: teaching image editing AI to follow prompts
+## Teaching image AI to follow prompts
 
 As a Handshake AI Fellow, I worked on projects that help train AI models. On Project Spectra, I oversaw training of image editing software so it responded better to user prompts.
 

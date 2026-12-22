@@ -61,7 +61,7 @@ The founders put it simply: “People don’t see what we do, so we’ve lost ou
 
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Research</span></div>
 
-## A strong story, with hard-to-explain science
+## Great story, hard science
 
 We started with a SWOT analysis. Cordelia’s strengths were real: a pioneering idea, a UF origin story, women founders in STEM, and striking underwater fieldwork visuals. The weaknesses were just as clear: the science is hard to explain quickly, biotech can feel academic, and a small team has limited time for content.
 
@@ -142,7 +142,7 @@ We matched each platform to a job: Instagram for visual storytelling, LinkedIn f
 
 <div class="chap"><span class="chap__n">06</span><span class="chap__t">The result</span></div>
 
-## A plan with a goal for every stage, and a class win
+## A goal for every stage, and a class win
 
 We gave Cordelia a formula and a goal for every stage: a 15–20% Instagram reach rate in the first six months, 6–8% engagement in the first year, 2–3% lead conversion from Instagram, and a 20–25% returning visitor rate on the website.
 

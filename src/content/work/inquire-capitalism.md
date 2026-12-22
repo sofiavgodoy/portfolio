@@ -1,9 +1,9 @@
 ---
-title: "Inquire Capitalism"
-kicker: "The Agency at UF · Search & content strategy"
+title: "The Agency at UF"
+kicker: "Data Analyst · Research department"
 disciplines: ["strategy", "ux"]
 year: "2026"
-summary: "Mapped how people search for Gainesville's business history and turned it into recommendations for titles, metadata, and navigation."
+summary: "Research projects for clients of The Agency at UF: search and content strategy for Inquire Capitalism, and media lists and dashboards for ACCESS Newswire."
 card: "Search research for a local history site, plus 180 media contacts for Access Newswire."
 role: "Data Analyst"
 org: "The Agency at UF"
@@ -44,9 +44,9 @@ links:
     href: "https://inquire-capitalism.clas.ufl.edu/"
 ---
 
-<div class="chap"><span class="chap__n">01</span><span class="chap__t">The client</span></div>
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">Inquire Capitalism</span></div>
 
-## Gainesville’s business history, getting lost in search
+## Local business history, lost in search
 
 Inquire Capitalism’s Gainesville Business History project brings together local business stories and historical resources. Through The Agency at UF, our team needed to understand how people search for this history and how the site could make its resources easier to find.
 
@@ -60,15 +60,15 @@ I reviewed more than four related sites and resources, from local history and to
 
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Recommendations</span></div>
 
-## Clearer words, so people know what’s behind each click
+## Clearer words before every click
 
-I turned the research into recommendations for page titles, headings, metadata, content hierarchy and navigation, with more descriptive language so visitors know what a database or oral-history section offers before they click. The deliverable was a research and strategy report for the client. It was a research project, so I’m not claiming later site changes or traffic as my results.
+I turned the research into recommendations for page titles, headings, metadata, hierarchy and navigation, with clearer language so visitors know what each section offers before they click. The deliverable was a research and strategy report; I'm not claiming later site changes or traffic as my results.
 
 <div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1aRIbVoSdxPHOel5zXjDBPi9yPY5FUPrR/preview" loading="lazy" title="Research document"></iframe></div>
 
-<div class="chap"><span class="chap__n">04</span><span class="chap__t">Also at The Agency</span></div>
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">ACCESS Newswire</span></div>
 
-## Media lists and dashboards for Access Newswire
+## Media lists and dashboards
 
 I also did contract research for Access Newswire, a company that distributes press releases for its clients. I built and checked media lists of about 100 contacts per client, and put together dashboards showing how each social account was performing.
 
