@@ -29,6 +29,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
       <h2 data-reveal>Clubs & involvement</h2>
       <p data-reveal>Hover or tap a pin to see what I did there.</p>
     </div>
+    <div class="cork" data-reveal>
     <ul class="pins">
       {involvement.map((p, i) => (
         <li data-reveal style={`--delay:${i * 0.06}s; --c:${disciplines[p.d].color}; --r:${[-8, 5, -3, 9, -6][i % 5]}deg`}>
@@ -46,6 +47,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
         </li>
       ))}
     </ul>
+    </div>
   </section>
 
   <section class="section roll">
@@ -90,8 +92,8 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   <section class="wrap section collab">
     <p class="eyebrow" data-reveal>Brand ambassador</p>
     {ambassador.map((a) => (
-      <a class="collab__card" href={a.href} target="_blank" rel="noopener" data-reveal>
-        <img src={u(a.img)} alt={`${a.brand} post by Sofia`} loading="lazy" />
+      <a class="collab__card" href={a.href.startsWith('/') ? u(a.href) : a.href} target={a.href.startsWith('/') ? undefined : '_blank'} rel="noopener" data-reveal>
+        <img src={u(a.img)} alt={a.alt} loading="lazy" />
         <span>
           <strong>{a.brand}</strong>
           <small>{a.role}</small>
@@ -106,6 +108,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
       <p class="eyebrow" data-reveal>Off the clock</p>
       <h2 data-reveal>Junk journals, movies & a lot of music</h2>
       <ul class="tags" data-reveal>{offTheClock.map((t) => <li>{t}</li>)}</ul>
+      <p class="offclock__more" data-reveal><a href={u('/playground')}>See what I make for fun in the Playground →</a></p>
     </div>
     <div class="offclock__player" data-reveal>
       <iframe
@@ -132,8 +135,32 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .about h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); margin: 12px 0 20px; }
   .about__text p:not(.eyebrow) { margin: 0 0 14px; }
 
-  .pins-section { overflow-x: clip; }
-  .pins { list-style: none; padding: 0; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(18px, 4vw, 40px); }
+  .offclock__more { margin-top: 18px; }
+  .offclock__more a { color: var(--pink-ink); font-weight: 500; text-underline-offset: 3px; }
+  .offclock__more a:hover { color: var(--lilac-ink); }
+  .pins-section { overflow-x: clip; padding-bottom: clamp(24px, 4vw, 48px); }
+  /* Cork board with a wooden frame; pins sit in two centered rows */
+  .cork {
+    position: relative; max-width: 940px; margin: 0 auto;
+    padding: clamp(28px, 4vw, 44px) clamp(16px, 3vw, 36px) clamp(36px, 4vw, 52px);
+    border-radius: 14px;
+    border: 12px solid #d9b98f;
+    box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.06), inset 0 8px 24px -10px rgb(60 30 0 / 0.35), 0 24px 50px -32px rgb(20 26 77 / 0.5);
+    background-color: #d4a978;
+    background-image:
+      radial-gradient(circle at 20% 30%, rgb(120 70 30 / 0.22) 0 1px, transparent 1.6px),
+      radial-gradient(circle at 70% 60%, rgb(255 240 220 / 0.35) 0 1px, transparent 1.8px),
+      radial-gradient(circle at 40% 80%, rgb(110 60 20 / 0.2) 0 1.2px, transparent 2px),
+      radial-gradient(circle at 85% 15%, rgb(255 235 210 / 0.3) 0 0.8px, transparent 1.4px);
+    background-size: 13px 11px, 17px 19px, 23px 21px, 9px 13px;
+  }
+  .pins { list-style: none; padding: 0; margin: 0 auto; max-width: 780px; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(22px, 4vw, 34px) clamp(18px, 4vw, 40px); }
+  /* A push pin holding each button to the board */
+  .pins li::before {
+    content: ''; position: absolute; top: -6px; left: 50%; z-index: 2; width: 14px; height: 14px; translate: -50% 0; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff9, transparent 40%), var(--c);
+    box-shadow: 0 3px 4px -1px rgb(40 20 0 / 0.45);
+  }
   .pins li { position: relative; }
   .pin {
     width: 112px; aspect-ratio: 1; border-radius: 50%; border: 0; cursor: pointer; padding: 7px;
@@ -192,9 +219,10 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .award__img img { display: block; width: 96px; aspect-ratio: 4 / 3; object-fit: cover; transition: scale 0.4s var(--ease); }
   .award__img:hover img { scale: 1.06; }
   .pins li { display: grid; justify-items: center; gap: 10px; }
-  .pin__role { max-width: 130px; font-size: 12.5px; line-height: 1.3; text-align: center; color: var(--muted); }
+  .pin__role { max-width: 130px; font-size: 12.5px; line-height: 1.3; text-align: center; color: #3b2716; font-weight: 500; background: rgb(255 250 240 / 0.88); padding: 3px 8px; border-radius: 4px; }
 
-  .collab { display: grid; gap: 14px; justify-items: start; }
+  .collab { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); align-items: stretch; }
+  .collab > .eyebrow { grid-column: 1 / -1; }
   .collab__card {
     display: grid; grid-template-columns: 110px 1fr; gap: 20px; align-items: center; max-width: 560px;
     padding: 12px 22px 12px 12px; border-radius: var(--radius); background: var(--surface);

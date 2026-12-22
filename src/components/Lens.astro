@@ -85,7 +85,6 @@ const panels = [
   .lens__note { margin: 22px 0 0; font-size: 13px; color: var(--muted); }
 
   /* The lens also reshapes the story below: strategists get compact visuals, designers get them big. */
-  :global(.cs:has(#lens-strategist:checked) .prose .gallery) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); }
-  :global(.cs:has(#lens-strategist:checked) .prose > p:has(> img)) { width: min(720px, 100vw - 2 * var(--gutter)); }
-  :global(.cs:has(#lens-designer:checked) .prose .gallery) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+  :global(.cs:has(#lens-strategist:checked) .prose .gallery) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+  :global(.cs:has(#lens-designer:checked) .prose .gallery) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); }
 </style>

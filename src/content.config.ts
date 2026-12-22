@@ -27,6 +27,10 @@ const work = defineCollection({
     draft: z.boolean().default(false),
     // false keeps the page live (linked from About) but leaves it off the work grids.
     listed: z.boolean().default(true),
+    // Who / what / when / where / why / result, shown as a strip at the top of the case study.
+    brief: z
+      .object({ who: z.string(), what: z.string(), when: z.string(), where: z.string().optional(), why: z.string(), result: z.string() })
+      .optional(),
     lenses: z
       .object({ strategist: z.array(lensItem), designer: z.array(lensItem) })
       .optional(),

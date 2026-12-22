@@ -1,0 +1,49 @@
+---
+// Who / what / when / where / why / result: the story of a project at a glance.
+interface Props { brief: { who: string; what: string; when: string; where?: string; why: string; result: string } }
+const { brief } = Astro.props;
+const steps = [
+  { k: 'Who', v: brief.who },
+  { k: 'What', v: brief.what },
+  { k: 'When', v: brief.when },
+  ...(brief.where ? [{ k: 'Where', v: brief.where }] : []),
+  { k: 'Why', v: brief.why },
+  { k: 'Result', v: brief.result, last: true },
+];
+---
+<section class="brief wrap" aria-label="Project at a glance">
+  <ol class="brief__flow">
+    {steps.map((s, i) => (
+      <li class:list={['brief__step', { 'brief__step--result': s.last }]} data-reveal style={`--delay:${i * 0.05}s`}>
+        <span class="brief__k"><span class="brief__n">{String(i + 1).padStart(2, '0')}</span>{s.k}</span>
+        <p>{s.v}</p>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<style>
+  .brief { margin-top: clamp(28px, 4vw, 44px); }
+  .brief__flow {
+    list-style: none; margin: 0; padding: 0; position: relative;
+    display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  }
+  .brief__step {
+    position: relative; padding: 18px 18px 20px; border-radius: var(--radius-sm);
+    background: #fff; box-shadow: inset 0 0 0 1px var(--line), 0 10px 26px -22px rgb(20 26 77 / 0.5);
+    transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+  }
+  .brief__step:hover { transform: translateY(-4px); box-shadow: inset 0 0 0 1px var(--lilac), 0 18px 34px -20px rgb(106 69 214 / 0.45); }
+  /* A dashed thread links each step to the next */
+  .brief__step:not(:last-child)::after {
+    content: ''; position: absolute; top: 28px; right: -12px; width: 12px;
+    border-top: 1.5px dashed color-mix(in srgb, var(--lilac) 70%, transparent);
+  }
+  .brief__k { display: flex; align-items: baseline; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lilac-ink); }
+  .brief__n { font-family: var(--serif); font-style: italic; font-size: 14px; letter-spacing: 0; color: var(--muted); font-weight: 400; }
+  .brief__step p { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: var(--ink); }
+  .brief__step--result { background: linear-gradient(140deg, color-mix(in srgb, var(--pink) 16%, #fff), color-mix(in srgb, var(--lilac) 18%, #fff)); }
+  .brief__step--result .brief__k { color: var(--pink-ink); }
+  .brief__step--result p { color: var(--navy); font-weight: 500; }
+  @media (max-width: 640px) { .brief__step:not(:last-child)::after { display: none; } }
+</style>

@@ -11,6 +11,12 @@ featured: true
 order: 4.5
 cover: "/images/digital-closet/cover.webp"
 peek: "/images/digital-closet/peek.webp"
+brief:
+  who: "An 8-person student team."
+  what: "Project Coordinator: tasks, timeline, research and interviews, plus the persona, user journey and sitemap."
+  when: "2026"
+  why: "People forget what they own, outfit planning is frustrating, and users want recommendations they can see."
+  result: "The Dressing Room: a live web prototype, a demo video and two 3D avatar models with outfit samples."
 lenses:
   strategist:
     - label: "My role"

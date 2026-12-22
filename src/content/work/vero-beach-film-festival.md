@@ -13,6 +13,13 @@ featured: true
 order: 4
 cover: "/images/vero-beach-film-festival/cover.webp"
 peek: "/images/vero-beach-film-festival/cover-festival.webp"
+brief:
+  who: "Vero Beach Film Festival and Film Vero, through The Agency at UF."
+  what: "Data Analyst: audience research and brand strategy."
+  when: "2026"
+  where: "Vero Beach, Florida"
+  why: "Grow the festival's audience and bring in Gen Z moviegoers and emerging filmmakers."
+  result: "A research report with recommendations: accessible tickets, college partnerships, filmmaker programming, participatory social content and ways to measure it."
 lenses:
   strategist:
     - label: "The problem"

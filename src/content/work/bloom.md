@@ -10,6 +10,13 @@ org: "UF Design-A-thon"
 featured: true
 order: 5
 cover: "/images/bloom/cover.webp"
+brief:
+  who: "UF Design-A-thon, with my design partner."
+  what: "Designer on a 24-hour prototype."
+  when: "2025"
+  where: "University of Florida, Gainesville"
+  why: "The brief: design a platform that serves a community purpose or unites students on campus."
+  result: "Runner-up for Best Design, judged by professionals from Google, Adobe and Figma."
 lenses:
   strategist:
     - label: "The brief"

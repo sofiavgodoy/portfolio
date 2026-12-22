@@ -13,6 +13,13 @@ featured: true
 order: 1.5
 cover: "/images/uf-research/card.webp"
 peek: "/images/uf-research/cover.webp"
+brief:
+  who: "UF College of Medicine Office of Research and the AI for Health Institute."
+  what: "Part-time UX/UI Designer: web pages, internal portals, event photography and digital communications."
+  when: "Oct 2026 – present"
+  where: "Malachowsky Hall, University of Florida, Gainesville"
+  why: "Technical research content needs to be quick to scan so students and researchers actually sign up."
+  result: "I designed the IC3 Hackathon 2026 page in about two weeks, and about 17 teams applied."
 lenses:
   strategist:
     - label: "The role"

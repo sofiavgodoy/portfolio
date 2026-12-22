@@ -12,6 +12,12 @@ when: "Sep 2024 – Jun 2026"
 featured: true
 order: 1
 cover: "/images/fnn/cover.webp"
+brief:
+  who: "Fire Neural Network (FNN), a wildfire and outage-prevention tech company. Two designers, including me, plus FNN's developer."
+  what: "Marketing and Design Intern. I redesigned FNN's website after its rebrand, and made LinkedIn posts, newsletters and brand assets."
+  when: "Sep 2024 – Jun 2026"
+  why: "The old site only spoke to wildfire agencies. After the rebrand, FNN also needed to reach utility companies."
+  result: "A redesigned site, tested with about 25 people and live in two months. Two live websites and portals serving 2,400+ firefighters, and a 120% lift in engagement from social campaigns."
 lenses:
   strategist:
     - label: "The problem"
@@ -70,3 +76,17 @@ We completed this redesign and implementation project in 2 months, for a live we
 ### Final Result
 
 <div class="embed embed--video"><iframe src="https://www-ccv.adobe.io/v1/player/ccv/IwBzS_NW2sf/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View" loading="lazy" allowfullscreen title="Video"></iframe></div>
+
+### Also at FNN: LinkedIn posts and newsletters
+
+Alongside the website, I created FNN's LinkedIn posts and newsletters. Those social campaigns are part of what drove the 120% increase in engagement.
+
+<!-- Drop sample LinkedIn posts and newsletters in here, e.g.
+<div class="gallery">
+
+![LinkedIn post about ...](/images/fnn/linkedin-01.webp)
+
+![Newsletter: ...](/images/fnn/newsletter-01.webp)
+
+</div>
+-->

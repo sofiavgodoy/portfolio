@@ -10,6 +10,12 @@ org: "L’Oréal Brandstorm 2026"
 featured: false
 order: 3.5
 cover: "/images/loreal/cover.webp"
+brief:
+  who: "L'Oréal Brandstorm 2026, with teammates Christina H. Cho and Stephanie Zhao."
+  what: "Team member: social listening and accessibility research."
+  when: "2026"
+  why: "Many visually impaired consumers struggle to identify or use a fragrance on their own."
+  result: "Luxury Without Barriers: Braille engraving, tactile identifiers and a QR audio guide."
 lenses:
   strategist:
     - label: "The brief"

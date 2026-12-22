@@ -12,6 +12,13 @@ featured: false
 order: 8
 cover: "/images/online-businesses/cover.webp"
 peek: "/images/online-businesses/cover-shop.webp"
+brief:
+  who: "My own resale shops on Depop and eBay."
+  what: "Founder and seller: sourcing, photography, pricing and customer service."
+  when: "May 2020 – present"
+  where: "Online, on Depop and eBay"
+  why: "Turn thrifting into a small business on Depop and eBay."
+  result: "1,000+ followers, a 65% sell-through rate, a 20% profit margin and 35+ five-star reviews."
 lenses:
   strategist:
     - label: "The business"

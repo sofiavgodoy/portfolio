@@ -13,6 +13,13 @@ featured: true
 order: 3
 cover: "/images/the-agency/cover.webp"
 peek: "/images/the-agency/cover-research.webp"
+brief:
+  who: "Inquire Capitalism's Gainesville Business History project at UF, through The Agency at UF. Plus contract research for Access Newswire."
+  what: "Data Analyst in The Agency's research department."
+  when: "2026"
+  where: "University of Florida, Gainesville"
+  why: "Searches led to general local history or visitor info, so Gainesville's business history didn't show up as a topic of its own."
+  result: "A research and strategy report with recommendations for titles, metadata, hierarchy and navigation. For Access Newswire, about 180 verified media contacts and social dashboards."
 lenses:
   strategist:
     - label: "Client"

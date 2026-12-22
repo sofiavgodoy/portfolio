@@ -3,7 +3,7 @@ title: "WiCSE Merch"
 kicker: "Merch Chair · UF Women in Computer Science & Engineering"
 disciplines: ["visual", "strategy"]
 year: "2026"
-summary: "Designed WiCSE's 2026–27 club t-shirt from first sketch to final print, helped make matching phone charms, and launched it all with a photoshoot and Instagram rollout."
+summary: "Designed WiCSE's 2026–27 club t-shirt from first sketch to final print, helped make matching phone charms, and modeled it in the launch photoshoot."
 card: "Club t-shirt and phone charms, from first sketch to launch."
 role: "Merchandise Chair"
 org: "UF Women in Computer Science & Engineering"
@@ -12,6 +12,13 @@ when: "2026–27"
 featured: true
 order: 3.1
 cover: "/images/wicse-merch/cover.webp"
+brief:
+  who: "UF Women in Computer Science & Engineering (WiCSE)."
+  what: "Merchandise Chair. I designed the 2026–27 club t-shirt, helped make phone charms, and modeled the shirt in the launch photoshoot."
+  when: "2026–27 school year"
+  where: "University of Florida, Gainesville"
+  why: "Give members a club shirt they'd actually want to wear, and reward people for coming to events."
+  result: "Shirts went to members with 4+ points at GBM 3 on November 3."
 lenses:
   strategist:
     - label: "The goal"
@@ -19,14 +26,12 @@ lenses:
     - label: "Incentive"
       text: "Shirts were free for members with 4+ points, which rewarded people for coming to events."
     - label: "Rollout"
-      text: "A styled photoshoot and an Instagram carousel and stories, with pickup at GBM 3 on November 3."
+      text: "A styled photoshoot, where I was one of the models, then pickup at GBM 3 on November 3."
     - label: "Result"
       text: "About 200 shirts went out to members."
   designer:
     - label: "Design"
       text: "Original t-shirt illustration and layout, credited “designed by Sofia Godoy” in the launch posts."
-    - label: "Campaign visuals"
-      text: "Scrapbook-style social graphics: a camera frame, a calendar card, and photo collages."
     - label: "Process"
       text: "Concept sketch → refined linework → color tests on mockups → final pink colorway → photoshoot."
     - label: "Phone charms"
@@ -35,7 +40,7 @@ lenses:
       text: "Procreate and t-shirt mockups."
 ---
 
-As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I designed the club's 2026–27 t-shirt and planned how it was introduced to members. The shirts were free for members who earned 4 or more points, and members picked them up at our third general body meeting on November 3.
+As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I designed the club's 2026–27 t-shirt. The shirts were free for members who earned 4 or more points, and members picked them up at our third general body meeting on November 3.
 
 <div class="wordmark">
 
@@ -80,7 +85,7 @@ As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I desig
 
 ### The launch photoshoot
 
-To show the shirt off, we did a styled outdoor photoshoot with members modeling the design. I wanted the photos to feel cozy and personal instead of like a product listing, so we shot in the park with books, flowers, and a soft pink and green palette to match the shirt.
+To show the shirt off, the club did a styled outdoor photoshoot in the park, and I was one of the models wearing the design.
 
 <div class="gallery">
 
@@ -92,7 +97,7 @@ To show the shirt off, we did a styled outdoor photoshoot with members modeling 
 
 ### Instagram rollout
 
-I turned the photos into an Instagram carousel and a set of stories in a junk-journal style: a camera frame crediting the design, a calendar card for the pickup date, and a photo collage for the announcement post.
+The club shared the photos in an Instagram carousel and a set of stories. I didn't design these posts. I modeled in the photos, and the posts credit me for the shirt design.
 
 <div class="gallery">
 

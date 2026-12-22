@@ -165,20 +165,24 @@ p { text-wrap: pretty; }
   border-radius: var(--radius-sm);
   background: var(--surface);
   cursor: zoom-in;
+  box-shadow: 0 0 0 1px var(--line), 0 22px 44px -32px rgb(20 26 77 / 0.5);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
+/* Hover: the picture lifts a little and hints that it opens bigger */
+.prose img:hover { transform: translateY(-4px); box-shadow: 0 0 0 1px var(--lilac), 0 30px 54px -30px rgb(106 69 214 / 0.5); }
 .prose > p:has(> img),
 .prose > .gallery,
 .prose > .embed {
   /* media breaks out wider than the text column */
-  width: min(1040px, 100vw - 2 * var(--gutter));
+  width: min(1120px, 100vw - 2 * var(--gutter));
   margin-left: 50%;
-  transform: translateX(-50%);
-  margin-top: 2em;
+  translate: -50% 0;
+  margin-top: 2.2em;
 }
 .prose .gallery {
   display: grid;
-  gap: 14px;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   align-items: start;
 }
 .prose .gallery p { margin: 0; }
@@ -192,11 +196,20 @@ p { text-wrap: pretty; }
   border: 0; padding: 0; background: transparent; max-width: 94vw; max-height: 92vh;
 }
 .lightbox::backdrop { background: rgb(252 250 248 / 0.92); backdrop-filter: blur(6px); }
-.lightbox img { max-width: 94vw; max-height: 92vh; border-radius: var(--radius-sm); box-shadow: 0 30px 80px -30px rgb(20 26 77 / 0.35); }
-.lightbox button {
-  position: fixed; top: 16px; right: 16px; width: 44px; height: 44px; border-radius: 50%;
-  border: 0; background: var(--navy); color: #fff; font-size: 22px; cursor: pointer;
+.lightbox__fig { margin: 0; display: grid; justify-items: center; gap: 12px; }
+.lightbox img { max-width: 86vw; max-height: 84vh; border-radius: var(--radius-sm); box-shadow: 0 30px 80px -30px rgb(20 26 77 / 0.35); }
+.lightbox figcaption { max-width: 60ch; text-align: center; font-size: 14px; color: var(--navy); }
+.lightbox figcaption:empty { display: none; }
+.lightbox__close, .lightbox__nav {
+  position: fixed; width: 44px; height: 44px; border-radius: 50%;
+  border: 0; background: var(--navy); color: #fff; font-size: 22px; line-height: 1; cursor: pointer;
 }
+.lightbox__close { top: 16px; right: 16px; }
+.lightbox__nav { top: 50%; translate: 0 -50%; font-size: 28px; transition: scale 0.3s var(--ease); }
+.lightbox__nav:hover { scale: 1.08; }
+.lightbox__nav--prev { left: 16px; }
+.lightbox__nav--next { right: 16px; }
+.lightbox[data-single='true'] .lightbox__nav { display: none; }
 
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
@@ -211,7 +224,7 @@ p { text-wrap: pretty; }
 
 /* A club or brand logo inside a case study, shown small instead of full-width. */
 .prose .wordmark { margin: 8px 0 28px; text-align: center; }
-.prose .wordmark img { display: block; margin: 0 auto; width: min(260px, 60%); background: none; border-radius: 0; cursor: default; }
+.prose .wordmark img { display: block; margin: 0 auto; width: min(260px, 60%); background: none; border-radius: 0; cursor: default; box-shadow: none; transform: none; }
 
 /* Text beside an image, for photos that belong with a paragraph. */
 .prose > .split {
@@ -259,3 +272,7 @@ p { text-wrap: pretty; }
 .prose .gallery--slides,
 .cs .prose .gallery.gallery--slides { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)) !important; }
 .prose .gallery--slides img { width: 100%; height: auto; }
+
+/* Tall photos stay on screen instead of filling the full width */
+.prose > p:has(> img) { text-align: center; }
+.prose > p:has(> img) > img { width: auto; max-width: 100%; max-height: min(82vh, 900px); }
