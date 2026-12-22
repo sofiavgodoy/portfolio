@@ -157,11 +157,15 @@ export const onRepeat = {
 export const peek: { src: string; href?: string; alt: string; still?: string; pos?: string }[] = [
   { src: '/images/fnn/01.webp', pos: 'left center', href: '/work/fnn', alt: 'The Fire Neural Network homepage I designed' },
   { src: '/images/peek/fabric-library.webp', alt: 'Fabric Library app screens, a class project in progress' },
+  { src: '/images/peek/gud-open-hours.webp', href: '/work/gud-social', alt: 'GUD Portfolio Open Hours event graphic I designed' },
   { src: '/images/animations/cover.webp', href: '/playground/animations', alt: 'Meme Museum character animation' },
   { src: '/images/adobe/presenting.webp', href: '/work/adobe-ambassador', alt: 'Presenting an Adobe workshop' },
+  { src: '/images/peek/fnn-dtech.webp', href: '/work/fnn', alt: 'My FNN LinkedIn post: Join FNN at D-Tech 2026' },
   { src: '/images/cordelia/mock-feed.webp', href: '/work/cordelia', alt: 'Mock Instagram feed for Cordelia Biosciences' },
+  { src: '/images/peek/gud-intro-figma.webp', href: '/work/gud-social', alt: 'GUD Intro to Figma workshop graphic I designed' },
   { src: '/images/peek/fnn-lightning.webp', still: '/images/peek/fnn-lightning-still.webp', href: '/work/fnn', alt: 'My animated FNN post on the 2025 lightning season' },
   { src: '/images/digital-closet/peek.webp', pos: 'left center', href: '/work/digital-closet', alt: 'Digital Closet app screens' },
+  { src: '/images/peek/fnn-logo-system.webp', href: '/work/fnn', alt: 'FNN brand guidelines: the logo system' },
   { src: '/images/social-media/02.webp', href: '/work/gud-social', alt: 'A GUD event graphic I designed' },
   { src: '/images/online-businesses/cover-shop.webp', pos: 'left center', href: '/work/choco-chips', alt: 'My Depop shop' },
 ];
