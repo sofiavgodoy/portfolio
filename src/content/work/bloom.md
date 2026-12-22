@@ -36,55 +36,62 @@ lenses:
       text: "Figma and FigJam."
     - label: "Deliverable"
       text: "A clickable prototype and final page designs."
+story: true
+team: "My partner and me."
+links:
+  - label: "Figma file"
+    href: "https://www.figma.com/design/g1PH7k1EN5cNOubSL2x8aD/DESIGN-ATHON-2025?t=NWTvGK4uHyNwGW0h-1"
+  - label: "Devpost"
+    href: "https://devpost.com/software/bloom-b7tlu5"
 ---
 
-For a Design-A-thon in the University of Florida’s User Design Club, we were tasked to create an online platform that supported a community purpose or united students on campus. So me and my partner created a website prototype that was made to connect people with their community through nearby cleanups, climate events, and political action, so getting involved feels easy and personal
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The brief</span></div>
 
-After 24-hour sprint we were able to make various complete pages for the website and create a prototype for presentation. We won Runner Up for Best Design after presenting to various UX professional judges from companies like Google, Adobe, and Figma.
+## A platform that brings students together, in 24 hours
 
-[Figma Design Link](https://www.figma.com/design/g1PH7k1EN5cNOubSL2x8aD/DESIGN-ATHON-2025?t=NWTvGK4uHyNwGW0h-1)
+At Gator User Design's Design-A-thon, the brief was to create an online platform that serves a community purpose or unites students on campus. My partner and I designed Bloom, a website that connects people with nearby cleanups, climate events and political action, so getting involved feels easy and personal.
 
-[Design-A-Thon Winning List](https://devpost.com/software/bloom-b7tlu5)
+![Bloom](/images/bloom/01.webp)
 
-![](/images/bloom/01.webp)
+<div class="embed embed--video"><iframe src="https://www-ccv.adobe.io/v1/player/ccv/GLttQgQxar3/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View" loading="lazy" allowfullscreen title="Bloom video"></iframe></div>
 
-<div class="embed embed--video"><iframe src="https://www-ccv.adobe.io/v1/player/ccv/GLttQgQxar3/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View" loading="lazy" allowfullscreen title="Video"></iframe></div>
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Research and planning</span></div>
 
-### Mood Board and Planning
+## Asking students what they wished campus had
 
-For this project me and my teammate planned out our ideas and divided the tabs at hand, we used Figma and FigJam to develop and research our ideas. We also researched Gainesville needs and wants by asking students something they wished was available on campus.
+We split up the pages, planned in Figma and FigJam, and researched Gainesville's needs by asking students what they wished was available on campus.
 
-Here is the [DevPost link for the competition](https://devpost.com/software/bloom-b7tlu5).
+![Bloom mood board and planning in FigJam](/images/bloom/02.webp)
 
-![](/images/bloom/02.webp)
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">Design</span></div>
 
-### Final Page Designs
+## Complete pages and a prototype in one sprint
 
-<div class="gallery">
+In the 24-hour sprint we designed a full set of pages and a clickable prototype to present.
 
-![](/images/bloom/03.webp)
+<div class="gallery gallery--slides gallery--compact">
 
-![](/images/bloom/04.webp)
+![Bloom page design](/images/bloom/03.webp)
 
-![](/images/bloom/05.webp)
+![Bloom page design](/images/bloom/04.webp)
 
-![](/images/bloom/06.webp)
+![Bloom page design](/images/bloom/05.webp)
 
-![](/images/bloom/07.webp)
+![Bloom page design](/images/bloom/06.webp)
 
-![](/images/bloom/08.webp)
+![Bloom page design](/images/bloom/07.webp)
 
-![](/images/bloom/09.webp)
-
-![](/images/bloom/10.webp)
-
-![](/images/bloom/11.webp)
+![Bloom page design](/images/bloom/08.webp)
 
 </div>
 
-### At the Design-A-thon
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">The result</span></div>
 
-<div class="gallery">
+## Runner-up for Best Design
+
+We presented to UX professionals from companies like Google, Adobe and Figma, and won runner-up for Best Design.
+
+<div class="gallery gallery--pair">
 
 ![Sofia and her partner at the 2025 Design-A-thon](/images/bloom/12.webp)
 

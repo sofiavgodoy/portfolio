@@ -28,8 +28,19 @@ lenses:
       text: "Researcher and designer."
     - label: "Deliverable"
       text: "A mobile app concept: a collection, passport stamps, and a wishlist."
+story: true
 ---
 
-A passport app for Jellycat collectors. People with Jellycat collections don't have a way to connect with other collectors, showcase their collections, or keep track of which locations they have visited. So I started interviewing collectors and asking them what a usable solution would look like.
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The problem</span></div>
+
+## Jellycat collectors have nowhere to connect
+
+People with Jellycat collections don't have a way to connect with other collectors, show off their collections, or keep track of the places they've visited.
+
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Research and concept</span></div>
+
+## Asking collectors what would actually help
+
+I interviewed collectors about what a usable solution would look like, and designed a passport app with a collection, passport stamps and a wishlist.
 
 <div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1B-Eam4IcN95GWI2sWDyH6O7T9OrnHQyk/preview" loading="lazy" title="Jellycat Passport App"></iframe></div>

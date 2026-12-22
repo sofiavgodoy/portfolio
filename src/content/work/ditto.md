@@ -32,22 +32,38 @@ lenses:
       text: "Short-form vertical video."
     - label: "Skills"
       text: "On-camera communication and translating brand messaging into short videos."
+story: true
+links:
+  - label: "@sofia_gator on TikTok"
+    href: "https://www.tiktok.com/@sofia_gator"
 ---
 
-As a student ambassador for Ditto, I produced approximately 20 TikTok videos for the brand, combining short-form storytelling with my perspective as a college student. My goal was to introduce the app through approachable content that felt relevant to a student audience.
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>
 
-This experience gave me the opportunity to bring my creativity into a brand partnership and explore how my own voice could support promotional content. It strengthened my experience in social media content creation, on-camera communication, and translating brand messaging into short-form video.
+## Introducing Ditto to college students
 
-### Watch the videos
+As a Campus Growth Creator for Ditto, I made about 20 TikToks that introduce the app from my point of view as a college student.
 
-Here's my TikTok, where the Ditto videos live. Scroll through it right here or open it in TikTok.
+<div class="stats">
+<div><b>~20</b><span>TikToks for Ditto</span></div>
+<div><b>~1,000</b><span>views per video</span></div>
+<div><b>~100</b><span>followers</span></div>
+</div>
+
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">The videos</span></div>
+
+## Short-form stories in my own voice
+
+Here's my TikTok, where the Ditto videos live. Scroll through it here or open it in TikTok.
 
 <div class="tiktok">
 <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@sofia_gator" data-unique-id="sofia_gator" data-embed-type="creator" style="max-width: 780px; min-width: 288px;"><section><a target="_blank" href="https://www.tiktok.com/@sofia_gator?refer=creator_embed">@sofia_gator</a></section></blockquote>
 </div>
 
-[Open @sofia_gator on TikTok →](https://www.tiktok.com/@sofia_gator)
+![My TikTok profile, sofia_gator](/images/ditto/01.webp)
 
-![](/images/ditto/01.webp)
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">On campus</span></div>
+
+## Handing out Ditto cards
 
 ![Handing out Ditto cards on campus with friends](/images/ditto/campus.webp)

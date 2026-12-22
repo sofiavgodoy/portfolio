@@ -35,17 +35,25 @@ lenses:
       text: "Personas, an editorial calendar, a mock Instagram feed and post, and landing page recommendations."
     - label: "Measurement"
       text: "KPI formulas and first-year goals for reach, engagement, leads and returning visitors."
+story: true
+team: "Six marketing students, for a class consulting project."
 ---
+
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The client</span></div>
+
+## A biotech startup people couldn't see
 
 Cordelia Biosciences is a UF-born startup, founded by two PhDs, that uses ocean microbes to make the chemicals found in everyday products without fossil fuels. They call it Blue Chemistry. For a class consulting project, my team of six marketing students built Cordelia’s first-year social media strategy. Our plan won the class.
 
 ![The Cordelia Biosciences social media strategy title slide](/images/cordelia/title.webp)
 
-### The problem
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">The problem</span></div>
+
+## “People don’t see what we do”
 
 The founders put it simply: “People don’t see what we do, so we’ve lost out on funding.” Low visibility meant lost funding, missed partnerships and fewer chances to grow. Our goal was to launch the brand on social, explain what Cordelia does, and set up a strategy for its first year.
 
-<div class="gallery gallery--slides">
+<div class="gallery gallery--slides gallery--compact">
 
 ![Executive summary: the problem](/images/cordelia/problem.webp)
 
@@ -53,11 +61,13 @@ The founders put it simply: “People don’t see what we do, so we’ve lost ou
 
 </div>
 
-### Research
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">Research</span></div>
+
+## A strong story, with hard-to-explain science
 
 We started with a SWOT analysis. Cordelia’s strengths were real: a pioneering idea, a UF origin story, women founders in STEM, and striking underwater fieldwork visuals. The weaknesses were just as clear: the science is hard to explain quickly, biotech can feel academic, and a small team has limited time for content.
 
-<div class="gallery gallery--slides">
+<div class="gallery gallery--slides gallery--compact">
 
 ![SWOT analysis: strengths and weaknesses](/images/cordelia/swot-internal.webp)
 
@@ -67,7 +77,7 @@ We started with a SWOT analysis. Cordelia’s strengths were real: a pioneering 
 
 We defined two audiences. The primary audience is B2B: R&D and sustainability leaders at chemical, cosmetic and biotech companies. The secondary audience is environmentally minded consumers aged 18 to 35. We turned each into a persona, Dr. Adrian Park and college student Marina Torres.
 
-<div class="gallery gallery--slides">
+<div class="gallery gallery--slides gallery--compact">
 
 ![Primary audience: B2B chemical, cosmetic and biotech companies](/images/cordelia/primary-audience.webp)
 
@@ -77,13 +87,17 @@ We defined two audiences. The primary audience is B2B: R&D and sustainability le
 
 </div>
 
-### Positioning
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">Positioning</span></div>
+
+## Blue Chemistry for Everyday Life
 
 We wrote the value proposition and boiled the brand down to one line: **“Blue Chemistry for Everyday Life.”**
 
 ![Value proposition](/images/cordelia/value-prop.webp)
 
-### Strategy
+<div class="chap"><span class="chap__n">05</span><span class="chap__t">Strategy</span></div>
+
+## Four content pillars, one funnel
 
 For a biotech startup, conversion doesn’t mean selling products yet. It means inquiries, partnerships and press. We set an objective for each stage of the funnel, then built four content pillars to get there.
 
@@ -118,7 +132,7 @@ For a biotech startup, conversion doesn’t mean selling products yet. It means 
 
 We matched each platform to a job: Instagram for visual storytelling, LinkedIn for B2B partners and investors, and the website for conversion. Then we planned a four-month editorial calendar and mocked up the feed.
 
-<div class="gallery gallery--slides">
+<div class="gallery gallery--slides gallery--compact">
 
 ![Channel mix](/images/cordelia/channels.webp)
 
@@ -132,10 +146,14 @@ We matched each platform to a job: Instagram for visual storytelling, LinkedIn f
 
 </div>
 
-### Measuring it
+<div class="chap"><span class="chap__n">06</span><span class="chap__t">The result</span></div>
+
+## A plan with a goal for every stage, and a class win
 
 We gave Cordelia a formula and a goal for every stage: a 15–20% Instagram reach rate in the first six months, 6–8% engagement in the first year, 2–3% lead conversion from Instagram, and a 20–25% returning visitor rate on the website.
 
 ![KPIs for awareness, engagement, conversion and community](/images/cordelia/kpis.webp)
+
+Our strategy won the class competition, and we presented it to Cordelia’s founder.
 
 ![Our team with Cordelia's founder after the final presentation](/images/cordelia/team-photo.webp)

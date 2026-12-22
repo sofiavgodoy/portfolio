@@ -38,37 +38,43 @@ lenses:
       text: "Search-landscape review → content analysis → recommendations."
     - label: "Deliverable"
       text: "A research and strategy report for the client."
+story: true
+links:
+  - label: "Inquire Capitalism website"
+    href: "https://inquire-capitalism.clas.ufl.edu/"
 ---
 
-### Helping Gainesville’s business history get discovered
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The client</span></div>
 
-Client: Inquire Capitalism, University of Florida
+## Gainesville’s business history, getting lost in search
 
-Role: Data Analyst, Research Department · The Agency at UF
+Inquire Capitalism’s Gainesville Business History project brings together local business stories and historical resources. Through The Agency at UF, our team needed to understand how people search for this history and how the site could make its resources easier to find.
 
-Focus: Competitive research, search visibility, and content strategy
+![The Inquire Capitalism Gainesville Business History website](/images/the-agency/01.webp)
 
-Website Link: [https://inquire-capitalism.clas.ufl.edu/](https://inquire-capitalism.clas.ufl.edu/)
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Research</span></div>
 
-![](/images/the-agency/01.webp)
+## Four kinds of sites, eight search terms
 
-Inquire Capitalism’s Gainesville Business History project brings together local business stories and historical resources. As the project prepared its digital presence, our team needed to understand how people might search for this history and how the experience could make its resources easier to find and understand. I researched the surrounding digital landscape, reviewing more than four relevant sites and resources, including local history, tourism, government, and university sources. I also examined eight search terms related to Gainesville’s business and economic history. The results often led to broader local history or visitor information, revealing an opportunity to make business history more visible as a distinct topic.
+I reviewed more than four related sites and resources, from local history and tourism to government and university sources, and tested eight search terms about Gainesville’s business and economic history. The results mostly led to general local history or visitor info, so business history didn’t show up as a topic of its own.
 
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">Recommendations</span></div>
 
-I translated the research into recommendations for page titles, headings, metadata, content hierarchy, and navigation. One focus was using clearer, more descriptive language so visitors could recognize what a database or oral-history section offered before clicking through. The deliverable was a research and strategy report for the client. It gave the team a clearer view of the search landscape and practical recommendations for the site’s content and discoverability. This was a research and recommendation project; I am not presenting later website changes or traffic growth as outcomes of my work.
+## Clearer words, so people know what’s behind each click
+
+I turned the research into recommendations for page titles, headings, metadata, content hierarchy and navigation, with more descriptive language so visitors know what a database or oral-history section offers before they click. The deliverable was a research and strategy report for the client. It was a research project, so I’m not claiming later site changes or traffic as my results.
 
 <div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1aRIbVoSdxPHOel5zXjDBPi9yPY5FUPrR/preview" loading="lazy" title="Research document"></iframe></div>
 
-### Also at The Agency: Access Newswire
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">Also at The Agency</span></div>
+
+## Media lists and dashboards for Access Newswire
+
+I also did contract research for Access Newswire, a company that distributes press releases for its clients. I built and checked media lists of about 100 contacts per client, and put together dashboards showing how each social account was performing.
+
+<div class="stats">
+<div><b>~180</b><span>targeted media contacts, each one checked</span></div>
+<div><b>8</b><span>search terms tested for Inquire Capitalism</span></div>
+</div>
 
 ![Access Newswire](/images/access-newswire/cover.webp)
-
-Through The Agency at UF, I did contract research for Access Newswire, a company that distributes press releases for its clients.
-
-#### Media contact lists
-
-For several of Access Newswire's clients, I built mailing lists of about 100 contacts each, about 180 targeted media contacts in all, with names, emails, company names and other details. I checked each contact so the lists were accurate and ready to use.
-
-#### Social media dashboards
-
-I also put together data dashboards for social media accounts, so the team could see how each account was performing.

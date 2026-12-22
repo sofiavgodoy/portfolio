@@ -30,12 +30,26 @@ lenses:
       text: "Braille engraving, tactile scent and spray identifiers, and a QR-enabled audio storytelling guide."
     - label: "Team"
       text: "Built with Christina H. Cho and Stephanie Zhao."
+story: true
+team: "Christina H. Cho, Stephanie Zhao and me, from The Agency at UF."
 ---
 
-My team and I entered L'Oréal Brandstorm in 2026. We were tasked with creating an innovative fragrance idea that would be sustainable and accessible.
+<div class="chap"><span class="chap__n">01</span><span class="chap__t">The brief</span></div>
 
-Our concept, **Luxury Without Barriers**, redefines luxury fragrance as something truly inclusive. According to our social listening research, many visually impaired consumers face challenges identifying or using a fragrance independently. Our solution integrates Braille engraving, tactile scent and spray identifiers, and a QR-enabled audio storytelling guide to create a multisensory, independent experience.
+## A fragrance idea that’s sustainable and accessible
 
-Working on a challenge from L'Oréal, a company I've always admired, made this experience very meaningful. It was an honor to work alongside such creative teammates, Christina H. Cho and Stephanie Zhao. We challenged each other, worked through every disagreement, and came out with something we're all truly proud of.
+My team entered L'Oréal Brandstorm 2026. The challenge was to create an innovative fragrance idea that would be sustainable and accessible.
+
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">The problem</span></div>
+
+## Fragrance is hard to use if you can’t see it
+
+Our social listening research showed that many visually impaired consumers struggle to identify or use a fragrance on their own.
+
+<div class="chap"><span class="chap__n">03</span><span class="chap__t">Our idea</span></div>
+
+## Luxury Without Barriers
+
+Our concept adds Braille engraving, tactile scent and spray identifiers, and a QR audio storytelling guide, for a multisensory experience people can enjoy independently. We challenged each other, worked through every disagreement, and came out with something we're all proud of.
 
 <div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1AZhNTMMMG1-pQeLnw9JBfSn02gt6CMlj/preview" loading="lazy" title="L'Oréal Brandstorm presentation"></iframe></div>
