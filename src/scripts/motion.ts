@@ -152,7 +152,40 @@ function tiktok() {
 }
 
 
+// Story case studies: a chapter list that highlights where you are.
+function chapters() {
+  const nav = document.querySelector<HTMLElement>('.chapnav');
+  const chaps = [...document.querySelectorAll<HTMLElement>('.cs--story .prose > .chap')];
+  if (!nav || !chaps.length) return;
+  const ol = nav.querySelector('ol')!;
+  const links = chaps.map((c, i) => {
+    c.id ||= `chapter-${i + 1}`;
+    const a = document.createElement('a');
+    a.href = `#${c.id}`;
+    a.textContent = c.querySelector('.chap__t')?.textContent ?? `Chapter ${i + 1}`;
+    const li = document.createElement('li'); li.append(a); ol.append(li);
+    return a;
+  });
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const i = chaps.indexOf(e.target as HTMLElement);
+      links.forEach((l, j) => l.classList.toggle('is-current', j === i));
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  chaps.forEach((c) => io.observe(c));
+  // Show the list once the story starts, hide it near the end of the page.
+  const first = chaps[0];
+  const onScroll = () => {
+    const top = first.getBoundingClientRect().top;
+    const end = document.querySelector('.cs__next')?.getBoundingClientRect().top ?? Infinity;
+    nav.classList.toggle('is-on', top < innerHeight * 0.6 && end > innerHeight * 0.6);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+}
+
 export function initMotion() {
+  chapters();
   proseMedia();
   tiktok();
   reveal();

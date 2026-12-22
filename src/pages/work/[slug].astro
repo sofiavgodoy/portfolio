@@ -28,6 +28,7 @@ const d = entry.data;
     next={next}
     lenses={d.lenses}
     brief={d.brief}
+    story={d.story ? { role: d.role, org: d.org, when: d.when, team: d.team ?? d.brief?.who, where: d.brief?.where, links: d.links } : undefined}
   >
     <Content />
   </CaseStudy>

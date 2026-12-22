@@ -306,3 +306,40 @@ p { text-wrap: pretty; }
 /* Tall images (whole newsletters) open full width and scroll in the lightbox */
 .lightbox[data-tall='true'] .lightbox__fig { max-height: 92vh; overflow-y: auto; align-content: start; overscroll-behavior: contain; }
 .lightbox[data-tall='true'] img { max-height: none; width: min(720px, 86vw); max-width: none; }
+
+/* ---------- Story case studies: numbered chapters that read top to bottom ---------- */
+.prose > .chap { display: flex; align-items: baseline; gap: 14px; margin-top: clamp(72px, 11vw, 130px); scroll-margin-top: 96px; }
+.prose > .chap:first-child { margin-top: 0; }
+.chap__n {
+  font-family: var(--serif); font-style: italic; font-size: clamp(2.8rem, 6vw, 4.2rem); line-height: 0.9;
+  background: linear-gradient(135deg, var(--pink), var(--lilac) 70%); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.chap__t { font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--lilac-ink); }
+.prose > .chap + h2 { margin-top: 10px; font-size: clamp(1.75rem, 4vw, 2.6rem); line-height: 1.15; max-width: 22ch; }
+.prose > h2 + p { margin-top: 0.8em; font-size: clamp(17px, 1.9vw, 19px); line-height: 1.6; }
+/* A row of big numbers for the result */
+.prose > .stats {
+  width: min(1120px, 100vw - 2 * var(--gutter)); margin: 2.2em 0 0 50%; translate: -50% 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 14px;
+}
+.stats > div { padding: 22px 22px 20px; border-radius: var(--radius); background: #fff; box-shadow: 0 0 0 1px var(--line), 0 20px 40px -34px rgb(20 26 77 / 0.5); }
+.stats > div:last-child { background: linear-gradient(135deg, color-mix(in srgb, var(--pink) 18%, #fff), color-mix(in srgb, var(--lilac) 22%, #fff)); }
+.stats b { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(2.2rem, 4.5vw, 3rem); line-height: 1; color: var(--navy); }
+.stats span { display: block; margin-top: 8px; font-size: 14.5px; line-height: 1.4; color: var(--muted); }
+/* Story pages: media gets more room */
+.cs--story .prose > p:has(> img) > img { max-height: min(86vh, 980px); }
+.cs--story .prose .split { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); width: min(1120px, 100vw - 2 * var(--gutter)); }
+.cs--story .prose .split--flip { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); }
+@media (max-width: 760px) { .cs--story .prose .split, .cs--story .prose .split--flip { grid-template-columns: 1fr; } }
+/* Chapter list that follows you down the page on wide screens */
+.chapnav { display: none; }
+@media (min-width: 1320px) {
+  .chapnav { display: block; position: fixed; left: max(20px, calc((100vw - 1120px) / 2 - 190px)); top: 50%; translate: 0 -50%; width: 170px; z-index: 5; opacity: 0; transition: opacity 0.4s; pointer-events: none; }
+  .chapnav.is-on { opacity: 1; pointer-events: auto; }
+  .chapnav ol { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--line); display: grid; gap: 12px; }
+  .chapnav a { position: relative; display: block; font-size: 13px; line-height: 1.3; color: var(--muted); text-decoration: none; transition: color 0.3s; }
+  .chapnav a::before { content: ''; position: absolute; left: -21px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg, #fbf9f7); box-shadow: inset 0 0 0 2px var(--line); transition: background 0.3s, box-shadow 0.3s; }
+  .chapnav a:hover { color: var(--navy); }
+  .chapnav a.is-current { color: var(--navy); font-weight: 600; }
+  .chapnav a.is-current::before { background: var(--pink); box-shadow: 0 0 0 3px color-mix(in srgb, var(--pink) 25%, transparent); }
+}
