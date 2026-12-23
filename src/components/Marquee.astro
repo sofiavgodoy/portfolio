@@ -33,7 +33,6 @@ const { items } = Astro.props;
     animation: scroll var(--dur, 160s) linear infinite;
   }
   .marquee:hover .marquee__track, .marquee:focus-within .marquee__track { animation-play-state: paused; }
-  .marquee li:nth-child(odd) { translate: 0 10px; }
   .marquee picture { display: block; }
   .marquee__tile { display: block; border-radius: 16px; overflow: hidden; transition: scale 0.5s var(--ease); }
   a.marquee__tile:hover { scale: 1.04; }

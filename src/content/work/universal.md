@@ -43,13 +43,20 @@ story: true
 team: "Kelsey Morris, Senior Digital Asset Librarian, and my intern partner Athena Alonso."
 ---
 
+<div class="split split--photo">
+<div>
+
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>
 
 ## A library of 8M+ assets
 
 From June to August 2026 I was a Digital Asset Librarian Intern at Universal Destinations & Experiences, in Marketing and Sales under the old team name BrimWorks, now the Global Brand and Commercial team. I researched decades of Halloween Horror Nights imagery, filled asset requests, prepared metadata and helped organize files for upload. It taught me that creative storytelling depends on the systems behind it.
 
+</div>
+
 ![Welcome to BrimWorks: Sofia's intern sign at her desk](/images/universal/05.webp)
+
+</div>
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Halloween Horror Nights</span></div>
 
@@ -71,19 +78,26 @@ For HHN's 35th anniversary news segment, I searched for an archived image from e
 <p class="hhn__note">Skills: archival research, visual judgment, storytelling, persistence. A reconstruction of the process; no internal assets or screenshots shown.</p>
 </div>
 
+<div class="split split--photo">
+<div>
+
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Asset requests</span></div>
 
 ## The right files, for teams worldwide
 
 With my team, I answered asset requests from Universal locations worldwide, for projects like Islands of Adventure and Epic Universe and partners like Universal Studios Japan. Requests ranged from exact copies of archived Universal Studios Tour opening photos, for the decor of a new restaurant in Japan, to restaurant photography and 3D models for new merchandise.
 
+</div>
+
+![Sofia in front of the Universal globe](/images/universal/03.webp)
+
+</div>
+
 <div class="stats">
 <div><b>~35</b><span>asset requests filled, including for Beijing and Universal Studios Japan</span></div>
 <div><b>8M+</b><span>assets in the library</span></div>
 <div><b>8,000</b><span>combined MediaValet uploads</span></div>
 </div>
-
-![Sofia in front of the Universal globe](/images/universal/03.webp)
 
 <div class="chap"><span class="chap__n">04</span><span class="chap__t">Uploads and metadata</span></div>
 
@@ -103,22 +117,33 @@ We audited and edited large batches of assets from Universal Creative teams' har
 <p class="hhn__note">A reconstruction of team work. No internal assets, file records, or screenshots shown.</p>
 </div>
 
+<div class="split split--photo">
+<div>
+
 <div class="chap"><span class="chap__n">05</span><span class="chap__t">The team</span></div>
 
 ## Who I worked with
 
 I worked alongside Kelsey Morris, Senior Digital Asset Librarian for UDX Global Marketing, and my intern partner Athena Alonso. Together we handled asset requests, audits and uploads.
 
+</div>
+
 ![Sofia with teammates Kelsey Morris and Athena Alonso outside Universal Orlando](/images/universal/04.webp)
+
+</div>
 
 <div class="chap"><span class="chap__n">06</span><span class="chap__t">Around the parks</span></div>
 
 ## Off the clock
 
-<div class="gallery gallery--pair">
+<div class="gallery gallery--photos">
 
 ![Meeting SpongeBob and Patrick at Universal Orlando](/images/universal/spongebob.webp)
 
 ![The fountain show and fireworks at Universal Orlando](/images/universal/fountain.webp)
+
+![In Hogwarts robes with friends at Universal](/images/universal/wizarding-robes.webp)
+
+![The dragon breathing fire over Diagon Alley at dusk](/images/universal/diagon-alley.webp)
 
 </div>

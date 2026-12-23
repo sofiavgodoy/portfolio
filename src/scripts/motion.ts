@@ -155,7 +155,7 @@ function tiktok() {
 // Story case studies: a chapter list that highlights where you are.
 function chapters() {
   const nav = document.querySelector<HTMLElement>('.chapnav');
-  const chaps = [...document.querySelectorAll<HTMLElement>('.cs--story .prose > .chap')];
+  const chaps = [...document.querySelectorAll<HTMLElement>('.cs--story .prose .chap')];
   if (!nav || !chaps.length) return;
   const ol = nav.querySelector('ol')!;
   const links = chaps.map((c, i) => {

@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { u } from '../lib/url';
-import { site, disciplines, involvement, awards, aboutBio, roots, outside, favorites, cameraRoll, ambassador } from '../data/site';
+import { site, disciplines, involvement, awards, aboutBio, roots, outside, favorites, cameraRoll } from '../data/site';
 const tilts = [-3, 2, -1.5, 3.2, -2.4, 1.2, -0.6, 2.6];
 const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
 ---
@@ -38,7 +38,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
     <img class="sticker sticker--pink" src={u('/images/about/me/sticker-star-pink.webp')} alt="" width="380" height="380" loading="lazy" />
     <ul class="roots__row">
       {roots.map((ph, i) => (
-        <li class="print" data-reveal style={`--ar:${ph.ar}; --r:${[-1.6, 1.4, -1, 1.8, -1.4][i % 5]}deg; --tc:${tapes[i % tapes.length]}; --tr:${i % 2 ? 5 : -5}deg; --delay:${i * 0.06}s`}>
+        <li class="print" data-reveal style={`--r:${[-1.6, 1.4, -1, 1.8, -1.4][i % 5]}deg; --tc:${tapes[i % tapes.length]}; --tr:${i % 2 ? 5 : -5}deg; --delay:${i * 0.06}s`}>
           <span class="snap__tape" aria-hidden="true"></span>
           <img src={u(ph.src)} alt={ph.alt} loading="lazy" decoding="async" data-zoom />
           <span class="print__cap">{ph.caption}</span>
@@ -81,7 +81,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   <section class="section roll">
     <div class="wrap section-head">
       <p class="eyebrow" data-reveal>Camera roll</p>
-      <h2 data-reveal>Conferences, internships & everything in between</h2>
+      <h2 data-reveal>Conferences, visits & everything in between</h2>
       <p data-reveal>Scroll sideways through the year. Tap a photo to see it bigger.</p>
     </div>
     <ul class="roll__strip" tabindex="0" aria-label="Photo strip">
@@ -96,7 +96,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   </section>
 
   <section class="wrap cols">
-    <div>
+    <div class="cols__resume">
       <p class="eyebrow" data-reveal>Resume</p>
       <a class="resume" href={u('/resume/Sofia_Godoy_Resume.pdf')} target="_blank" rel="noopener" data-reveal aria-label="Open my full resume (PDF)">
         <img src={u('/images/about/resume-preview.webp')} alt="Preview of Sofia Godoy's resume" width="1700" height="2200" loading="lazy" decoding="async" />
@@ -118,20 +118,6 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
         ))}
       </ul>
     </div>
-  </section>
-
-  <section class="wrap section collab">
-    <p class="eyebrow" data-reveal>Brand ambassador</p>
-    {ambassador.map((a) => (
-      <a class="collab__card" href={a.href.startsWith('/') ? u(a.href) : a.href} target={a.href.startsWith('/') ? undefined : '_blank'} rel="noopener" data-reveal>
-        <img src={u(a.img)} alt={a.alt} loading="lazy" />
-        <span>
-          <strong>{a.brand}</strong>
-          <small>{a.role}</small>
-          <span class="collab__text">{a.text}</span>
-        </span>
-      </a>
-    ))}
   </section>
 
   <section class="wrap offclock">
@@ -166,8 +152,11 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
           ))}
         </ul>
         <p class="offclock__more" data-reveal><a href={favorites.letterboxd} target="_blank" rel="noopener">See what I’m watching on Letterboxd ↗</a></p>
-        <h3 class="favs__games" data-reveal>Games I love</h3>
-        <ul class="games" data-reveal>{favorites.games.map((g) => <li>{g}</li>)}</ul>
+        <div class="favs__games">
+          <h3 data-reveal>Games I love</h3>
+          <ul class="games" data-reveal>{favorites.games.map((g) => <li>{g}</li>)}</ul>
+          <img class="sticker sticker--penguin" src={u('/images/about/me/sticker-penguin.webp')} alt="The penguin from Waddle Hero, a game I made" width="356" height="426" loading="lazy" />
+        </div>
       </div>
       <div class="albums">
         <img class="sticker sticker--butterfly" src={u('/images/about/me/sticker-butterfly.webp')} alt="" width="560" height="454" loading="lazy" />
@@ -218,9 +207,9 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .roots__head .sticker { position: static; width: 104px; rotate: -7deg; }
   .roots__head p { margin: 0; }
   .roots__head h2 { font-size: clamp(1.8rem, 4.2vw, 2.8rem); margin-top: 6px; }
-  .roots__row { list-style: none; margin: 0; padding: 0; display: flex; gap: 18px; align-items: flex-start; }
-  /* Growing by shape keeps every photo in the row the same height */
-  .roots__row .print { flex: var(--ar) 1 0; }
+  /* Half Venezuela, half Miami: four photos, all the same size */
+  .roots__row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; align-items: start; }
+  .roots__row .print { --ar: 1.1; }
 
   .about__links { display: flex; flex-wrap: wrap; gap: 6px 24px; padding-top: 4px; }
   .about__links a { color: var(--pink-ink); font-weight: 500; text-underline-offset: 3px; }
@@ -276,7 +265,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .pin__face--dark { background: var(--navy); }
   .pin:hover, .pin:focus-visible { rotate: 0deg; transform: translateY(-6px); }
 
-  .roll { overflow: hidden; }
+  .roll.section { overflow: hidden; padding-bottom: clamp(16px, 2.5vw, 28px); }
   .roll__strip {
     list-style: none; margin: 0; padding: 28px max(var(--gutter), calc((100vw - var(--wrap)) / 2)) 40px;
     display: flex; gap: clamp(18px, 3vw, 30px); overflow-x: auto; scroll-snap-type: x proximity;
@@ -306,6 +295,8 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .pins li:hover .pin__tip, .pin:focus-visible + .pin__tip { opacity: 1; translate: -50% 0; }
 
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); padding-top: 20px; }
+  /* Sits in from the page edge, closer to the awards */
+  .cols__resume { width: min(100%, 340px); margin-inline: auto; }
   .resume { position: relative; display: block; max-width: 340px; margin-top: 14px; border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 26px 50px -30px rgb(20 26 77 / 0.45); transition: translate 0.5s var(--ease), box-shadow 0.5s var(--ease); }
   .resume img { display: block; width: 100%; height: auto; }
   .resume:hover { translate: 0 -4px; box-shadow: 0 0 0 1px var(--lilac), 0 32px 60px -30px rgb(106 69 214 / 0.45); }
@@ -323,20 +314,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .pins li { display: grid; justify-items: center; gap: 10px; }
   .pin__role { max-width: 130px; font-size: 12.5px; line-height: 1.3; text-align: center; color: #3b2716; font-weight: 500; background: #fffaf0; padding: 4px 9px; border-radius: 1px; box-shadow: 1px 3px 4px -1px rgb(50 25 0 / 0.4); rotate: calc(var(--r) * -0.35); }
 
-  .collab { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); align-items: stretch; }
-  .collab > .eyebrow { grid-column: 1 / -1; }
-  .collab__card {
-    display: grid; grid-template-columns: 110px 1fr; gap: 20px; align-items: center; max-width: 560px;
-    padding: 12px 22px 12px 12px; border-radius: var(--radius); background: var(--surface);
-    text-decoration: none; color: var(--ink); transition: translate 0.4s var(--ease), box-shadow 0.4s;
-  }
-  .collab__card:hover { translate: 0 -3px; box-shadow: 0 18px 30px -22px rgb(20 26 77 / 0.5); }
-  .collab__card img { width: 110px; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 12px; }
-  .collab__card strong { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.5rem; color: var(--navy); }
-  .collab__card small { display: block; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pink-ink); margin: 2px 0 6px; }
-  .collab__text { font-size: 14px; color: var(--muted); }
-
-  .offclock { padding-top: clamp(20px, 3vw, 32px); }
+  .offclock { padding-top: clamp(84px, 10vw, 124px); }
   .offclock__top { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
   .offclock__intro { position: relative; }
   .offclock__intro p { margin: 0 0 12px; }
@@ -350,7 +328,8 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .films { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
   .films img { width: 100%; border-radius: 5px; box-shadow: 0 12px 20px -12px rgb(20 26 77 / 0.6); }
   .favs .offclock__more { margin: 14px 0 0; font-size: 15px; }
-  .favs .favs__games { margin-top: 34px; }
+  .favs__games { position: relative; margin-top: 34px; }
+  .favs__games .sticker--penguin { width: 80px; right: 4px; top: -52px; rotate: 8deg; }
   .games { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 24px; }
   .games li { padding: 6px 0; break-inside: avoid; }
   .albums { position: relative; }
@@ -367,10 +346,8 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
     .pin { width: 92px; }
   }
   @media (max-width: 640px) {
-    /* Phones: the wide Venezuela photos on their own rows, Miami as a pair */
-    .roots__row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 14px; }
-    .roots__row .print:nth-child(-n+2) { grid-column: 1 / -1; }
-    .roots__row .print:nth-child(n+3) { --ar: 0.82 !important; }
+    /* Phones: Venezuela on one row, Miami on the next */
+    .roots__row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
     .roots__head .sticker { width: 84px; }
     .films { gap: 8px; }
     .roots__photos .sticker--pink { width: 60px; right: -8px; bottom: 18px; }
