@@ -15,6 +15,8 @@ links:
     href: "https://dressing-room-theta.vercel.app/#home"
   - label: "Figma file"
     href: "https://www.figma.com/design/mJTxXsZ60IOMVaHyb7vQSh/Group-Project-B---Dressing-Room?node-id=0-1&p=f&t=bQTz70EsFRIkzBFC-0"
+  - label: "3D models"
+    href: "https://drive.google.com/drive/folders/1QVgq_zxS8E3hmBI2b9C0ZkENjkIkBX8w"
   - label: "Demo video"
     href: "https://youtu.be/rY0wE7K9ANU?si=pVgcnWMe5uKJ0a4G"
 order: 4.5
@@ -112,7 +114,7 @@ Bringing 3D assets onto a website was our biggest technical hurdle. My teammate 
 
 ![3D modeling workflow](/images/digital-closet/16.webp)
 
-![3D dresses and outfits](/images/digital-closet/17.webp)
+<p><video src="/portfolio/videos/digital-closet-3d.mp4" poster="/portfolio/videos/digital-closet-3d.webp" width="1280" height="720" autoplay muted loop playsinline aria-label="Two 3D dresses, alone and on the avatar, slowly turning around"></video></p>
 
 </div>
 
