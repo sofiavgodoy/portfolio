@@ -115,12 +115,11 @@ export const cameraRoll: { src: string; caption: string }[] = [
 
 // ---------- About page ----------
 export const aboutBio = [
-  'I’ve always been curious about the world and the people in it. What I love most is finding the problems people run into, then using strategy and design to solve them. I test what I make, and I always look for a way to make it better.',
-  'Even with AI everywhere, I believe design should be made for humans, because they’re the ones who use it. That’s what drew me to research and UX/UI design, where I can make things that are both efficient and beautiful.',
-  'I’m an immigrant who calls both Venezuela and Miami home, and I’m fluent in Spanish and English. I value diversity, and I enjoy learning from people whose backgrounds and experiences are different from mine.',
-  'Today, I design web pages for UF’s College of Medicine Office of Research and I’m a Data Analyst and incoming Research Lead at The Agency at UF. Because I care about the environment, I co-founded Data Science for Sustainable Development at UF. I also love bringing joy to people, which led me to intern at Universal Destinations & Experiences last summer.',
-  'I’m looking for a team in entertainment, fashion or tech that cares about ethics, sustainability and making people’s lives easier and more enjoyable. I’m also open to freelance and consulting work.',
-  'I’m grateful for the school, clubs and teammates who helped me get this far, and I can’t wait to see where I grow next!',
+  'I’m curious about people and the problems they run into, and I use strategy and design to solve them. Even with AI everywhere, I believe design should be made for humans, so I test what I make and keep improving it.',
+  'I’m an immigrant who calls both Venezuela and Miami home. I’m fluent in Spanish and English, and I enjoy learning from people whose backgrounds are different from mine.',
+  'Today, I design web pages for UF’s College of Medicine Office of Research, and I’m a Data Analyst and incoming Research Lead at The Agency at UF. I also co-founded Data Science for Sustainable Development at UF, and I interned at Universal Destinations & Experiences last summer.',
+  'I’m looking for a team in entertainment, fashion or tech that cares about ethics, sustainability and making people’s lives easier. I’m also open to freelance and consulting work.',
+  'I’m grateful to everyone who helped me get this far!',
 ];
 
 // Photo rows on the About page. The home photos are all the same size;
