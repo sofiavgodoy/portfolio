@@ -16,7 +16,7 @@ const { entry, next } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
 ---
-<Base title={d.title} description={d.summary} image={d.cover}>
+<Base title={d.title} description={d.summary} og={`work/${entry.id}`} section={{ label: 'Work', href: '/work' }}>
   <CaseStudy
     back={{ href: '/work', label: 'All work' }}
     kicker={d.kicker}

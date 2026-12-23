@@ -4,9 +4,12 @@ import { u } from '../lib/url';
 import { contact } from '../data/site';
 
 // The form posts to FormSubmit, which emails each message to Sofia.
-// After the first message, FormSubmit sends a one-time activation email;
-// once activated you can swap the address below for the random alias it gives you.
-const formAction = 'https://formsubmit.co/sofiagodoyrojas@gmail.com';
+// The inbox is kept in two pieces and joined in the browser, so spam bots that scan
+// pages for addresses don't find it. After the first message, FormSubmit sends a one-time
+// activation email with a random code: put that code in `alias` and delete `inbox`,
+// and the address is no longer on the site at all.
+const alias = '';
+const inbox = { user: 'sofiagodoyrojas', host: 'gmail.com' };
 const thanks = new URL(u('/contact?sent=1'), Astro.site).href;
 ---
 <Base title="Contact" description="Get in touch with Sofia Godoy about internships and roles in marketing strategy, UX research and design.">
@@ -22,7 +25,7 @@ const thanks = new URL(u('/contact?sent=1'), Astro.site).href;
       </ul>
     </div>
 
-    <form class="cform" action={formAction} method="POST" data-reveal>
+    <form class="cform" method="POST" data-cform data-alias={alias || undefined} data-user={alias ? undefined : inbox.user} data-host={alias ? undefined : inbox.host} data-reveal>
       <p class="cform__sent" data-sent hidden>Thank you! Your message is on its way. 💌</p>
       <input type="hidden" name="_subject" value="New message from your portfolio" />
       <input type="hidden" name="_template" value="table" />
@@ -50,13 +53,18 @@ const thanks = new URL(u('/contact?sent=1'), Astro.site).href;
 </Base>
 
 <script>
-  const show = () => {
+  const setup = () => {
+    const form = document.querySelector<HTMLFormElement>('[data-cform]');
+    if (form) {
+      const { alias, user, host } = form.dataset;
+      form.action = `https://formsubmit.co/${alias ?? [user, host].join('@')}`;
+    }
     if (new URLSearchParams(location.search).get('sent')) {
       document.querySelector<HTMLElement>('[data-sent]')?.removeAttribute('hidden');
     }
   };
-  show();
-  document.addEventListener('astro:page-load', show);
+  setup();
+  document.addEventListener('astro:page-load', setup);
 </script>
 
 <style>

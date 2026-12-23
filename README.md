@@ -98,6 +98,15 @@ with `u()` from `src/lib/url.ts`. Markdown content can keep using `/images/...`;
 prefixed automatically. With a custom domain, change `site` and set `base` to `'/'` in
 `astro.config.mjs`.
 
+## Search engines and privacy
+
+- `src/pages/sitemap.xml.ts` lists every page for Google; `src/data/seo.ts` holds the
+  Google Search Console code and the facts about Sofia that search engines read.
+- `src/pages/og/[...slug].jpg.ts` makes the picture shown when a page is shared (from its cover).
+- A `robots.txt` only works at the root of a domain, so it can't be used under `/portfolio/`.
+- This repo is public, history included. Never commit phone numbers, home addresses, student IDs,
+  passwords or private documents. Shared Drive and Figma links should be "can view", never "can edit".
+
 ## Docs
 
 - `docs/content-audit.md`: every page from the old Adobe Portfolio and Framer sites, and where it lives now
