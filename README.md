@@ -103,6 +103,7 @@ prefixed automatically. With a custom domain, change `site` and set `base` to `'
 - `src/pages/sitemap.xml.ts` lists every page for Google; `src/data/seo.ts` holds the
   Google Search Console code and the facts about Sofia that search engines read.
 - `src/pages/og/[...slug].jpg.ts` makes the picture shown when a page is shared (from its cover).
+- `public/google152f2a8aad28340e.html` proves to Google Search Console that the site is Sofia's. Keep it, or the site loses its verification.
 - A `robots.txt` only works at the root of a domain, so it can't be used under `/portfolio/`.
 - This repo is public, history included. Never commit phone numbers, home addresses, student IDs,
   passwords or private documents. Shared Drive and Figma links should be "can view", never "can edit".
