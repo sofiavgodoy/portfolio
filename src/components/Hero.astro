@@ -7,7 +7,7 @@ import { site, onRepeat } from '../data/site';
 // Tilted "polaroid" cards that float around the name, linking into the work.
 const cards = [
   { src: '/images/digital-art/cutout.webp', href: '/playground/digital-art', alt: 'Strawberry sheep illustration', cls: 'c1 card--cutout', tip: 'Strawberry sheep · my digital art' },
-  { src: '/images/games/cover.webp', href: '/playground/games', alt: 'Waddle Hero game title screen', cls: 'c2', tip: 'Waddle Hero · a game I built in Unity' },
+  { src: '/images/hero/sticker-water-lily.webp', href: '/about', alt: 'A pink water lily I photographed', cls: 'c2 card--cutout card--flower', tip: 'A water lily I photographed · more about me' },
   { src: '/images/bloom/cutout.webp', href: '/work/bloom', alt: 'Bloom website on a laptop', cls: 'c3 card--cutout card--wide', tip: 'Bloom · Design-A-thon runner-up, Best Design' },
   { src: '/images/wicse-merch/01.webp', href: '/work/wicse-merch', alt: 'Friends wearing the WiCSE shirt I designed', cls: 'c4', tip: 'The WiCSE club shirt I designed' },
 ];
@@ -30,7 +30,7 @@ const cards = [
         <span class="tip">{c.tip}</span>
       </a>
     ))}
-    <Badge class="hero__badge" size="clamp(200px, 15vw, 360px)" />
+    <Badge class="hero__badge" size="clamp(180px, 13.5vw, 300px)" />
     <div class="deck"><Turntable /><span class="tip">Tap to play Let It Happen by Tame Impala</span></div>
   </div>
 
@@ -38,19 +38,24 @@ const cards = [
     <div class="orbit">
     <a href={u('/playground/digital-art')} class="mini mini--tl" tabindex="-1" aria-hidden="true"><img src={u('/images/digital-art/cutout.webp')} alt="" /></a>
     <a href={u('/work/bloom')} class="mini mini--tr" tabindex="-1" aria-hidden="true"><img src={u('/images/bloom/cutout.webp')} alt="" /></a>
-    <a href={u('/playground/games')} class="mini mini--bl mini--card" tabindex="-1" aria-hidden="true"><img src={u('/images/games/cover.webp')} alt="" /></a>
+    <a href={u('/about')} class="mini mini--bl" tabindex="-1" aria-hidden="true"><img src={u('/images/hero/sticker-water-lily.webp')} alt="" /></a>
     <a href={u('/work/wicse-merch')} class="mini mini--br mini--card" tabindex="-1" aria-hidden="true"><img src={u('/images/wicse-merch/01.webp')} alt="" /></a>
     <svg class="arc" viewBox="0 0 300 60" aria-hidden="true">
       <path id="arc" d="M20,52 Q150,8 280,52" fill="none" />
       <text><textPath href="#arc" startOffset="50%" text-anchor="middle">Welcome to my world</textPath></text>
     </svg>
     <h1>
-      <svg class="saturn" viewBox="0 0 600 300" aria-hidden="true">
+      <svg class="saturn" viewBox="0 0 600 300" aria-hidden="true" xmlns:xlink="http://www.w3.org/1999/xlink">
         <defs>
-          <linearGradient id="ring" x1="0" x2="1">
+          <linearGradient id="ringBack" gradientUnits="userSpaceOnUse" x1="-10" x2="610" y1="0" y2="0" spreadMethod="repeat">
             <stop offset="0" stop-color="var(--pink)" />
-            <stop offset="0.55" stop-color="var(--lilac)" />
-            <stop offset="1" stop-color="var(--blue)" />
+            <stop offset="0.33" stop-color="var(--lilac)" />
+            <stop offset="0.66" stop-color="var(--blue)" />
+            <stop offset="1" stop-color="var(--pink)" />
+            <animateTransform class="spin" attributeName="gradientTransform" type="translate" from="0 0" to="620 0" dur="16s" repeatCount="indefinite" />
+          </linearGradient>
+          <linearGradient id="ringFront" href="#ringBack" xlink:href="#ringBack">
+            <animateTransform class="spin" attributeName="gradientTransform" type="translate" from="0 0" to="-620 0" dur="16s" repeatCount="indefinite" />
           </linearGradient>
           <radialGradient id="globe" cx="0.38" cy="0.32" r="0.75">
             <stop offset="0" stop-color="#fffafd" />
@@ -63,18 +68,15 @@ const cards = [
             <stop offset="1" stop-color="#e6dcfb" stop-opacity="0" />
           </radialGradient>
           <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5" /></filter>
-          <filter id="glint" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="1.6" /></filter>
         </defs>
         <g transform="rotate(-9 300 150)">
           <path class="ring ring--back" pathLength="1" d="M-10 130 A310 42 0 0 1 610 130" />
-          <path class="sheen sheen--back" pathLength="1" filter="url(#glint)" d="M-10 130 A310 42 0 0 1 610 130" />
           <circle cx="300" cy="150" r="250" fill="url(#halo)" />
           <circle class="globe" cx="300" cy="150" r="168" fill="url(#globe)" filter="url(#soft)" />
           <path class="ring ring--front" pathLength="1" d="M610 130 A310 42 0 0 1 -10 130" />
-          <path class="sheen sheen--front" pathLength="1" filter="url(#glint)" d="M610 130 A310 42 0 0 1 -10 130" />
         </g>
       </svg>
-      <span>{site.name}</span>
+      <span class="name"><span class="sr-only">{site.name}</span><img class="name__art" src={u('/images/name/sofia-godoy.svg')} alt="" width="699" height="57" /></span>
     </h1>
     <p class="hero__role">{site.role}</p>
 
@@ -95,9 +97,9 @@ const cards = [
   .hero {
     --px: 0; --py: 0;
     position: relative;
-    min-height: min(100svh - 60px, 1400px);
+    min-height: min(100svh - 60px, 1080px);
     display: grid; place-items: center;
-    padding: 40px var(--gutter) 80px;
+    padding: 32px var(--gutter) 64px;
     isolation: isolate;
     overflow: clip;
   }
@@ -162,62 +164,48 @@ const cards = [
 
   /* ---- Center ---- */
   .hero__content { text-align: center; position: relative; z-index: 2; }
-  .arc { width: 340px; margin: 0 auto 12px; overflow: visible; }
-  .arc text { font-family: var(--sans); font-size: 17px; fill: var(--ink); }
-  h1 { font-size: clamp(3.2rem, 8.6vw, 11rem); line-height: 1; padding-inline: 0.05em; position: relative; }
-  h1 span { position: relative; }
+  .arc { width: 290px; margin: 0 auto 8px; overflow: visible; }
+  .arc text { font-family: var(--sans); font-size: 16px; fill: var(--ink); }
+  h1 { font-size: clamp(3rem, 7.5vw, 9.2rem); line-height: 1; padding-inline: 0.05em; position: relative; }
+  h1 > span { position: relative; }
+  /* The name is her Canva lettering (Gliker Expanded, outlined), with the real text kept for screen readers and search */
+  .name { display: block; }
+  .name__art { display: block; width: clamp(300px, 40vw, 820px); height: auto; margin: 0.42em auto 0.36em; }
 
   /* A faded planet behind the name; the ring is the old brush swash */
-  .saturn { position: absolute; left: 50%; top: 62%; width: 112%; translate: -50% -50%; overflow: visible; z-index: -1; pointer-events: none; }
+  .saturn { position: absolute; left: 50%; top: 52%; width: clamp(560px, 52vw, 1060px); translate: -50% -50%; overflow: visible; z-index: -1; pointer-events: none; }
   .orbit { position: relative; }
   .mini { display: none; position: absolute; z-index: 3; }
   .mini img { width: 100%; display: block; filter: drop-shadow(0 6px 8px rgb(20 26 77 / 0.22)); }
   .mini--card { background: #fff; padding: 4px; border-radius: 8px; box-shadow: 0 8px 16px -6px rgb(20 26 77 / 0.3); }
   .mini--card img { filter: none; border-radius: 5px; aspect-ratio: 4 / 3; object-fit: cover; }
-  .mini--tl { width: 14vw; left: 5%; top: 18px; rotate: -10deg; }
-  .mini--tr { width: 21vw; right: 3%; top: 26px; rotate: 8deg; }
-  .mini--bl { width: 19vw; left: 6%; bottom: 0; rotate: 6deg; }
-  .mini--br { width: 19vw; right: 6%; bottom: 6px; rotate: -5deg; }
+  .mini--tl { width: 15%; left: 5%; top: 18px; rotate: -10deg; }
+  .mini--tr { width: 22%; right: 3%; top: 26px; rotate: 8deg; }
+  .mini--bl { width: 23%; left: 7%; bottom: -3%; rotate: 6deg; }
+  .mini--br { width: 20%; right: 6%; bottom: 6px; rotate: -5deg; }
   .globe { opacity: 0.8; animation: globe 9s ease-in-out infinite alternate; transform-origin: 300px 150px; }
   @keyframes globe { from { scale: 0.98; } to { scale: 1.02; } }
   .ring {
-    fill: none; stroke: url(#ring); stroke-width: 20; stroke-linecap: butt;
+    fill: none; stroke: url(#ringBack); stroke-width: 20; stroke-linecap: butt;
     opacity: 0.5; mix-blend-mode: multiply;
     stroke-dasharray: 1; stroke-dashoffset: 1;
     animation: brush 1s var(--ease) forwards;
   }
   .ring--back { opacity: 0.38; animation-delay: 0.3s; }
-  .ring--front { animation-delay: 1.2s; }
-  /* A soft highlight that slowly travels around the ring: along the back, then across the front */
-  .sheen {
-    fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round;
-    stroke-dasharray: 0.1 1.9; stroke-dashoffset: 0.1; opacity: 0;
-    animation: sheen 20s linear infinite;
-  }
-  .sheen--back { animation-delay: 2.4s; }
-  .sheen--front { animation-delay: 12.4s; }
-  .sheen--back { --peak: 0.25; }
-  .sheen--front { --peak: 0.45; }
-  @keyframes sheen {
-    0% { stroke-dashoffset: 0.1; opacity: 0; }
-    4% { opacity: var(--peak); }
-    46% { opacity: var(--peak); }
-    50% { opacity: 0; }
-    100% { stroke-dashoffset: -1.9; opacity: 0; }
-  }
-  @media (prefers-reduced-motion: reduce) { .globe { animation: none; } .ring { animation: none; stroke-dashoffset: 0; } .sheen { display: none; } }
+  .ring--front { stroke: url(#ringFront); animation-delay: 1.2s; }
+  @media (prefers-reduced-motion: reduce) { .globe { animation: none; } .ring { animation: none; stroke-dashoffset: 0; } }
   @keyframes brush { to { stroke-dashoffset: 0; } }
-  .hero__role { margin: 34px 0 0; font-size: clamp(16px, 2vw, 19px); color: var(--ink); }
+  .hero__role { margin: 26px 0 0; font-size: clamp(16px, 1.75vw, 20px); font-weight: 500; letter-spacing: 0.01em; color: var(--navy); }
   /* Strategy + Design = the full picture, as tilted ink stamps */
 
 
-  .hero__cta { display: flex; gap: 12px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
+  .hero__cta { display: flex; gap: 12px; justify-content: center; margin-top: 24px; flex-wrap: wrap; }
 
   /* ---- Floating cards ---- */
   .cards { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
   .card, .deck, .cards :global(.hero__badge) { pointer-events: auto; position: absolute; }
   .card {
-    width: clamp(150px, 15vw, 400px); border-radius: 14px;
+    width: clamp(140px, 13.5vw, 320px); border-radius: 14px;
     background: #fff; padding: 6px;
     box-shadow: 0 18px 40px -18px rgb(20 26 77 / 0.35);
     rotate: var(--r);
@@ -245,23 +233,26 @@ const cards = [
   .deck .tip { rotate: -3deg; top: auto; bottom: calc(100% + 10px); }
   .deck .tip::before { top: auto; bottom: -5px; }
   /* Freeform sticker: no frame, the drawing's own white edge carries it */
-  .card--cutout { background: none; padding: 0; box-shadow: none; overflow: visible; border-radius: 0; width: clamp(130px, 12vw, 320px); }
-  .card--wide { width: clamp(180px, 17vw, 440px); }
+  .card--cutout { background: none; padding: 0; box-shadow: none; overflow: visible; border-radius: 0; width: clamp(120px, 10vw, 240px); }
+  .card--wide { width: clamp(170px, 14.5vw, 340px); }
+  .card--flower { width: clamp(150px, 13.5vw, 320px); }
   .card--cutout img { aspect-ratio: auto; object-fit: contain; border-radius: 0; filter: drop-shadow(0 14px 18px rgb(20 26 77 / 0.25)); }
-  .c1 { --r: -8deg; --k: -26; --d: -1s; left: 7%; top: 5%; width: clamp(112px, 10vw, 270px); }
-  .c2 { --r: 6deg; --k: -16; --d: -3s; left: 2%; top: 42%; }
-  .c3 { --r: 7deg; --k: 22; --d: -2s; right: 5%; top: 10%; }
-  .c4 { --r: -4deg; --k: 30; --d: -4s; right: 3%; top: 40%; }
+  /* The flower photo has no sticker edge of its own, so give it a thin white one */
+  .card--flower img, .mini--bl img { filter: drop-shadow(0 0 0.6px #fff) drop-shadow(0 0 0.6px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 14px 18px rgb(20 26 77 / 0.25)); }
+  .c1 { --r: -8deg; --k: -26; --d: -1s; left: 12%; top: 6%; width: clamp(104px, 9vw, 220px); }
+  .c2 { --r: 6deg; --k: -16; --d: -3s; left: 6%; top: 41%; }
+  .c3 { --r: 7deg; --k: 22; --d: -2s; right: 9%; top: 9%; }
+  .c4 { --r: -4deg; --k: 30; --d: -4s; right: 7%; top: 40%; }
   .c4 img { object-position: 50% 30%; }
   @keyframes float { from { transform: translateY(-6px); } to { transform: translateY(8px); } }
 
-  .cards :global(.hero__badge) { left: 9%; bottom: 6%; }
+  .cards :global(.hero__badge) { left: 14%; bottom: 7%; }
   .hero__content :global(.hero__badge--mobile) { display: none; margin: 0 auto 6px; }
 
   /* Music: a photo-real turntable that plays the song when tapped */
   .deck {
-    right: 16%; top: min(calc(40% + clamp(150px, 15vw, 400px) * 0.75 + 72px), calc(100% - clamp(215px, 15.5vw, 310px)));
-    width: clamp(160px, 11vw, 230px); rotate: 3deg;
+    right: 19%; top: min(calc(40% + clamp(140px, 13.5vw, 320px) * 0.75 + 64px), calc(100% - clamp(200px, 14vw, 280px)));
+    width: clamp(150px, 9.5vw, 200px); rotate: 3deg;
     transition: rotate 0.5s var(--ease);
   }
   .deck:hover { rotate: 0deg; }
@@ -274,19 +265,37 @@ const cards = [
   :global(.eq i:nth-child(3)) { background: var(--blue); animation-delay: -0.7s; }
   @keyframes eq { from { height: 3px; } to { height: 12px; } }
 
+  /* iPad (portrait and landscape): same layout as desktop, just scaled down */
   @media (max-width: 1100px) {
-    .c2, .c4 { display: none; }
-    .c1 { top: 4%; } .c3 { top: 4%; }
+    .hero { min-height: min(100svh - 60px, 900px); }
+    .card { width: clamp(118px, 15vw, 170px); }
+    .card--cutout { width: clamp(100px, 12vw, 140px); }
+    .card--wide { width: clamp(140px, 17vw, 190px); }
+    .card--flower { width: clamp(130px, 16vw, 180px); }
+    .c1 { left: 5%; top: 5%; width: clamp(88px, 10.5vw, 120px); }
+    .c2 { left: 3%; top: 40%; }
+    .c3 { right: 4%; top: 6%; }
+    .c4 { right: 3%; top: 40%; }
+    .cards :global(.hero__badge) { left: 6%; bottom: 6%; --size: clamp(140px, 17vw, 190px) !important; }
+    .deck { right: 7%; top: auto; bottom: 7%; width: clamp(120px, 14vw, 160px); }
+    .deck :global(.tt) { grid-template-columns: minmax(0, 1fr); }
+    .deck :global(.tt__cap) { font-size: 11px; white-space: normal; flex-wrap: wrap; justify-content: center; text-align: center; gap: 2px 6px; }
+    .deck :global(.tt__hint) { font-size: 10px; text-align: center; }
+    .saturn { width: clamp(460px, 62vw, 640px); }
+    .name__art { width: clamp(300px, 46vw, 470px); }
   }
-  @media (max-width: 860px) {
+  @media (max-width: 767px) {
     .cards { display: none; }
     .hero__content :global(.hero__badge--mobile) { display: block; margin: 44px auto 0; }
     .mini { display: block; }
-    .orbit { padding: 64px 0 84px; }
+    .orbit { padding: 18% 0 24%; }
     .arc { width: 240px; }
     h1 { font-size: 2.6rem; }
-    .saturn { width: 96%; }
-    .hero__role { margin-top: 26px; font-size: 15px; }
+    .saturn { width: min(92vw, 520px); }
+    .hero__content { width: 100%; }
+    .orbit { width: min(100%, 620px); margin-inline: auto; }
+    .name__art { width: min(80vw, 360px); }
+    .hero__role { margin-top: 22px; font-size: 16px; }
     .hero__cta { margin-top: 22px; }
     .hero { min-height: auto; padding-top: 48px; }
     .aurora { opacity: 0.45; filter: blur(40px); }
@@ -380,4 +389,12 @@ const cards = [
   };
   boot();
   document.addEventListener('astro:page-load', boot);
+
+  // The ring's colors drift around it; hold them still for people who ask for less motion.
+  const still = () => {
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.querySelectorAll<SVGSVGElement>('.saturn').forEach((s) => { s.pauseAnimations(); s.setCurrentTime(0); });
+  };
+  still();
+  document.addEventListener('astro:page-load', still);
 </script>

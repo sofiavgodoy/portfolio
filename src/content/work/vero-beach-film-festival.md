@@ -3,7 +3,7 @@ title: "Vero Beach Film Festival"
 kicker: "The Agency at UF · Market research & brand strategy"
 disciplines: ["strategy"]
 year: "2026"
-summary: "Audience research and brand strategy to bring Gen Z moviegoers and emerging filmmakers to a coastal film festival."
+summary: "I researched audiences, competitors and brand positioning to help a coastal film festival bring in Gen Z moviegoers and emerging filmmakers."
 card: "Brand strategy to bring Gen Z to a coastal film festival."
 role: "Data Analyst"
 org: "The Agency at UF"

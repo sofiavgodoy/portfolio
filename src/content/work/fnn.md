@@ -3,8 +3,8 @@ title: "Fire Neural Network"
 kicker: "Website redesign · Product design, UX/UI & brand"
 disciplines: ["ux", "visual"]
 year: "2025"
-summary: "Redesigned FNN's website after a rebrand so it speaks to utility companies as well as wildfire agencies — researched, tested with 25 people, and shipped live in two months."
-card: "Tested with 25 people and live in two months."
+summary: "I redesigned FNN's website after its rebrand so it speaks to utility companies, not just wildfire agencies. We researched, tested with about 25 people and shipped it live in two months."
+card: "Tested with about 25 people and live in two months."
 role: "Marketing and Design Intern"
 org: "Fire Neural Network"
 logo: "/images/logos/li/fnn.webp"
@@ -109,7 +109,7 @@ The redesign went from first research in March 2025 to a live website in May 202
 <div><b>+120%</b><span>engagement from the social campaigns I made</span></div>
 </div>
 
-> “Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand development.”
+> “Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand&nbsp;development.”
 >
 > **Caroline Comeau, MBA**, Co-Founder & CCO of FNN, Forbes 30 Under 30
 

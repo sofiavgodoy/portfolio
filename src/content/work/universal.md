@@ -3,7 +3,7 @@ title: "Universal Destinations & Experiences"
 kicker: "Digital Asset Librarian Intern · Global Brand & Commercial"
 disciplines: ["strategy", "ux"]
 year: "2026"
-summary: "Researched 35 years of Halloween Horror Nights imagery and filled about 35 asset requests for teams around the world from a library of 8M+ assets."
+summary: "As a Digital Asset Librarian intern, I found Halloween Horror Nights imagery from every year since 1991 and filled about 35 asset requests for teams worldwide, from a library of 8M+ assets."
 card: "35 years of Halloween Horror Nights imagery, from 8M+ assets."
 role: "Digital Asset Librarian"
 org: "Universal Destinations & Experiences"

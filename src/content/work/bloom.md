@@ -3,7 +3,7 @@ title: "Bloom"
 kicker: "Design-A-thon · Runner-up, Best Design"
 disciplines: ["ux", "visual"]
 year: "2025"
-summary: "A 24-hour prototype that connects students with cleanups, climate events, and civic action — runner-up for Best Design."
+summary: "My partner and I designed a 24-hour prototype that connects students with cleanups, climate events and civic action. It won runner-up for Best Design."
 card: "24-hour prototype for campus civic action. Runner-up, Best Design."
 role: "Designer"
 org: "UF Design-A-thon"
@@ -12,7 +12,7 @@ order: 5
 cover: "/images/bloom/cover.webp"
 brief:
   who: "UF Design-A-thon, with my design partner."
-  what: "Designer on a 24-hour prototype."
+  what: "Designer on a 24-hour prototype. I designed most of the pages, including the home page, news page and chat section."
   when: "2025"
   where: "University of Florida, Gainesville"
   why: "The brief: design a platform that serves a community purpose or unites students on campus."
@@ -57,7 +57,7 @@ At Gator User Design's Design-A-thon, the brief was to create an online platform
 
 ## What students wished campus had
 
-We split up the pages, planned in Figma and FigJam, and researched Gainesville's needs by asking students what they wished was available on campus.
+We split up the pages, and I took most of them, including the home page, news page and chat section. We planned in Figma and FigJam and researched Gainesville's needs by asking students what they wished was available on campus.
 
 ![Bloom mood board and planning in FigJam](/images/bloom/02.webp)
 
@@ -65,7 +65,7 @@ We split up the pages, planned in Figma and FigJam, and researched Gainesville's
 
 ## Full pages and a prototype in one sprint
 
-In the 24-hour sprint we designed a full set of pages and a clickable prototype to present.
+In the 24-hour sprint we designed a full set of pages and a clickable prototype to present. Most of the pages, including the home, news and chat screens, were mine.
 
 <div class="gallery gallery--slides gallery--compact">
 

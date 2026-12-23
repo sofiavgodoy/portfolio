@@ -3,7 +3,7 @@ title: "Cordelia Biosciences"
 kicker: "Class consulting project · Social media strategy · Class winner"
 disciplines: ["strategy", "visual"]
 year: "2026"
-summary: "A first-year social media strategy for a UF-born biotech startup, built by a team of six. Our plan to make “Blue Chemistry” understandable won the class."
+summary: "With a team of six, I built a first-year social media strategy that makes a UF biotech startup's “Blue Chemistry” easy to understand. Our plan won the class."
 card: "Social media strategy for a UF biotech startup. Class winner."
 role: "Social Media Marketing Consultant"
 org: "Cordelia"

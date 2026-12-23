@@ -3,7 +3,7 @@ title: "L'Oréal Brandstorm"
 kicker: "Brandstorm 2026 · Social listening & accessibility research"
 disciplines: ["strategy", "ux"]
 year: "2026"
-summary: "“Luxury Without Barriers”: a fragrance concept with Braille, tactile identifiers, and audio storytelling so visually impaired consumers can choose and use fragrance on their own."
+summary: "“Luxury Without Barriers”: our L'Oréal Brandstorm concept uses Braille, tactile identifiers and audio storytelling so visually impaired people can choose and use fragrance on their own."
 card: "An accessible fragrance concept for visually impaired consumers."
 role: "Team Member"
 org: "L’Oréal Brandstorm 2026"
@@ -12,7 +12,7 @@ order: 3.5
 cover: "/images/loreal/cover.webp"
 brief:
   who: "L'Oréal Brandstorm 2026, with teammates Christina H. Cho and Stephanie Zhao."
-  what: "Team member: social listening and accessibility research."
+  what: "Team member: I did much of the research, including social listening, and brainstormed what to create with my teammates."
   when: "2026"
   where: "Remote, outside of class, with teammates from The Agency at UF"
   why: "Many visually impaired consumers struggle to identify or use a fragrance on their own."
@@ -38,7 +38,7 @@ team: "Christina H. Cho, Stephanie Zhao and me, from The Agency at UF."
 
 ## A sustainable, accessible fragrance
 
-My team entered L'Oréal Brandstorm 2026. The challenge was to create an innovative fragrance idea that would be sustainable and accessible.
+My team entered L'Oréal Brandstorm 2026. The challenge was to create an innovative fragrance idea that would be sustainable and accessible. I took on a lot of the research and brainstormed with my teammates about what we should create.
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">The problem</span></div>
 

@@ -3,7 +3,7 @@ title: "choco_chips"
 kicker: "Founder · Depop & eBay resale shops"
 disciplines: ["strategy"]
 year: "2023"
-summary: "Two resale shops grown to 1,000+ followers through product photography, pricing, and audience targeting."
+summary: "I've run my own resale shops on Depop and eBay since 2020, growing to 1,000+ followers with a 65% sell-through rate through pricing, product photos and audience targeting."
 card: "Two resale shops grown to 1,000+ followers."
 role: "E-Commerce Seller"
 org: "Depop & eBay resale shops"

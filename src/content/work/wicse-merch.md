@@ -3,7 +3,7 @@ title: "WiCSE Merch"
 kicker: "Merch Chair · UF Women in Computer Science & Engineering"
 disciplines: ["visual", "strategy"]
 year: "2026"
-summary: "Designed WiCSE's 2026–27 club t-shirt from first sketch to final print, helped make matching phone charms, and modeled it in the launch photoshoot."
+summary: "As Merch Chair, I designed WiCSE's 2026–27 club t-shirt from first sketch to final print, helped make matching phone charms, and modeled it in the launch shoot."
 card: "Club t-shirt and phone charms, from first sketch to launch."
 role: "Merchandise Chair"
 org: "UF Women in Computer Science & Engineering"
@@ -27,8 +27,6 @@ lenses:
       text: "Shirts were free for members with 4+ points, which rewarded people for coming to events."
     - label: "Rollout"
       text: "A styled photoshoot, where I was one of the models, then pickup at GBM 3 on November 3."
-    - label: "Result"
-      text: "About 200 shirts went out to members."
   designer:
     - label: "Design"
       text: "Original t-shirt illustration and layout, credited “designed by Sofia Godoy” in the launch posts."

@@ -3,7 +3,7 @@ title: "GUD Social Media"
 kicker: "Social Media Director · UF's UX/UI club"
 disciplines: ["visual", "strategy"]
 year: "2025"
-summary: "Templates, collab posts, and analytics-driven content for UF's user design club."
+summary: "As Social Media Director for UF's user design club, I built templates, collab posts and analytics-driven content that reached about 126K Instagram views in one month."
 card: "126K Instagram views in a month for UF's design club."
 role: "Social Media Director"
 org: "Gator User Design"

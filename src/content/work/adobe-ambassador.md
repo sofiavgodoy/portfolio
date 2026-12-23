@@ -3,7 +3,7 @@ title: "Adobe Student Ambassador"
 kicker: "Adobe · Campus ambassador team at UF"
 disciplines: ["strategy", "visual"]
 year: "2026"
-summary: "Planning and running Adobe workshops and events for UF students with my ambassador team, from a portfolio workshop to Adobe Bingo and a MAX keynote watch party. Next semester I'll be the team's Vice President."
+summary: "I plan and run Adobe workshops and events for UF students with my ambassador team, from a portfolio workshop to Adobe Bingo and a MAX keynote watch party. Next semester I step up as Vice President."
 card: "Workshops and campus events for Adobe at UF. Incoming Vice President."
 role: "Adobe Student Ambassador"
 org: "Adobe"
@@ -17,7 +17,7 @@ brief:
   what: "Student Ambassador: planning and running Adobe workshops and campus events with my team."
   when: "Oct 2026 – present"
   where: "University of Florida, Gainesville"
-  why: "Bring Adobe tools to UF students."
+  why: "Bring Adobe tools to UF students. The hard part was getting people in the door and coordinating with a lot of ambassadors."
   result: "A portfolio workshop, Adobe Bingo, an Adobe Student Spaces event with Her Campus and a MAX keynote watch party. I'm the team's incoming Vice President."
 lenses:
   strategist:
@@ -25,6 +25,8 @@ lenses:
       text: "Adobe Student Ambassador at the University of Florida, working with a team of ambassadors to bring Adobe tools to students."
     - label: "Events"
       text: "Workshops and campus events, including a portfolio workshop, Adobe Bingo, an Adobe Student Spaces event with Her Campus, and a watch party for the Adobe MAX keynote."
+    - label: "The challenge"
+      text: "Getting students in the door, and coordinating events across a large team of ambassadors."
     - label: "Next"
       text: "I'll be the ambassador team's Vice President next semester."
   designer:
@@ -42,6 +44,8 @@ story: true
 ## Bringing Adobe tools to UF students
 
 I'm an Adobe Student Ambassador at UF. With my ambassador team, I plan and run workshops and events that show students how Adobe's tools can help with classes, portfolios and side projects. Next semester I'll be the team's Vice President.
+
+The hardest part has been getting students in the door and coordinating with a lot of ambassadors at once, but the results were worth it.
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Workshop</span></div>
 

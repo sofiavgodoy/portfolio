@@ -3,7 +3,7 @@ title: "UF Office of Research"
 kicker: "UX/UI Designer · UF College of Medicine Office of Research"
 disciplines: ["ux", "visual", "strategy"]
 year: "2026"
-summary: "Designing web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute, starting with the IC3 Hackathon 2026 page that about 17 teams applied through."
+summary: "I design web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute. My first, the IC3 Hackathon 2026 page, took about two weeks, and about 17 teams applied through it."
 card: "Designed the IC3 Hackathon page in about two weeks. About 17 teams applied."
 role: "UX/UI Designer"
 org: "UF College of Medicine Office of Research"
@@ -77,7 +77,13 @@ I designed the page in WordPress, shared drafts with the team, and applied their
 
 I also refined the AI Passport site in Elementor, so its layout and content feel consistent with the institute's other pages.
 
-<div class="chap"><span class="chap__n">05</span><span class="chap__t">Behind the camera</span></div>
+<div class="chap"><span class="chap__n">05</span><span class="chap__t">Internal tools</span></div>
+
+## Designing screens with a second team
+
+I also work with a second team in the department. I design screens in Figma for internal portal dashboards, and I work alongside the developers who build them. The portals are private, so I can't show them here, but I've been learning a lot from this work.
+
+<div class="chap"><span class="chap__n">06</span><span class="chap__t">Behind the camera</span></div>
 
 ## Photographing the institute's AI events
 
