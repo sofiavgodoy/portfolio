@@ -137,9 +137,58 @@ export const ambassador = [
   },
 ];
 
-export const offTheClock = ['Junk journaling', 'Art', 'Movies', 'Gaming', 'Thrifting'];
+// ---------- About page ----------
+export const aboutBio = [
+  'I’m a marketer, a UX/UI designer and an immigrant who calls both Venezuela and Miami home. I’m fluent in Spanish and English.',
+  'I like turning research into something people can see and use. Right now I design web pages for UF’s College of Medicine Office of Research and analyze data for The Agency at UF.',
+  'I’m looking for a team in entertainment, fashion, tech or health where the work makes people’s lives easier. I care about ethical companies and sustainable practices, and I want what I make to help people.',
+  'I’m grateful for the school, clubs and teammates who helped me get this far, and I’m excited to keep growing with my next team.',
+];
 
-// Spotify album from the old Framer hero (Tame Impala, The Slow Rush), shown on About.
+// Photo rows on the About page. `ar` is the photo's shape (width ÷ height).
+export const roots = [
+  { src: '/images/about/me/avila.webp', alt: 'El Ávila mountain rising over Caracas', caption: 'El Ávila, Caracas', ar: 1.5 },
+  {
+    src: '/images/about/me/angel-falls.webp', alt: 'Angel Falls in the morning light, above the clouds and the jungle', caption: 'Angel Falls, Venezuela', ar: 1.5,
+    // Free to use with credit (Creative Commons), so keep the credit line
+    credit: { name: 'Jeanpaul Razzouk', href: 'https://commons.wikimedia.org/wiki/File:Angel_Falls_in_the_morning_light.jpg', license: 'CC BY 3.0', licenseHref: 'https://creativecommons.org/licenses/by/3.0/' },
+  },
+  { src: '/images/about/me/miami-skyline.webp', alt: 'Miami high-rises over the water at sunset', caption: 'Miami at sunset', ar: 0.95 },
+  { src: '/images/about/me/miami-palms.webp', alt: 'A tall white sculpture of a face among palm trees in Miami', caption: 'Miami palm trees', ar: 0.8 },
+];
+
+export const outside = {
+  text: [
+    'I volunteer with the Humane Society of North Central Florida, and I love therapeutic gardening.',
+    'The rest of the time I’m junk journaling, making art, thrifting, or doing one of the things below.',
+  ],
+  photos: [
+    { src: '/images/about/me/shelter-kitten.webp', alt: 'Holding a gray kitten while a visitor pets it', caption: 'Shelter volunteering', ar: 0.77 },
+    { src: '/images/about/me/gardening.webp', alt: 'Hands potting seedlings at a table full of plants', caption: 'Therapeutic gardening', ar: 1.17 },
+    { src: '/images/about/me/greenhouse.webp', alt: 'Sunlight in a greenhouse full of plants', caption: 'The greenhouse', ar: 0.77 },
+  ],
+};
+
+export const favorites = {
+  letterboxd: 'https://boxd.it/7BRGx',
+  films: [
+    { title: 'Parasite', src: '/images/about/me/film-parasite.webp' },
+    { title: 'Legally Blonde', src: '/images/about/me/film-legally-blonde.webp' },
+    { title: 'The Hunger Games: Mockingjay Part 2', src: '/images/about/me/film-mockingjay.webp' },
+    { title: 'The Princess and the Frog', src: '/images/about/me/film-princess-frog.webp' },
+  ],
+  games: ['Resident Evil', 'Valorant', 'Animal Crossing', 'Hogwarts Legacy', 'The Legend of Zelda', 'Until Dawn'],
+  // From Spotify Wrapped
+  albums: [
+    { title: 'My 21st Century Blues', artist: 'RAYE' },
+    { title: 'Imaginal Disk', artist: 'Magdalena Bay' },
+    { title: 'THIS MUSIC MAY CONTAIN HOPE.', artist: 'RAYE' },
+    { title: 'Alligator Bites Never Heal', artist: 'Doechii' },
+    { title: 'Back To Black', artist: 'Amy Winehouse' },
+  ],
+};
+
+// Spotify album from the old Framer hero (Tame Impala, The Slow Rush).
 // The turntable plays `track` (Let It Happen, from Currents).
 export const onRepeat = {
   title: 'The Slow Rush',
