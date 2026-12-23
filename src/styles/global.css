@@ -74,9 +74,6 @@ p { text-wrap: pretty; }
 /* Desktop and iPad: slightly smaller text and pictures, keeping the white space */
 @media (min-width: 768px) {
   body { font-size: 16.5px; }
-  .prose { max-width: 700px; }
-  .prose > p:has(> img), .prose > .gallery, .prose > .embed { width: min(1040px, 100vw - 2 * var(--gutter)); }
-  .cs--story .prose > p:has(> img) > img { max-height: min(68vh, 700px); }
 }
 
 :focus-visible { outline: 2px solid var(--lilac-ink); outline-offset: 3px; border-radius: 6px; }
@@ -316,14 +313,14 @@ p { text-wrap: pretty; }
 .lightbox[data-tall='true'] img { max-height: none; width: min(720px, 86vw); max-width: none; }
 
 /* ---------- Story case studies: numbered chapters that read top to bottom ---------- */
-.prose > .chap { display: flex; align-items: baseline; gap: 14px; margin-top: clamp(72px, 11vw, 130px); scroll-margin-top: 96px; }
+.prose .chap { display: flex; align-items: baseline; gap: 14px; margin-top: clamp(72px, 11vw, 130px); scroll-margin-top: 96px; }
 .prose > .chap:first-child { margin-top: 0; }
 .chap__n {
   font-family: var(--serif); font-style: italic; font-size: clamp(2.3rem, 4.8vw, 3.4rem); line-height: 0.9;
   background: linear-gradient(135deg, var(--pink), var(--lilac) 70%); -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .chap__t { font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--lilac-ink); }
-.prose > .chap + h2 { margin-top: 8px; font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.15; max-width: 22ch; }
+.prose .chap + h2 { margin-top: 8px; font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.15; max-width: 22ch; }
 .prose > h2 + p { margin-top: 0.8em; font-size: clamp(17px, 1.9vw, 19px); line-height: 1.6; }
 /* A row of big numbers for the result */
 .prose > .stats {
@@ -341,8 +338,8 @@ p { text-wrap: pretty; }
 @media (max-width: 760px) { .cs--story .prose .split, .cs--story .prose .split--flip { grid-template-columns: 1fr; } }
 /* Chapter list that follows you down the page on wide screens */
 .chapnav { display: none; }
-@media (min-width: 1320px) {
-  .chapnav { display: block; position: fixed; left: max(20px, calc((100vw - 1120px) / 2 - 190px)); top: 50%; translate: 0 -50%; width: 170px; z-index: 5; opacity: 0; transition: opacity 0.4s; pointer-events: none; }
+@media (min-width: 1400px) {
+  .chapnav { display: block; position: fixed; left: max(14px, calc((100vw - 1040px) / 2 - 190px)); top: 50%; translate: 0 -50%; width: 150px; z-index: 5; opacity: 0; transition: opacity 0.4s; pointer-events: none; }
   .chapnav.is-on { opacity: 1; pointer-events: auto; }
   .chapnav ol { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--line); display: grid; gap: 12px; }
   .chapnav a { position: relative; display: block; font-size: 13px; line-height: 1.3; color: var(--muted); text-decoration: none; transition: color 0.3s; }
@@ -388,4 +385,34 @@ p { text-wrap: pretty; }
   .flow__steps { grid-template-columns: 1fr; padding: 0 0 0 30px; gap: 20px; }
   .flow__steps::before { left: 6px; right: auto; top: 0; bottom: 0; width: 2px; height: auto; background: linear-gradient(180deg, var(--pink), var(--lilac)); }
   .flow__steps li::before { left: -30px; top: 6px; }
+}
+
+/* Story pages share one width: the cover, the reference card and the pictures line up,
+   and the text starts on that same left edge instead of sitting in its own indented column. */
+.cs--story { --cs-wide: 1120px; --cs-text: 720px; }
+@media (min-width: 1400px) { .cs--story { --cs-wide: 1040px; } }
+.cs--story .prose { max-width: var(--cs-wide); }
+.cs--story .prose > * { max-width: var(--cs-text); }
+.cs--story .prose > :is(p:has(> img), .gallery, .embed, .mails, .stats, .split, .pillars, .hhn, .flow) { width: 100%; max-width: none; margin-left: 0; translate: none; transform: none; }
+.cs--story .prose > p:has(> img) { text-align: left; }
+.cs--story .prose > p:has(> img) > img { margin-inline: 0; max-height: min(84vh, 720px); }
+.cs--story .prose > .cap, .cs--story .prose > .wordmark { text-align: left; }
+.cs--story .prose > .wordmark img { margin-inline: 0; }
+.cs--story .prose > :is(.stats, .hhn, .mails--two) { max-width: 860px; }
+.cs--story .prose > .gallery--three { max-width: 980px; }
+.cs--story .stats b { font-size: clamp(1.8rem, 3vw, 2.2rem); }
+/* A portrait photo beside its chapter */
+.cs--story .prose > .split--photo { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); margin-top: clamp(50px, 7vw, 84px); }
+.cs--story .prose > .split--photo:first-child { margin-top: 0; }
+.split--photo .chap { margin: 0; }
+.split--photo h2 + p { margin: 0.8em 0 0; font-size: clamp(17px, 1.9vw, 19px); line-height: 1.6; }
+.split--photo > p > img { width: 100%; max-height: 560px; object-fit: cover; }
+/* Four portrait photos in a row (two by two on phones) */
+.prose .gallery.gallery--photos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.prose .gallery--photos img { aspect-ratio: 3 / 4; object-fit: cover; }
+/* The emails become a sideways swipe strip here, so let them reach the screen edges */
+@media (max-width: 860px) { .cs--story .prose > .mails--two { width: 100vw; max-width: none; margin-left: calc(-1 * var(--gutter)); } }
+@media (max-width: 760px) {
+  .cs--story .prose > .split--photo { grid-template-columns: 1fr; }
+  .prose .gallery.gallery--photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

@@ -53,14 +53,14 @@ const featured = work.filter((p) => p.data.featured);
   .intro { padding: clamp(36px, 6vw, 64px) var(--gutter) clamp(8px, 2vw, 16px); }
   .intro p { text-wrap: balance; max-width: 62ch; margin: 0 auto; text-align: center; font-size: clamp(1.02rem, 1.6vw, 1.15rem); line-height: 1.7; color: var(--ink); }
   .intro__hi { display: block; margin-bottom: 6px; font-family: var(--serif); font-style: italic; font-size: clamp(1.5rem, 2.8vw, 2rem); color: var(--navy); }
-  .peek { padding-top: 20px; }
+  .peek { padding-top: clamp(40px, 6vw, 76px); }
   .peek__title {
     text-align: center; font-family: var(--serif); font-style: italic;
     font-size: clamp(1.3rem, 2.4vw, 1.7rem); color: var(--navy); margin: 0 0 22px;
   }
   .more { text-align: center; margin-top: 40px; }
   #work { padding-bottom: clamp(32px, 5vw, 64px); }
-  .kind { text-align: center; padding: 40px 0 70px; }
+  .kind { text-align: center; padding: 8px 0 70px; }
   .kind__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; max-width: 960px; margin: 22px auto 0; text-align: left; }
   .kind__card { margin: 0; padding: 26px 28px; background: #fff; border-radius: 18px; box-shadow: 0 10px 30px -18px rgba(40, 30, 90, 0.35); }
   .kind__card blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-size: 1.05rem; line-height: 1.55; color: var(--navy); }

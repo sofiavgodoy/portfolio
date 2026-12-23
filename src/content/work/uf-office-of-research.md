@@ -42,13 +42,20 @@ lenses:
       text: "WordPress and Elementor."
 ---
 
+<div class="split split--photo">
+<div>
+
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>
 
 ## Designing for a medical research office
 
 Since October 2026 I've worked part-time as a UX/UI Designer for the UF College of Medicine Office of Research. I design web pages and internal portals for the Office of Research and the AI for Health Institute, and I help with the institute's marketing.
 
+</div>
+
 ![Sofia at the Office of Research front desk on her first day, under a "Welcome, Sofia Godoy!" screen](/images/uf-research/cover.webp)
+
+</div>
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">The challenge</span></div>
 

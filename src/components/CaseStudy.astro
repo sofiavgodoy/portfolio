@@ -73,6 +73,7 @@ const { back, kicker, title, summary, list = [], meta, cover, next, lenses, jour
     background: var(--surface);
   }
   .cs__cover { position: relative; }
+  .cs--story :is(.cs__cover, .cs__next) { max-width: var(--cs-wide); }
   /* Playground pieces get taped into the page like a polaroid */
   .cs--journal .cs__cover { width: min(760px, 100% - 2 * var(--gutter)); }
   .cs--journal .cs__cover img {

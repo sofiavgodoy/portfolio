@@ -11,6 +11,10 @@ export default defineConfig({
   site,
   base,
   prefetch: true,
+  // Old addresses of pages that moved, so shared links keep working.
+  redirects: {
+    '/work/jellycat-passport': `${base}/playground/jellycat-passport/`,
+  },
   markdown: {
     rehypePlugins: [[rehypeBase, { base }]],
   },

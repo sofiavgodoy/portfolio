@@ -251,11 +251,14 @@ const cards = [
 
   /* Music: a photo-real turntable that plays the song when tapped */
   .deck {
-    right: 19%; top: min(calc(40% + clamp(140px, 13.5vw, 320px) * 0.75 + 64px), calc(100% - clamp(200px, 14vw, 280px)));
-    width: clamp(150px, 9.5vw, 200px); rotate: 3deg;
+    right: 12.5%; top: min(calc(40% + clamp(140px, 13.5vw, 320px) * 0.75 + 92px), calc(100% - clamp(196px, 13.5vw, 240px)));
+    width: clamp(132px, 9.5vw, 170px); rotate: 3deg;
     transition: rotate 0.5s var(--ease);
   }
   .deck:hover { rotate: 0deg; }
+  /* The song title may be wider than the record player, but must not stretch it */
+  .deck :global(.tt) { grid-template-columns: minmax(0, 1fr); }
+  .deck :global(.tt__hint) { white-space: nowrap; }
   .deck :global(.eq i) { animation-play-state: paused; }
   .deck :global(.is-playing .eq i) { animation-play-state: running; }
 
@@ -277,8 +280,7 @@ const cards = [
     .c3 { right: 4%; top: 6%; }
     .c4 { right: 3%; top: 40%; }
     .cards :global(.hero__badge) { left: 6%; bottom: 6%; --size: clamp(140px, 17vw, 190px) !important; }
-    .deck { right: 7%; top: auto; bottom: 7%; width: clamp(120px, 14vw, 160px); }
-    .deck :global(.tt) { grid-template-columns: minmax(0, 1fr); }
+    .deck { right: 6%; top: auto; bottom: 5%; width: clamp(104px, 12vw, 132px); }
     .deck :global(.tt__cap) { font-size: 11px; white-space: normal; flex-wrap: wrap; justify-content: center; text-align: center; gap: 2px 6px; }
     .deck :global(.tt__hint) { font-size: 10px; text-align: center; }
     .saturn { width: clamp(460px, 62vw, 640px); }

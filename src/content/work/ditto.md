@@ -62,8 +62,15 @@ Here's my TikTok, where the Ditto videos live. Scroll through it here or open it
 
 ![My TikTok profile, sofia_gator](/images/ditto/01.webp)
 
+<div class="split split--photo">
+<div>
+
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">On campus</span></div>
 
 ## Handing out Ditto cards
 
+</div>
+
 ![Handing out Ditto cards on campus with friends](/images/ditto/campus.webp)
+
+</div>

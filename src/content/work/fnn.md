@@ -129,10 +129,6 @@ I worked heavily on the rebrand as part of the team: the move to the FNN lightni
 
 ![Brand guidelines: color palette, FNN blue, black and white](/images/fnn/brand-palette.webp)
 
-![Brand guidelines: primary typography, Montserrat](/images/fnn/brand-typography.webp)
-
-![Brand guidelines: photography principles](/images/fnn/brand-photography.webp)
-
 </div>
 
 <div class="chap"><span class="chap__n">08</span><span class="chap__t">Social</span></div>
@@ -168,10 +164,17 @@ I designed FNN's monthly newsletters in Figma with Luis Pagan, Nicole Williams a
 <figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">After the rebrand</span></div><div class="mail__subj">Verizon-MIT Disaster Resilience Award</div><div class="mail__body" tabindex="0" aria-label="Verizon-MIT Disaster Resilience Award, scrollable"><img src="/portfolio/images/fnn/newsletter-latest-a.webp" alt="Recent FNN newsletter: Verizon-MIT Disaster Resilience Award, growth in the South, 40 Under 40, FNN Wildfire Hub and FountaiNN picks" loading="lazy" decoding="async" /></div><figcaption>After the rebrand: the new FNN mark, with the Verizon x MIT Solve prize as the lead story.</figcaption></figure>
 </div>
 
+<div class="split split--photo">
+<div>
+
 <div class="chap"><span class="chap__n">10</span><span class="chap__t">Out in the field</span></div>
 
 ## Representing FNN at Women in Tech
 
 FNN sent me to the Women in Tech & Entrepreneurship 2026 conference, and I wrote about it for the company blog. [Read my post on the FNN blog →](https://www.fireneuralnetwork.com/fountainn/blog/FNN_Women_In_Tech_Entrepreneurship)
 
+</div>
+
 ![With the FNN team at the Women in Tech & Entrepreneurship 2026 Awards Party](/images/fnn/women-in-tech-awards.webp)
+
+</div>

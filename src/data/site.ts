@@ -107,34 +107,10 @@ export const cameraRoll: { src: string; caption: string }[] = [
   { src: '/images/camera-roll/02.webp', caption: 'GHC 2025' },
   { src: '/images/camera-roll/04.webp', caption: 'Microsoft' },
   { src: '/images/camera-roll/05.webp', caption: 'IAAPA Expo' },
-  { src: '/images/camera-roll/06.webp', caption: 'Adobe portfolio workshop' },
   { src: '/images/camera-roll/dssd-meeting.webp', caption: 'DSSD meeting' },
   { src: '/images/camera-roll/women-in-tech-awards.webp', caption: 'Women in Tech & Entrepreneurship 2026, with FNN' },
   { src: '/images/camera-roll/sport-media-technology.webp', caption: 'Sport Media Technology visit, Jacksonville' },
   { src: '/images/camera-roll/07.webp', caption: 'Chick-fil-A' },
-  { src: '/images/camera-roll/12.webp', caption: 'Universal' },
-  { src: '/images/camera-roll/13.webp', caption: 'Universal' },
-];
-
-// Smaller brand ambassador roles, shown on the About page.
-// TODO(Sofia): fill in what you did for each one.
-export const ambassador = [
-  {
-    brand: 'Princess Polly',
-    role: 'Brand Ambassador',
-    text: 'I share Princess Polly outfits and my student discount code with my followers.',
-    img: '/images/princess-polly/01.webp',
-    alt: 'Princess Polly post by Sofia',
-    href: 'https://www.instagram.com/sofiavgodoy/',
-  },
-  {
-    brand: 'Adobe',
-    role: 'Student Ambassador · incoming Vice President',
-    text: 'I plan and run Adobe workshops and campus events for UF students with my ambassador team, and I design the flyers, like this one for Student Spaces.',
-    img: '/images/adobe/student-spaces-flyer.webp',
-    alt: 'Adobe Student Spaces event flyer I designed',
-    href: '/work/adobe-ambassador',
-  },
 ];
 
 // ---------- About page ----------
@@ -145,16 +121,17 @@ export const aboutBio = [
   'I’m grateful for the school, clubs and teammates who helped me get this far, and I’m excited to keep growing with my next team.',
 ];
 
-// Photo rows on the About page. `ar` is the photo's shape (width ÷ height).
+// Photo rows on the About page. The home photos are all the same size;
+// in `outside`, `ar` is the photo's shape (width ÷ height).
 export const roots = [
-  { src: '/images/about/me/avila.webp', alt: 'El Ávila mountain rising over Caracas', caption: 'El Ávila, Caracas', ar: 1.5 },
+  { src: '/images/about/me/avila.webp', alt: 'El Ávila mountain rising over Caracas', caption: 'El Ávila, Caracas' },
   {
-    src: '/images/about/me/angel-falls.webp', alt: 'Angel Falls in the morning light, above the clouds and the jungle', caption: 'Angel Falls, Venezuela', ar: 1.5,
+    src: '/images/about/me/angel-falls.webp', alt: 'Angel Falls in the morning light, above the clouds and the jungle', caption: 'Angel Falls, Venezuela',
     // Free to use with credit (Creative Commons), so keep the credit line
     credit: { name: 'Jeanpaul Razzouk', href: 'https://commons.wikimedia.org/wiki/File:Angel_Falls_in_the_morning_light.jpg', license: 'CC BY 3.0', licenseHref: 'https://creativecommons.org/licenses/by/3.0/' },
   },
-  { src: '/images/about/me/miami-skyline.webp', alt: 'Miami high-rises over the water at sunset', caption: 'Miami at sunset', ar: 0.95 },
-  { src: '/images/about/me/miami-palms.webp', alt: 'A tall white sculpture of a face among palm trees in Miami', caption: 'Miami palm trees', ar: 0.8 },
+  { src: '/images/about/me/miami-skyline.webp', alt: 'Miami high-rises over the water at sunset', caption: 'Miami at sunset' },
+  { src: '/images/about/me/miami-palms.webp', alt: 'A tall white sculpture of a face among palm trees in Miami', caption: 'Miami palm trees' },
 ];
 
 export const outside = {
