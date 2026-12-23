@@ -117,8 +117,8 @@ export const cameraRoll: { src: string; caption: string }[] = [
 export const aboutBio = [
   'I’ve always been curious about the world and the people in it. What I love most is finding the problems people run into, then using strategy and design to solve them. I test what I make, and I always look for a way to make it better.',
   'Even with AI everywhere, I believe design should be made for humans, because they’re the ones who use it. That’s what drew me to research and UX/UI design, where I can make things that are both efficient and beautiful.',
-  'I’m an immigrant who calls both Venezuela and Miami home, and I’m fluent in Spanish and English. Having two homes means a lot to me, and I believe the best ideas come from people with different backgrounds learning from each other.',
-  'Today, I design web pages for UF’s College of Medicine Office of Research and I’m a Research Lead at The Agency at UF. Because I care about the environment, I co-founded Data Science for Sustainable Development at UF. I also love bringing joy to people, which led me to intern at Universal Destinations & Experiences last summer.',
+  'I’m an immigrant who calls both Venezuela and Miami home, and I’m fluent in Spanish and English. I value diversity, and I enjoy learning from people whose backgrounds and experiences are different from mine.',
+  'Today, I design web pages for UF’s College of Medicine Office of Research and I’m a Data Analyst and incoming Research Lead at The Agency at UF. Because I care about the environment, I co-founded Data Science for Sustainable Development at UF. I also love bringing joy to people, which led me to intern at Universal Destinations & Experiences last summer.',
   'I’m looking for a team in entertainment, fashion or tech that cares about ethics, sustainability and making people’s lives easier and more enjoyable. I’m also open to freelance and consulting work.',
   'I’m grateful for the school, clubs and teammates who helped me get this far, and I can’t wait to see where I grow next!',
 ];
