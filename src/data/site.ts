@@ -115,10 +115,12 @@ export const cameraRoll: { src: string; caption: string }[] = [
 
 // ---------- About page ----------
 export const aboutBio = [
-  'I’m a marketer, a UX/UI designer and an immigrant who calls both Venezuela and Miami home. I’m fluent in Spanish and English.',
-  'I like turning research into something people can see and use. Right now I design web pages for UF’s College of Medicine Office of Research and analyze data for The Agency at UF.',
-  'I’m looking for a team in entertainment, fashion, tech or health where the work makes people’s lives easier. I care about ethical companies and sustainable practices, and I want what I make to help people.',
-  'I’m grateful for the school, clubs and teammates who helped me get this far, and I’m excited to keep growing with my next team.',
+  'I’ve always been curious about the world and the people in it. What I love most is finding the problems people run into, then using strategy and design to solve them. I test what I make, and I always look for a way to make it better.',
+  'Even with AI everywhere, I believe design should be made for humans, because they’re the ones who use it. That’s what drew me to research and UX/UI design, where I can make things that are both efficient and beautiful.',
+  'I’m an immigrant who calls both Venezuela and Miami home, and I’m fluent in Spanish and English. I value diversity, and I enjoy learning from people whose backgrounds and experiences are different from mine.',
+  'Today, I design web pages for UF’s College of Medicine Office of Research and I’m a Data Analyst and incoming Research Lead at The Agency at UF. Because I care about the environment, I co-founded Data Science for Sustainable Development at UF. I also love bringing joy to people, which led me to intern at Universal Destinations & Experiences last summer.',
+  'I’m looking for a team in entertainment, fashion or tech that cares about ethics, sustainability and making people’s lives easier and more enjoyable. I’m also open to freelance and consulting work.',
+  'I’m grateful for the school, clubs and teammates who helped me get this far, and I can’t wait to see where I grow next!',
 ];
 
 // Photo rows on the About page. The home photos are all the same size;
