@@ -416,3 +416,50 @@ p { text-wrap: pretty; }
   .cs--story .prose > .split--photo { grid-template-columns: 1fr; }
   .prose .gallery.gallery--photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* ---------- Report and deck highlights: the main points of a long PDF, set in the site's own type ---------- */
+.prose > :is(.pull, .takes, .versus, .three, .year, .doclink) { margin-top: 2.4em; }
+.cs--story .prose > :is(.takes, .versus, .three, .year) { width: 100%; max-width: 860px; }
+.hl__label { margin: 0 0 14px; font-size: 11.5px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--pink-ink); }
+/* One line worth remembering */
+.pull { margin-inline: 0; padding: 4px 0 4px 22px; border-left: 3px solid var(--pink); }
+.pull .hl__label { margin-bottom: 8px; }
+.prose .pull p:last-child { margin: 0; font-family: var(--serif); font-size: clamp(1.4rem, 2.8vw, 1.9rem); line-height: 1.3; color: var(--navy); }
+/* Numbered takeaways, two columns on wide screens */
+.takes ol { list-style: none; counter-reset: t; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 44px; }
+.takes li { counter-increment: t; position: relative; margin: 0; padding-left: 44px; }
+.takes li::before { content: counter(t); position: absolute; left: 0; top: -5px; font-family: var(--serif); font-style: italic; font-size: 1.9rem; line-height: 1.1; color: var(--lilac-ink); }
+.takes b, .versus b { display: block; font-weight: 600; color: var(--navy); }
+.takes span { display: block; margin-top: 3px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+/* Two-sided comparison rows */
+.versus dl { margin: 0; }
+.versus dl > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 6px 32px; padding: 16px 0; border-top: 1px solid var(--line); }
+.versus dl > div:last-child { border-bottom: 1px solid var(--line); }
+.versus dt { font-size: 15px; line-height: 1.45; color: var(--muted); }
+.versus dd { margin: 0; line-height: 1.5; color: var(--navy); }
+/* Three short lists side by side */
+.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.three > div { padding-top: 14px; border-top: 2px solid var(--pink); }
+.three > div:nth-child(2) { border-color: var(--lilac); }
+.three > div:nth-child(3) { border-color: var(--sky, #a9d4f5); }
+.three b { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.1; color: var(--navy); }
+.three ul { list-style: none; margin: 10px 0 0; padding: 0; }
+.three li { margin: 0; padding: 5px 0; font-size: 15px; line-height: 1.45; color: var(--muted); }
+/* A year on one line, with the main event marked */
+.year__line { position: relative; height: 2px; margin: 0 0 20px; border-radius: 2px; background: linear-gradient(90deg, var(--lilac), var(--sky, #a9d4f5)); }
+.year__line::before { content: ''; position: absolute; left: 27%; top: -8px; width: 18px; height: 18px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 0 5px color-mix(in srgb, var(--pink) 25%, #fff); }
+.year__months { display: flex; justify-content: space-between; margin: 0 0 14px; font-size: 12px; color: var(--muted); }
+.year__key { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 44px; }
+.year__key b { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.1; color: var(--navy); }
+.year__key span { display: block; margin-top: 6px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+/* Link to the full document, for anyone who wants all of it */
+.prose > .doclink { display: flex; align-items: center; gap: 24px; }
+.prose .doclink img { width: 104px; height: auto; flex: none; border-radius: 4px; rotate: -3deg; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 18px 34px -20px rgb(20 26 77 / 0.5); cursor: pointer; transition: rotate 0.4s var(--ease); }
+.prose .doclink:hover img { rotate: 0deg; }
+.doclink a { font-weight: 600; color: var(--pink-ink); text-underline-offset: 3px; }
+.prose .doclink > p { margin: 0; }
+.doclink small { display: block; margin-top: 4px; font-size: 14px; color: var(--muted); }
+@media (max-width: 640px) {
+  .takes ol, .three, .year__key { grid-template-columns: 1fr; }
+  .versus dl > div { grid-template-columns: 1fr; }
+}

@@ -58,13 +58,46 @@ Inquire Capitalism’s Gainesville Business History project brings together loca
 
 I reviewed more than four related sites and resources, from local history and tourism to government and university sources, and tested eight search terms about Gainesville’s business and economic history. The results mostly led to general local history or visitor info, so business history didn’t show up as a topic of its own.
 
+<div class="versus">
+<p class="hl__label">What already exists, and the gap this project can fill</p>
+<dl>
+<div><dt><b>Matheson History Museum</b>Archives, exhibitions and local history</dt><dd>A focused look at business and economic history, with data people can search.</dd></div>
+<div><dt><b>City of Gainesville</b>Historic places and buildings</dt><dd>The people and businesses behind those places.</dd></div>
+<div><dt><b>UF Libraries</b>Rare books, maps and archives</dt><dd>Source material turned into approachable profiles, timelines and visual stories.</dd></div>
+<div><dt><b>Visit Gainesville</b>Easy, visual guides to things to do</dt><dd>The same friendly tone, explaining why local businesses matter.</dd></div>
+</dl>
+</div>
+
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Recommendations</span></div>
 
 ## Clearer words before every click
 
 I turned the research into recommendations for page titles, headings, metadata, hierarchy and navigation, with clearer language so visitors know what each section offers before they click. The deliverable was a research and strategy report; I'm not claiming later site changes or traffic as my results.
 
-<div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1aRIbVoSdxPHOel5zXjDBPi9yPY5FUPrR/preview" loading="lazy" title="Research document"></iframe></div>
+<div class="pull">
+<p class="hl__label">The message I suggested leading with</p>
+<p>Help preserve the story of the businesses that built Gainesville.</p>
+</div>
+
+<div class="takes">
+<p class="hl__label">What I recommended</p>
+<ol>
+<li><b>Say why it matters first</b><span>Show business owners the benefit right away: recognition, preservation and community legacy.</span></li>
+<li><b>Use one name</b><span>Three versions of the project’s name were in use. Settle how they relate so it all reads as one project.</span></li>
+<li><b>Write “Gainesville, Florida”</b><span>People outside the area may not search for “GNV.”</span></li>
+<li><b>Give each section its own page</b><span>Company stories, oral histories, the database and tours, each with a plain introduction.</span></li>
+<li><b>Speak to each audience</b><span>“Share your business story” for owners, “Explore” for the public, research and internships for students.</span></li>
+<li><b>Partner up</b><span>Trade links with the Matheson, UF Libraries and local business groups.</span></li>
+</ol>
+</div>
+
+<div class="doclink">
+
+![](/images/the-agency/report-page.webp)
+
+[Read the full report ↗](https://drive.google.com/file/d/1aRIbVoSdxPHOel5zXjDBPi9yPY5FUPrR/view) <small>Opens in Google Drive</small>
+
+</div>
 
 <div class="chap"><span class="chap__n">04</span><span class="chap__t">ACCESS Newswire</span></div>
 

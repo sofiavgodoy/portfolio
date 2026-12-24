@@ -52,4 +52,37 @@ Our social listening research showed that many visually impaired consumers strug
 
 Our concept adds Braille engraving, tactile scent and spray identifiers, and a QR audio storytelling guide, for a multisensory experience people can enjoy independently. We challenged each other, worked through every disagreement, and came out with something we're all proud of.
 
-<div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1AZhNTMMMG1-pQeLnw9JBfSn02gt6CMlj/preview" loading="lazy" title="L'Oréal Brandstorm presentation"></iframe></div>
+<div class="takes">
+<p class="hl__label">What’s on the bottle and box</p>
+<ol>
+<li><b>Braille on the glass</b><span>Engraved right on the bottle, using Grade 2 Braille because it’s shorter and takes less space.</span></li>
+<li><b>Scent codes you can feel</b><span>A tactile symbol for each fragrance family, so you know which one you’re holding.</span></li>
+<li><b>A QR audio guide</b><span>Scan the box to hear the scent described, how to use it and the story behind it.</span></li>
+<li><b>Refillable by design</b><span>Refills and recyclable packaging, with the QR code replacing the printed manual.</span></li>
+</ol>
+</div>
+
+<div class="chap"><span class="chap__n">04</span><span class="chap__t">Making it real</span></div>
+
+## Start small, then scale
+
+<div class="three">
+<div><b>First</b><ul><li>Launch in North America with English Braille packaging</li></ul></div>
+<div><b>Then</b><ul><li>Expand to Europe and Asia, adapting the Braille to each language</li></ul></div>
+<div><b>Finally</b><ul><li>Bring it to more L’Oréal Luxe brands, like Prada Beauty, YSL Beauty and Lancôme</li></ul></div>
+</div>
+
+<div class="versus">
+<p class="hl__label">How we’d know it works, testing with visually impaired users</p>
+<dl>
+<div><dt><b>Identify</b></dt><dd>Can they tell which fragrance it is by touch?</dd></div>
+<div><dt><b>Spray</b></dt><dd>Do they point the nozzle the right way on the first try?</dd></div>
+<div><dt><b>Use</b></dt><dd>Can they choose and apply it without help?</dd></div>
+</dl>
+</div>
+
+<div class="doclink">
+
+[See the full deck ↗](https://drive.google.com/file/d/1AZhNTMMMG1-pQeLnw9JBfSn02gt6CMlj/view) <small>Opens in Google Drive</small>
+
+</div>

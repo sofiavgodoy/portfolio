@@ -57,18 +57,59 @@ Through The Agency at UF, I researched how the Vero Beach Film Festival and its 
 
 I analyzed the festival's brand positioning, local audience demographics, competing festivals and Gen Z engagement trends. A big focus was how the two brands fit together: Film Vero as the year-round home for film and community, and the festival as its annual flagship. Its personal filmmaker access and coastal setting stood out as strengths.
 
+<div class="year">
+<p class="hl__label">How the two brands fit together</p>
+<p class="year__months"><span>January</span><span>December</span></p>
+<div class="year__line"></div>
+<div class="year__key">
+<div><b>Film Vero</b><span>The year-round home: screenings, workshops and labs where students learn from filmmakers.</span></div>
+<div><b>The festival in April</b><span>The big event of the year, where people discover independent films and meet who made them.</span></div>
+</div>
+</div>
+
+<div class="versus">
+<p class="hl__label">What bigger Florida festivals do best, and how Vero Beach can answer</p>
+<dl>
+<div><dt><b>Florida Film Festival</b>Oscar-qualifying, with a cinema open all year</dt><dd>Compete on closeness and personal attention for each filmmaker.</dd></div>
+<div><dt><b>Sarasota Film Festival</b>A long history and strong youth education</dt><dd>Use Film Vero to teach and host events all year, with the festival as the payoff.</dd></div>
+<div><dt><b>Miami Film Festival</b>Big-city glamour and industry visibility</dt><dd>Lean into the coast and Florida hospitality instead of copying it.</dd></div>
+</dl>
+</div>
+
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Recommendations</span></div>
 
 ## Tickets, college partners and social
 
 I turned the findings into recommendations for accessible ticket options, college partnerships, filmmaker programming and participatory social content, with ways to measure each. The report became a starting point for the team's ongoing strategy.
 
-<div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1A7lJVEAmgf3qtZRdngTC3WLC5LLbXeHz/preview" loading="lazy" title="Research document"></iframe></div>
+<div class="pull">
+<p class="hl__label">The promise I proposed</p>
+<p>Discover independent film, connect with its creators, and experience Vero Beach’s coastal arts community.</p>
+</div>
 
-<div class="gallery gallery--pair">
+<div class="takes">
+<p class="hl__label">Five decisions for growth</p>
+<ol>
+<li><b>Clarify the promise</b><span>Be the intimate coastal festival where filmmakers get real personal attention.</span></li>
+<li><b>Give young people a way in</b><span>Test a pass for ages 18 to 30 with a few screenings, a social event and an industry session.</span></li>
+<li><b>Build a college network</b><span>Start with Indian River State College, then Florida Tech and Orlando film programs.</span></li>
+<li><b>Make social participatory</b><span>Recurring faces, behind-the-scenes access and audience reactions, in one consistent look.</span></li>
+<li><b>Measure what sells tickets</b><span>Track ticket source, first-time visitors, campus codes and who comes back.</span></li>
+</ol>
+</div>
 
-![Vero Beach Film Festival recommendations](/images/vero-beach-film-festival/03.webp)
+![Filmmakers on stage at a Vero Beach Film Festival screening](/images/vero-beach-film-festival/04.webp)
 
-![Vero Beach Film Festival recommendations](/images/vero-beach-film-festival/04.webp)
+<div class="three">
+<div><b>Keep</b><ul><li>Filmmaker lounge and Q&amp;As</li><li>Audience Awards</li><li>The coast, food and wine</li><li>Premium passes for loyal patrons</li></ul></div>
+<div><b>Improve</b><ul><li>One clear message online</li><li>The website and ticket journey</li><li>Social production quality</li><li>Specific industry programming</li></ul></div>
+<div><b>Introduce</b><ul><li>A young audience pass</li><li>A campus network with sponsored tickets</li><li>Film Vero Labs</li><li>A creator and ambassador program</li></ul></div>
+</div>
+
+<div class="doclink">
+
+![](/images/vero-beach-film-festival/report-page.webp)
+
+[Read the full report ↗](/docs/vero-beach-film-festival-report.pdf) <small>PDF, 13 pages</small>
 
 </div>
