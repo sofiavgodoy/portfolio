@@ -40,6 +40,12 @@ lenses:
       text: "Refined the AI Passport site's layout and content presentation so it looks consistent with the rest of the institute's pages."
     - label: "Tools"
       text: "WordPress and Elementor."
+intro:
+  name: "the Office of Research"
+  text: "The Office of Research supports scientists and clinicians across UF's College of Medicine. It works with the AI for Health Institute, whose programs connect researchers and students with experts in medical AI."
+  link:
+    label: "Office of Research website"
+    href: "https://research.med.ufl.edu/"
 ---
 
 <div class="split split--photo">

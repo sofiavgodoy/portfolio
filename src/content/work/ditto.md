@@ -36,6 +36,12 @@ story: true
 links:
   - label: "@sofia_gator on TikTok"
     href: "https://www.tiktok.com/@sofia_gator"
+intro:
+  name: "Ditto"
+  text: "Ditto is a free social app built around lists, like a notes app you share with friends. People use it to post recommendations, plans and thoughts, and to follow others with similar taste."
+  link:
+    label: "Ditto on the App Store"
+    href: "https://apps.apple.com/us/app/ditto-your-life-in-lists/id6711330085"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>

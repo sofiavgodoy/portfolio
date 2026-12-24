@@ -4,6 +4,7 @@ import Swatches from './Swatches.astro';
 import Lens from './Lens.astro';
 import Brief from './Brief.astro';
 import StoryRef from './StoryRef.astro';
+import OrgIntro from './OrgIntro.astro';
 import type { Discipline } from '../data/site';
 interface Props {
   back: { href: string; label: string };
@@ -16,10 +17,12 @@ interface Props {
   next?: { href: string; title: string; cover: string };
   lenses?: { strategist: { label: string; text: string }[]; designer: { label: string; text: string }[] };
   journal?: boolean;
+  intro?: { name: string; text: string; link?: { label: string; href: string } };
+  numbers?: { value: string; label: string }[];
   brief?: { who: string; what: string; when: string; where?: string; why: string; result: string };
   story?: { role?: string; org?: string; when?: string; team?: string; where?: string; links?: { label: string; href: string }[] };
 }
-const { back, kicker, title, summary, list = [], meta, cover, next, lenses, journal = false, brief, story } = Astro.props;
+const { back, kicker, title, summary, list = [], meta, cover, next, lenses, journal = false, brief, story, intro, numbers } = Astro.props;
 ---
 <article class:list={['cs', { 'cs--journal': journal, 'cs--story': story }]}>
   <header class="cs__head wrap">
@@ -40,7 +43,9 @@ const { back, kicker, title, summary, list = [], meta, cover, next, lenses, jour
     {journal && <span class="tape" style="--tc: var(--lilac)"></span>}
     <img src={u(cover)} alt="" />
   </div>
-  {story ? <StoryRef {...story} /> : (<>{brief && <Brief brief={brief} />}{lenses && <Lens {...lenses} />}</>)}
+  {story ? <StoryRef {...story} /> : brief && <Brief brief={brief} />}
+  {(intro || numbers) && <OrgIntro intro={intro} numbers={numbers} />}
+  {!story && lenses && <Lens {...lenses} />}
   <div class="prose wrap">
     <slot />
   </div>

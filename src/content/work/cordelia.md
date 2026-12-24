@@ -37,6 +37,21 @@ lenses:
       text: "KPI formulas and first-year goals for reach, engagement, leads and returning visitors."
 story: true
 team: "Six marketing students, for a class consulting project."
+intro:
+  name: "Cordelia"
+  text: "Cordelia Biosciences uses microscopic organisms from the ocean to make more sustainable chemicals. UF scientists Jessica Tittl Nielsen and Monica Schul founded it, and it won first place in UF's Big Idea business competition in 2024."
+  link:
+    label: "Cordelia at UF Innovate"
+    href: "https://innovate.research.ufl.edu/cordelia-biosciences/"
+numbers:
+  - value: "1st"
+    label: "place in the class competition"
+  - value: "6"
+    label: "students on the team"
+  - value: "4"
+    label: "content pillars"
+  - value: "4 months"
+    label: "of posts planned in the calendar"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The client</span></div>

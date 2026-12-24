@@ -47,6 +47,9 @@ lenses:
       text: "A Tesla-inspired video hero, larger-than-average type, hover animations, and an interactive header."
     - label: "Team"
       text: "Two designers, including me, plus the on-site developer."
+intro:
+  name: "FNN"
+  text: "Fire Neural Network (FNN) is a Gainesville startup based at UF Innovate. It uses sensors and AI to spot the lightning strikes most likely to start a wildfire or knock out power, then alerts fire agencies and utility companies in about 40 seconds."
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The problem</span></div>
