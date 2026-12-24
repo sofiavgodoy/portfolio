@@ -86,6 +86,7 @@ I designed the page in WordPress, shared drafts with the team, and applied their
 <div class="stats">
 <div><b>~2 weeks</b><span>from first draft to a live page</span></div>
 <div><b>~17</b><span>teams applied and competed</span></div>
+<div><b>96</b><span>people registered for the hackathon and AI Passport showcase</span></div>
 </div>
 
 I also refined the AI Passport site in Elementor, so its layout and content feel consistent with the institute's other pages.

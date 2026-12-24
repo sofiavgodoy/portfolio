@@ -44,6 +44,8 @@ intro:
     label: "Student Ambassador program"
     href: "https://www.adobeforeducation.com/student-ambassador-program"
 numbers:
+  - value: "75"
+    label: "student RSVPs for our biggest event, which had an iPad raffle"
   - value: "4"
     label: "events so far: a portfolio workshop, Adobe Bingo, Student Spaces and a MAX watch party"
 ---
