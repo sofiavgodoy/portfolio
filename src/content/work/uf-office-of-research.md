@@ -3,8 +3,8 @@ title: "UF Office of Research"
 kicker: "UX/UI Designer · UF College of Medicine Office of Research"
 disciplines: ["ux", "visual", "strategy"]
 year: "2026"
-summary: "I design web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute. My first, the IC3 Hackathon 2026 page, took about two weeks, and about 17 teams applied through it."
-card: "Designed the IC3 Hackathon page in about two weeks. About 17 teams applied."
+summary: "I design web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute. My first, the IC3 Hackathon 2026 page, took about two weeks, and 31 teams signed up through it."
+card: "Designed the IC3 Hackathon page in about two weeks. 31 teams signed up."
 role: "UX/UI Designer"
 org: "UF College of Medicine Office of Research"
 logo: "/images/logos/li/uf-research.webp"
@@ -20,7 +20,7 @@ brief:
   when: "Oct 2026 – present"
   where: "Malachowsky Hall, University of Florida, Gainesville"
   why: "Technical research content needs to be quick to scan so students and researchers actually sign up."
-  result: "I designed the IC3 Hackathon 2026 page in about two weeks, and about 17 teams applied."
+  result: "I designed the IC3 Hackathon 2026 page in about two weeks, and 31 teams signed up."
 lenses:
   strategist:
     - label: "The role"
@@ -28,7 +28,7 @@ lenses:
     - label: "The goal"
       text: "Turn technical research content into pages that students and researchers can understand quickly, so they actually sign up."
     - label: "Result"
-      text: "I designed the IC3 Hackathon 2026 page in about two weeks. About 17 teams applied and competed."
+      text: "I designed the IC3 Hackathon 2026 page in about two weeks. 31 teams signed up."
     - label: "Marketing"
       text: "I also support the AI for Health Institute's marketing with event photography and digital communications."
   designer:
@@ -81,11 +81,11 @@ I designed the page in WordPress, shared drafts with the team, and applied their
 
 <div class="chap"><span class="chap__n">04</span><span class="chap__t">The result</span></div>
 
-## About 17 teams applied
+## 31 teams signed up
 
 <div class="stats">
 <div><b>~2 weeks</b><span>from first draft to a live page</span></div>
-<div><b>~17</b><span>teams applied and competed</span></div>
+<div><b>31</b><span>teams signed up</span></div>
 <div><b>96</b><span>people registered for the hackathon and AI Passport showcase</span></div>
 </div>
 
