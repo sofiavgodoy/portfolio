@@ -46,6 +46,16 @@ My team entered L'Oréal Brandstorm 2026. The challenge was to create an innovat
 
 Our social listening research showed that many visually impaired consumers struggle to identify or use a fragrance on their own.
 
+<div class="gallery gallery--pair">
+
+![A pink glass perfume bottle on pink fabric](/images/loreal/perfume-pink.webp)
+
+![Two fingers reading a page of Braille](/images/loreal/braille-reading.webp)
+
+</div>
+
+<p class="cap">Perfume photo by <a href="https://unsplash.com/photos/pink-glass-perfume-bottle-bUjiFIn3PLk">Daria Nepriakhina</a> on Unsplash. Braille photo by <a href="https://commons.wikimedia.org/wiki/File:A_person_reading_a_braille_book.jpg">antonioxalonso</a>, cropped, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</p>
+
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Our idea</span></div>
 
 ## Luxury Without Barriers

@@ -49,7 +49,17 @@ links:
 
 Through The Agency at UF, I researched how the Vero Beach Film Festival and its year-round parent brand, Film Vero, could attract Gen Z moviegoers and emerging filmmakers, without losing their existing patrons and local arts community.
 
-![Vero Beach Film Festival research](/images/vero-beach-film-festival/02.webp)
+<div class="coast">
+
+![A festival party at tables outside the historic Theatre Plaza in Vero Beach](/images/vero-beach-film-festival/02.webp)
+
+![A boardwalk with a striped awning by the ocean in Vero Beach](/images/vero-beach-film-festival/boardwalk.webp)
+
+![The sun over the ocean beside the pier in Vero Beach](/images/vero-beach-film-festival/pier-sunrise.webp)
+
+</div>
+
+<p class="cap">Boardwalk photo by <a href="https://unsplash.com/photos/a-red-and-white-awning-over-a-wooden-deck-next-to-the-ocean-DxMRdXCdQ10">Svenja</a> and pier photo by <a href="https://unsplash.com/photos/brown-wooden-dock-on-sea-during-sunset-EK4qck1NxHg">Chris Riggs</a>, both on Unsplash.</p>
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Research</span></div>
 
