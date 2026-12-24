@@ -4,7 +4,7 @@
 export const site = {
   name: 'Sofia Godoy',
   role: 'Marketing Researcher and UX/UI Designer',
-  school: 'University of Florida · Marketing + Digital Arts & Sciences · Graduating August 2027',
+  school: ['University of Florida · Marketing + Digital Arts & Sciences', 'Graduating August 2027'],
   description:
     'Sofia Godoy is a research-driven marketer and UX/UI designer at the University of Florida, blending strategy and design for entertainment, fashion, tech for good, and more.',
   badge: 'UF STUDENT · MARKETING · DIGITAL ARTS · ',
@@ -32,15 +32,15 @@ export const skills: { label: string; d: Discipline }[] = [
   { label: 'Market Research', d: 'strategy' },
   { label: 'Brand Strategy', d: 'strategy' },
   { label: 'Content Strategy', d: 'strategy' },
-  { label: 'SEO & GEO', d: 'strategy' },
+  { label: 'SEO', d: 'strategy' },
   { label: 'Social Media', d: 'strategy' },
   { label: 'User Research', d: 'ux' },
   { label: 'UX/UI Design', d: 'ux' },
-  { label: 'Prototyping in Figma', d: 'ux' },
+  { label: 'Prototyping', d: 'ux' },
   { label: 'Data Analysis', d: 'ux' },
   { label: 'Digital Asset Management', d: 'ux' },
   { label: 'Visual Design', d: 'visual' },
-  { label: 'Motion Graphics', d: 'visual' },
+  { label: 'Graphic Design', d: 'visual' },
   { label: 'Illustration', d: 'visual' },
 ];
 
@@ -50,13 +50,13 @@ export const kindWords = [
     quote: 'Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand development. She worked collaboratively across projects, adapted quickly to feedback, and continuously looked for ways to improve and add value.',
     name: 'Caroline Comeau, MBA',
     img: '/images/kind-words/caroline.webp',
-    title: 'Co-Founder & CCO, Fire Neural Network · Forbes 30 Under 30',
+    title: 'Co-Founder & CCO, FNN · Forbes 30 Under 30',
   },
   {
     quote: 'She balances both analytical skills for working with data and creative skills for designing and communicating ideas. She has an eye for detail and always brings creative ideas for new projects.',
     name: 'Olivia Zhang',
     img: '/images/kind-words/olivia.webp',
-    title: 'Teammate at Data Science for Sustainable Development and FNN',
+    title: 'Co-Founder of Data Science for Sustainable Development and Intern at FNN',
   },
 ];
 
@@ -85,18 +85,18 @@ export const experience = [
 // "Pin collection" on the About page. Initials show on the pin; role shows on hover/focus.
 export const involvement = [
   { pin: 'GUD', org: "UF's user design club", role: 'Social Media Director', d: 'visual' as Discipline, logo: '/images/logos/gud-hd.webp', dark: true, href: '/work/gud-social' },
-  { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Grace Hopper, Chicago', d: 'visual' as Discipline, logo: '/images/logos/wicse.webp', href: '/work/wicse-merch' },
-  { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip', d: 'strategy' as Discipline, logo: '/images/logos/ama.webp', dark: true },
-  { pin: 'Agency', org: 'The Agency at UF', role: 'Data Lead · Research department', d: 'strategy' as Discipline, logo: '/images/logos/agency-hd.webp', href: '/work/inquire-capitalism' },
+  { pin: 'WiCSE', org: 'Women in Computer Science & Engineering', role: 'Merch Chair · Went to Grace Hopper in Chicago', d: 'visual' as Discipline, logo: '/images/logos/wicse.webp', href: '/work/wicse-merch' },
+  { pin: 'AMA', org: 'American Marketing Association', role: 'Member · Atlanta trip to corporate offices', d: 'strategy' as Discipline, logo: '/images/logos/ama.webp', dark: true },
+  { pin: 'Agency', org: 'The Agency at UF', role: 'Incoming Research Lead · Data Analyst', d: 'strategy' as Discipline, logo: '/images/logos/agency-hd.webp', href: '/work/inquire-capitalism' },
   { pin: 'Adobe', org: 'Adobe Student Ambassadors at UF', role: 'Vice President · Workshops & campus events', d: 'visual' as Discipline, logo: '/images/logos/adobe-hd.webp', href: '/work/adobe-ambassador' },
-  { pin: 'DSSD', org: 'Data Science for Sustainable Development', role: 'Co-founder', d: 'ux' as Discipline, logo: '/images/logos/dssd.webp' },
+  { pin: 'DSSD', org: 'Data Science for Sustainable Development', role: 'Co-founder · Marketing Lead', d: 'ux' as Discipline, logo: '/images/logos/dssd.webp' },
   { pin: 'NHS', org: 'National Honor Society (high school)', role: 'President, high school · Math & reading tutor', d: 'strategy' as Discipline, logo: '/images/logos/nhs.webp' },
 ];
 
 export const awards = [
-  { title: "1st Place, Children's Book", where: 'FIU', img: '/images/childrens-book/01.webp', href: '/playground/childrens-book' },
+  { title: "1st Place, Children's Book", where: 'FIU · FEA Competition', img: '/images/childrens-book/01.webp', href: '/playground/childrens-book' },
   { title: 'Runner-up, Best Design', where: 'UF Design-A-thon (Bloom)', img: '/images/bloom/13.webp', href: '/work/bloom' },
-  { title: 'Team National Runner-Up, NCDMC 2026', where: 'National Collegiate Digital Marketing Championship · 2nd of 52 teams', img: '/images/about/ncdmc.webp', href: '/work/ncdmc' },
+  { title: 'Team National Runner-Up, NCDMC 2026', where: 'National Collegiate Digital Marketing Championship · 2nd of 52 teams · Nashville', img: '/images/about/ncdmc.webp', href: '/work/ncdmc' },
   { title: 'Class winner, social media strategy', where: 'Cordelia Biosciences', img: '/images/cordelia/team-photo.webp', href: '/work/cordelia' },
 ];
 
@@ -105,21 +105,20 @@ export const awards = [
 export const cameraRoll: { src: string; caption: string }[] = [
   { src: '/images/camera-roll/01.webp', caption: 'Grace Hopper Celebration 2025' },
   { src: '/images/camera-roll/02.webp', caption: 'GHC 2025' },
-  { src: '/images/camera-roll/04.webp', caption: 'Microsoft' },
+  { src: '/images/camera-roll/04.webp', caption: 'Microsoft visit' },
   { src: '/images/camera-roll/05.webp', caption: 'IAAPA Expo' },
   { src: '/images/camera-roll/dssd-meeting.webp', caption: 'DSSD meeting' },
   { src: '/images/camera-roll/women-in-tech-awards.webp', caption: 'Women in Tech & Entrepreneurship 2026, with FNN' },
   { src: '/images/camera-roll/sport-media-technology.webp', caption: 'Sport Media Technology visit, Jacksonville' },
-  { src: '/images/camera-roll/07.webp', caption: 'Chick-fil-A' },
+  { src: '/images/camera-roll/07.webp', caption: 'Chick-fil-A visit' },
 ];
 
 // ---------- About page ----------
 export const aboutBio = [
-  'I’m curious about people and the problems they run into, and I use strategy and design to solve them. Even with AI everywhere, I believe design should be made for humans, so I test what I make and keep improving it.',
-  'I’m an immigrant who calls both Venezuela and Miami home. I’m fluent in Spanish and English, and I enjoy learning from people whose backgrounds are different from mine.',
-  'Today, I design web pages for UF’s College of Medicine Office of Research, and I’m a Data Analyst and incoming Research Lead at The Agency at UF. I also co-founded Data Science for Sustainable Development at UF, and I interned at Universal Destinations & Experiences last summer.',
-  'I’m looking for a team in entertainment, fashion or tech that cares about ethics, sustainability and making people’s lives easier. I’m also open to freelance and consulting work.',
-  'I’m grateful to everyone who helped me get this far!',
+  'I’ve always been curious about the world and the people in it. I love finding problems and using strategy and design to solve them. That’s what drew me to research and design, where I can make things that are both efficient and pleasing to look at. Even with AI everywhere, I believe design should be made for humans through testing and feedback.',
+  'I’m an immigrant who calls both Venezuela and Miami home, and I’m fluent in Spanish and English. I really value diversity, and I enjoy learning from people whose backgrounds are different from mine.',
+  'Today, I design web pages for UF’s College of Medicine and I’m a Data Analyst at The Agency at UF. I also interned at Universal Destinations & Experiences last summer, bringing thrills to people’s lives.',
+  'I’m especially interested in entertainment, fashion, or tech that cares about ethics, sustainability and making people’s lives easier. I’m grateful for the people and experiences that helped me get this far, and I can’t wait to see where I grow next!',
 ];
 
 // Photo rows on the About page. The home photos are all the same size;
@@ -131,13 +130,13 @@ export const roots = [
     // Free to use with credit (Creative Commons), so keep the credit line
     credit: { name: 'Jeanpaul Razzouk', href: 'https://commons.wikimedia.org/wiki/File:Angel_Falls_in_the_morning_light.jpg', license: 'CC BY 3.0', licenseHref: 'https://creativecommons.org/licenses/by/3.0/' },
   },
-  { src: '/images/about/me/miami-skyline.webp', alt: 'Miami high-rises over the water at sunset', caption: 'Miami at sunset' },
-  { src: '/images/about/me/miami-palms.webp', alt: 'A tall white sculpture of a face among palm trees in Miami', caption: 'Miami palm trees' },
+  { src: '/images/about/me/miami-skyline.webp', alt: 'Miami high-rises over the water at sunset', caption: 'Miami Beach' },
+  { src: '/images/about/me/miami-palms.webp', alt: 'A tall white sculpture of a face among palm trees in Miami', caption: 'Frost Museum, Miami' },
 ];
 
 export const outside = {
   text: [
-    'I volunteer with the Humane Society of North Central Florida, and I love therapeutic gardening.',
+    'I volunteer with the Humane Society of North Central Florida, and also at the therapeutic horticulture program at UF. Both really make me appreciate nature and keep me grounded.',
     'The rest of the time I’m junk journaling, making art, thrifting, or doing one of the things below.',
   ],
   photos: [
