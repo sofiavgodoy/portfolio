@@ -152,6 +152,39 @@ function tiktok() {
 }
 
 
+// Muted social clips: load and play only while on screen, with a pause button.
+function clips() {
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      const v = e.target as HTMLVideoElement;
+      if (!e.isIntersecting) v.pause();
+      else if (!calm && !v.dataset.held) v.play().catch(() => {});
+    });
+  }, { threshold: 0.35 });
+  document.querySelectorAll<HTMLVideoElement>('video[data-clip]').forEach((v) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'clip__btn';
+    const label = () => {
+      v.parentElement!.classList.toggle('is-playing', !v.paused);
+      btn.setAttribute('aria-label', v.paused ? 'Play video' : 'Pause video');
+    };
+    const toggle = () => {
+      if (v.paused) { delete v.dataset.held; v.play().catch(() => {}); }
+      else { v.dataset.held = '1'; v.pause(); }
+    };
+    v.muted = true;
+    v.after(btn);
+    v.addEventListener('play', label);
+    v.addEventListener('pause', label);
+    v.addEventListener('click', toggle);
+    btn.addEventListener('click', toggle);
+    label();
+    io.observe(v);
+  });
+}
+
 // Story case studies: a chapter list that highlights where you are.
 function chapters() {
   const nav = document.querySelector<HTMLElement>('.chapnav');
@@ -188,6 +221,7 @@ export function initMotion() {
   chapters();
   proseMedia();
   tiktok();
+  clips();
   reveal();
   navShadow();
   paint();

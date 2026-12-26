@@ -250,6 +250,26 @@ p { text-wrap: pretty; }
 .prose .tiktok { display: flex; justify-content: center; margin-top: 1.4em; }
 .prose .tiktok .tiktok-embed { margin: 0; width: 100%; }
 
+/* Vertical social clips in one row; on phones the row scrolls sideways */
+.prose > .clips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 1.6em; }
+.cs.cs--story .prose > .clips { max-width: none; }
+.clip { position: relative; }
+.clip video { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--radius-sm); background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 22px 44px -32px rgb(20 26 77 / 0.5); }
+.clip__btn { position: absolute; right: 4px; bottom: 4px; width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.clip__btn::before { content: ''; grid-area: 1 / 1; width: 30px; height: 30px; border-radius: 50%; background: rgb(255 255 255 / 0.88); }
+.clip__btn::after { content: ''; grid-area: 1 / 1; z-index: 1; width: 10px; height: 12px; background: var(--navy); clip-path: polygon(0 0, 100% 50%, 0 100%); translate: 1px 0; }
+.clip.is-playing .clip__btn::after { clip-path: polygon(0 0, 35% 0, 35% 100%, 65% 100%, 65% 0, 100% 0, 100% 100%, 0 100%); translate: 0 0; }
+/* Two clips beside a photo post you can swipe through */
+.clips--post .swipe { grid-column: span 2; }
+.swipe { display: flex; align-self: center; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; padding-bottom: 12px; min-width: 0; }
+.prose .swipe p { flex: 0 0 92%; margin: 0; scroll-snap-align: start; }
+.prose .swipe img { width: 100%; height: auto; box-shadow: 0 0 0 1px var(--line); }
+@media (max-width: 700px) {
+  .prose > .clips { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%; overflow-x: auto; scroll-snap-type: x proximity; gap: 12px; margin-inline: calc(-1 * var(--gutter)); padding: 2px var(--gutter) 16px; scroll-padding: 0 var(--gutter); }
+  .clip { scroll-snap-align: start; }
+  .prose > .clips--post { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-columns: auto; overflow: visible; }
+}
+
 /* Pull quotes inside case studies */
 .prose blockquote {
   margin: 28px 0; padding: 22px 26px; border-left: 3px solid var(--pink);
