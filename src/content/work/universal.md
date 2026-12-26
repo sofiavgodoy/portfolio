@@ -3,7 +3,7 @@ title: "Universal Destinations & Experiences"
 kicker: "Digital Asset Librarian Intern · Global Brand & Commercial"
 disciplines: ["strategy", "ux"]
 year: "2026"
-summary: "As a Digital Asset Librarian intern, I filled about 35 asset requests for teams worldwide, audited metadata, and found Halloween Horror Nights imagery from every year since 1991, from a library of 8 million assets."
+summary: "As a Digital Asset Librarian intern, I helped fill about 35 asset requests for teams worldwide, audited metadata, and found Halloween Horror Nights imagery from every year since 1991, from a library of 8 million assets."
 card: "Assisted with asset requests, like 35 years of Halloween Horror Nights imagery from 8M+ assets. Audited metadata and asset uploads."
 role: "Digital Asset Librarian"
 org: "Universal Destinations & Experiences"
@@ -91,7 +91,7 @@ For HHN's 35th anniversary news segment, I searched for an archived image from e
 
 ## The right files, for teams worldwide
 
-With my team, I answered asset requests from Universal locations worldwide, for projects like Islands of Adventure and Epic Universe and partners like Universal Studios Japan. Requests ranged from exact copies of archived Universal Studios Tour opening photos, for the decor of a new restaurant in Japan, to restaurant photography and 3D models for new merchandise.
+My team and I answered asset requests from Universal locations worldwide, for projects like Islands of Adventure and Epic Universe and partners like Universal Studios Japan. Requests ranged from exact copies of archived Universal Studios Tour opening photos, for the decor of a new restaurant in Japan, to restaurant photography and 3D models for new merchandise.
 
 </div>
 

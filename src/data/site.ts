@@ -50,7 +50,7 @@ export const kindWords = [
     quote: 'Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand development. She worked collaboratively across projects, adapted quickly to feedback, and continuously looked for ways to improve and add value.',
     name: 'Caroline Comeau, MBA',
     img: '/images/kind-words/caroline.webp',
-    title: 'Co-Founder & CCO, FNN · Forbes 30 Under 30',
+    title: 'Co-Founder, CCO & COO, FNN · Forbes 30 Under 30',
   },
   {
     quote: 'She balances both analytical skills for working with data and creative skills for designing and communicating ideas. She has an eye for detail and always brings creative ideas for new projects.',

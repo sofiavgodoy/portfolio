@@ -3,7 +3,7 @@ title: "Adobe Student Ambassador"
 kicker: "Adobe · Campus ambassador team at UF"
 disciplines: ["strategy", "visual"]
 year: "2026"
-summary: "I plan and run Adobe workshops and events for UF students with my ambassador team, from a portfolio workshop to Adobe Bingo and a MAX keynote watch party. Next semester I step up as Vice President of the Adobe club."
+summary: "My ambassador team and I plan and run Adobe workshops and events for UF students, from a portfolio workshop to Adobe Bingo and a MAX keynote watch party. Next semester I step up as Vice President of the Adobe club."
 card: "Held workshops and campus events for Adobe at UF. Incoming Vice President."
 role: "Adobe Student Ambassador"
 org: "Adobe"
@@ -54,7 +54,7 @@ numbers:
 
 ## Bringing Adobe tools to UF students
 
-I'm an Adobe Student Ambassador at UF. With my ambassador team, I plan and run workshops and events that show students how Adobe's tools can help with classes, portfolios and side projects. Next semester I'll be the team's Vice President.
+I'm an Adobe Student Ambassador at UF. My ambassador team and I plan and run workshops and events that show students how Adobe's tools can help with classes, portfolios and side projects. Next semester I'll be the team's Vice President.
 
 The hardest part has been getting students in the door and coordinating with a lot of ambassadors at once, but the results are worth it.
 

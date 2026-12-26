@@ -68,7 +68,7 @@ For one semester I was Social Media Director for Gator User Design, UF’s UX/UI
 
 ## Getting more students to see the club
 
-The goal was better outreach on Instagram and LinkedIn. I used Instagram and LinkedIn analytics to see what was working, keywords for search, and a consistent grid so the feed read as one brand.
+Our goal was better outreach on Instagram and LinkedIn. I used Instagram and LinkedIn analytics to see what was working, keywords for search, and a consistent grid so the feed read as one brand.
 
 <div class="gallery gallery--slides gallery--compact">
 
