@@ -78,7 +78,16 @@ I reviewed every page of the old site, ran a quick competitive analysis of the m
 
 Many of FNN's customers are older and find small text hard to read, so the whole site runs a size larger than average. A Tesla-inspired video hero keeps it feeling like a tech company.
 
+<div class="wipe wipe--page" data-wipe>
+<div class="wipe__pair">
+
+![The old FNN homepage, before: white line-art mountains on black](/images/fnn/old-site-home.webp)
+
 ![The redesigned FNN homepage, after: Stay Ahead of the Storm, with a lightning video hero and partner logos](/images/fnn/01.webp)
+
+</div>
+<div class="wipe__bar"><span>Before</span><input type="range" min="0" max="100" value="50" aria-label="Slide between the old and new FNN homepage"><span>After</span></div>
+</div>
 
 <div class="chap"><span class="chap__n">04</span><span class="chap__t">Design and build</span></div>
 

@@ -94,7 +94,7 @@ function lightbox() {
   const img = dlg.querySelector('img')!;
   const cap = dlg.querySelector('figcaption')!;
   // Every zoomable image on the page, in reading order, so the arrows can step through them.
-  const all = [...document.querySelectorAll<HTMLImageElement>('.prose img:not(.wordmark img, .doclink img), img[data-zoom]')];
+  const all = [...document.querySelectorAll<HTMLImageElement>('.prose img:not(.wordmark img, .doclink img, .wipe--page img), img[data-zoom]')];
   let at = 0;
   const show = (i: number) => {
     at = (i + all.length) % all.length;
@@ -184,7 +184,89 @@ function chapters() {
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 }
 
+// Highlight tabs: each section's heading becomes its tab. Arrow keys move between them.
+function tabs() {
+  document.querySelectorAll<HTMLElement>('[data-tabs]:not(.is-ready)').forEach((root, r) => {
+    const panels = [...root.querySelectorAll<HTMLElement>(':scope > section')];
+    const list = document.createElement('div');
+    list.className = 'tabs__list';
+    list.setAttribute('role', 'tablist');
+    list.setAttribute('aria-label', root.querySelector('.hl__label')?.textContent ?? '');
+    const btns = panels.map((p, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.innerHTML = p.querySelector('h3')!.innerHTML;
+      b.id = `tab-${r}-${i}`;
+      p.id = `panel-${r}-${i}`;
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-controls', p.id);
+      p.setAttribute('role', 'tabpanel');
+      p.setAttribute('aria-labelledby', b.id);
+      b.addEventListener('click', () => show(i));
+      list.append(b);
+      return b;
+    });
+    const show = (at: number) => {
+      panels.forEach((p, i) => p.classList.toggle('is-on', i === at));
+      btns.forEach((b, i) => { b.setAttribute('aria-selected', String(i === at)); b.tabIndex = i === at ? 0 : -1; });
+      // Bring a half-hidden tab into view without moving the page.
+      const b = btns[at];
+      list.scrollTo({ left: b.offsetLeft - list.offsetLeft - (list.clientWidth - b.offsetWidth) / 2, behavior: reduced() ? 'auto' : 'smooth' });
+    };
+    list.addEventListener('keydown', (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      const to = (btns.indexOf(document.activeElement as HTMLButtonElement) + step + btns.length) % btns.length;
+      show(to);
+      btns[to].focus();
+    });
+    panels[0].before(list);
+    root.classList.add('is-ready');
+    show(0);
+  });
+}
+
+// Pins on a drawing open the matching row beside it, and the open row lights up its pin.
+function picks() {
+  document.querySelectorAll<HTMLElement>('[data-picks]').forEach((root) => {
+    const pins = root.parentElement!.querySelectorAll<SVGGElement>('.art [data-pick]');
+    if (!pins.length) return;
+    const rows = [...root.querySelectorAll<HTMLDetailsElement>('details')];
+    const sync = () => pins.forEach((p) => p.classList.toggle('is-on', rows.some((d) => d.open && d.dataset.key === p.dataset.pick)));
+    rows.forEach((d) => d.addEventListener('toggle', sync));
+    pins.forEach((p) => p.addEventListener('click', () => {
+      const row = rows.find((d) => d.dataset.key === p.dataset.pick);
+      if (row) row.open = true;
+    }));
+    sync();
+  });
+}
+
+// Before and after sliders.
+function wipes() {
+  document.querySelectorAll<HTMLElement>('[data-wipe]').forEach((root) => {
+    const input = root.querySelector<HTMLInputElement>('input[type="range"]')!;
+    const set = () => root.style.setProperty('--at', `${input.value}%`);
+    input.addEventListener('input', set);
+    set();
+    // The big picture can be dragged directly too.
+    const pair = root.matches('.wipe--page') ? root.querySelector<HTMLElement>('.wipe__pair') : null;
+    const drag = (e: PointerEvent) => {
+      const box = pair!.getBoundingClientRect();
+      input.value = String(((e.clientX - box.left) / box.width) * 100);
+      set();
+    };
+    pair?.addEventListener('dragstart', (e) => e.preventDefault());
+    pair?.addEventListener('pointerdown', (e) => { pair.setPointerCapture(e.pointerId); drag(e); });
+    pair?.addEventListener('pointermove', (e) => { if (pair.hasPointerCapture(e.pointerId)) drag(e); });
+  });
+}
+
 export function initMotion() {
+  tabs();
+  picks();
+  wipes();
   chapters();
   proseMedia();
   tiktok();
