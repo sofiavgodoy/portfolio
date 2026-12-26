@@ -31,7 +31,7 @@ lenses:
     - label: "Design"
       text: "Original t-shirt illustration and layout, credited “designed by Sofia Godoy” in the launch posts."
     - label: "Process"
-      text: "Concept sketch → refined linework → color tests on mockups → final pink colorway → photoshoot."
+      text: "Early drafts → the team picks a direction → concept sketch → refined linework → color tests on mockups → final pink colorway → photoshoot."
     - label: "Phone charms"
       text: "Turned the cat and laptop from the shirt into charm artwork in several colorways."
     - label: "Tools"
@@ -55,15 +55,25 @@ As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I desig
 
 ## From first sketch to final print
 
-**1. The first concept.** I started with a sketch of the front and back: a cat on a laptop for the front, and a "thank you to our sponsors" list on the back, laid out like a computer window.
+**1. Exploring directions.** The merch team pitched shirt ideas in a shared deck of mockups. One of my drafts was a hand-drawn floral wordmark, which I tried in pink on black and in pink on white, with the sponsor list on the back.
+
+<div class="gallery gallery--slides gallery--compact">
+
+![Early draft: floral WiCSE lettering in pink on black, with the sponsor list](/images/wicse-merch/concept-floral-black.webp)
+
+![Early draft: the same floral lettering in pink on white](/images/wicse-merch/concept-floral-pink.webp)
+
+</div>
+
+**2. Picking a direction.** The team chose a cat idea, loved the pink and brown colors from two of my other drafts, and asked for a Ghibli-inspired style. So I sketched the front and back: a cat on a laptop for the front, and a "thank you to our sponsors" list on the back, laid out like a computer window.
 
 ![Early concept: front and back of the shirt with the sponsor list](/images/wicse-merch/process-01.webp)
 
-**2. Refining the artwork.** I redrew the front with cleaner linework, adding a second cat, leaves, mushrooms and little soot sprites, and turned the back into a pop-up window listing our sponsors.
+**3. Refining the artwork.** I redrew the front with cleaner linework, adding a second cat, leaves, mushrooms and little soot sprites, and turned the back into a pop-up window listing our sponsors.
 
 ![Refined front illustration and the sponsor window for the back](/images/wicse-merch/process-02.webp)
 
-**3. Testing colors.** I placed the design on shirt mockups in blue, pink, lilac and cream to compare them side by side.
+**4. Testing colors.** I placed the design on shirt mockups in blue, pink, lilac and cream to compare them side by side.
 
 <div class="gallery gallery--slides gallery--compact">
 
@@ -80,7 +90,7 @@ As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I desig
 <div class="split">
 <div>
 
-**4. The final design.** We went with pink. I recolored the artwork in a deep plum on soft pink and finished it with the club name, "Women in Computer Science & Engineering, 2026–2027,".
+**5. The final design.** We went with pink. I recolored the artwork in a deep plum on soft pink and finished it with the club name, "Women in Computer Science & Engineering, 2026–2027,".
 
 </div>
 
