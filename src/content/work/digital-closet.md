@@ -4,12 +4,12 @@ kicker: "Project Coordinator · App design & team lead"
 disciplines: ["ux", "strategy", "visual"]
 year: "2026"
 summary: "I led an 8-person team through the research, design and build of “The Dressing Room,” a closet app where you plan outfits on a 3D avatar."
-card: "Led an 8-person team to build a 3D digital closet app."
+card: "Led an 8-person team to build a 3D digital closet app in two months."
 role: "Project Coordinator"
 org: "Digital Closet app team"
 featured: true
 story: true
-team: "Eight students. I coordinated; Jenny built the 3D avatars and outfits."
+team: "Eight students."
 links:
   - label: "Live website"
     href: "https://dressing-room-theta.vercel.app/#home"
@@ -48,6 +48,16 @@ lenses:
       text: "Figma, Jira, Discord and Google Docs. The team's 3D work used Maya and Blender."
     - label: "Deliverable"
       text: "A live web prototype, a demo video, and two 3D avatar models with outfit samples."
+intro:
+  name: "the app"
+  text: "The Dressing Room is a student-built web app from a class final project at UF. It works like your closet on a screen: you save the clothes you own, and a 3D avatar helps you picture an outfit before you put it on."
+numbers:
+  - value: "8"
+    label: "people on the team I coordinated"
+  - value: "7"
+    label: "user interviews"
+  - value: "5"
+    label: "flows designed, from home to Recommend a Look"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The idea</span></div>

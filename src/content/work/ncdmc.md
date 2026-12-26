@@ -24,6 +24,16 @@ lenses:
       text: "Weekly meetings from fall 2025, led by a past contestant, with each challenge assigned to the teammates best suited for it."
     - label: "Skills"
       text: "Digital marketing knowledge under time pressure, fast recall, and teamwork."
+intro:
+  name: "NCDMC"
+  text: "The National Collegiate Digital Marketing Championship is a yearly competition where student teams from universities across the US test their digital marketing skills over two days."
+numbers:
+  - value: "2nd"
+    label: "out of 52 teams nationwide"
+  - value: "3"
+    label: "national awards won at the event"
+  - value: "5"
+    label: "students on our team"
 ---
 
 In 2026 I competed with a team from UF's Warrington College of Business at the National Collegiate Digital Marketing Championship (NCDMC) in Nashville. Fifty-two student teams from universities across the country took part, and we placed second as **Team National Runner-Up**.

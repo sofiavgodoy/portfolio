@@ -1,17 +1,17 @@
 ---
 title: "Fire Neural Network"
-kicker: "Website redesign · Product design, UX/UI & brand"
+kicker: "Website redesign · Product design, UX/UI, brand, newsletters & social media"
 disciplines: ["ux", "visual"]
 year: "2025"
-summary: "I redesigned FNN's website after its rebrand so it speaks to utility companies, not just wildfire agencies. We researched, tested with about 25 people and shipped it live in two months."
-card: "Tested with about 25 people and live in two months."
+summary: "I redesigned FNN's website after its rebrand so it speaks to utility companies, not just wildfire agencies. We researched, tested with about 25 people and shipped it live in two months. I also designed brand graphics, newsletters, and social media content."
+card: "Website redesign in use by 2,400+ firefighters and professionals. Designed branding material and social media content."
 role: "Marketing and Design Intern"
 org: "Fire Neural Network"
 logo: "/images/logos/li/fnn.webp"
 when: "Sep 2024 – Jun 2026"
 featured: true
 story: true
-team: "Two designers, including me, and FNN's developer. Newsletters with Luis Pagan, Nicole Williams and Ariana Valle, under Caroline Comeau."
+team: "Supervisor and designer Luis Pagan, communications writer Nicole Williams and SEO intern Ariana Valle, all under Caroline Comeau, FNN’s CCO and Co-Founder."
 links:
   - label: "Live FNN website"
     href: "https://www.fireneuralnetwork.com/"
@@ -47,24 +47,27 @@ lenses:
       text: "A Tesla-inspired video hero, larger-than-average type, hover animations, and an interactive header."
     - label: "Team"
       text: "Two designers, including me, plus the on-site developer."
+intro:
+  name: "FNN"
+  text: "Fire Neural Network (FNN) is a Gainesville startup based at UF Innovate. It uses sensors and AI to spot the lightning strikes most likely to start a wildfire or knock out power, then alerts fire agencies and utility companies in about 40 seconds."
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The problem</span></div>
 
 ## The website only spoke to wildfire agencies
 
-After its rebrand, FNN was also offering outage prevention to utility companies. The old site didn't speak to them at all, so FNN needed a new one that showed both sides of the business.
+After its rebrand, FNN was also offering outage prevention to utility companies using its High-Risk Lightning Detector. The old site didn’t speak to those customers at all, so FNN needed a new one that showed both sides of the business.
 
 <div class="gallery gallery--pair">
 
-![The old FNN homepage: Fire Neural Network over white line-art mountains on black](/images/fnn/old-site-home.webp)
+![The old FNN homepage, which needed an update: FNN over white line-art mountains on black](/images/fnn/old-site-home.webp)
 
-![The old FNN site: Finding Fires Lightning Fast, with two boxes of text about lightning-initiated wildfires](/images/fnn/old-site-about.webp)
+![The old FNN site: Finding Fires Lightning Fast, with two boxes of text about lightning-initiated wildfires, before it had a utility angle](/images/fnn/old-site-about.webp)
 
 </div>
-<p class="cap">The old site: black, orange and the mountain-and-flame logo, with menus for the HRL Detector, Mapping and Firebird.</p>
+<p class="cap">The old site: black, orange and the mountain-and-flame logo.</p>
 
-<div class="chap"><span class="chap__n">02</span><span class="chap__t">Research</span></div>
+<div class="chap"><span class="chap__n">02</span><span class="chap__t">Researching audiences</span></div>
 
 ## First, I mapped who the site was for
 
@@ -76,7 +79,7 @@ I reviewed every page of the old site, ran a quick competitive analysis of the m
 
 ## Modern, but easy to read for an older audience
 
-Many of FNN's customers are older and find small text hard to read, so the whole site runs a size larger than average. A Tesla-inspired video hero keeps it feeling like a tech company.
+Many of FNN's customers are older and find small text hard to read, so the whole site runs a size larger than average. A Tesla-inspired video hero keeps it feeling like a tech company, and we still included wildfire and lightning imagery.
 
 ![The redesigned FNN homepage, after: Stay Ahead of the Storm, with a lightning video hero and partner logos](/images/fnn/01.webp)
 
@@ -92,7 +95,7 @@ With one other designer, I designed the home, about, wildfire, utilities, news, 
 
 ## Tested with about 25 people, then refined
 
-Before launch, we ran user testing with about 25 people, took notes on their feedback and quickly iterated on the design.
+Before launch, we ran user testing with about 25 people, took notes on their feedback in a Google Form and quickly iterated on the design.
 
 <div class="embed embed--video"><iframe src="https://www-ccv.adobe.io/v1/player/ccv/IwBzS_NW2sf/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View" loading="lazy" allowfullscreen title="Video"></iframe></div>
 
@@ -100,7 +103,9 @@ Before launch, we ran user testing with about 25 people, took notes on their fee
 
 ## A live site in two months
 
-The redesign went from first research in March 2025 to a live website in May 2025.
+I followed up by helping research cookie preference laws and practices for our site, and worked internally with the team on that as well.
+
+FNN went on to win the Verizon–MIT [Disaster Resilience Prize](https://www.verizon.com/about/news/verizon-investing-new-generation-life-saving-disaster-resilience-technology), and our founders made the Forbes 30 Under 30 list in Energy & Green Tech. I’m very proud to have been part of the redesign and to have contributed to such a high-achieving team!
 
 <div class="stats">
 <div><b>2 months</b><span>from research to a live website</span></div>
@@ -117,7 +122,7 @@ The redesign went from first research in March 2025 to a live website in May 202
 
 ## Helping shape the new FNN brand
 
-I worked heavily on the rebrand as part of the team: the move to the FNN lightning mark and the brand guidelines for using it, which live in the company's onboarding booklet. I also researched merch orders and office decor in the new branding, and designed internal presentation templates.
+I worked heavily on the rebrand as part of the team: the move to the new FNN lightning mark and the brand guidelines for using it, which live in the company's onboarding booklet. I also researched merch orders and office decor in the new branding, and designed internal presentation templates.
 
 <div class="gallery gallery--slides gallery--compact">
 
@@ -135,7 +140,7 @@ I worked heavily on the rebrand as part of the team: the move to the FNN lightni
 
 ## LinkedIn posts that kept FNN visible
 
-I designed FNN's LinkedIn posts: partnership news, promos for the conferences and courses the team spoke at, and data posts like the 2025 lightning season recap.
+I designed FNN’s LinkedIn posts at the time: partnership news, promos for the conferences and courses the team spoke at, and data posts like the 2025 lightning season recap.
 
 <div class="gallery gallery--three">
 
@@ -157,7 +162,7 @@ I designed FNN's LinkedIn posts: partnership news, promos for the conferences an
 
 ## Newsletters, before and after the rebrand
 
-I designed FNN's monthly newsletters in Figma with Luis Pagan, Nicole Williams and Ariana Valle, under Caroline Comeau, and they went out through Brevo. Here's one from before the rebrand and one from after, so you can see how the look changed. The older one uses placeholder text for privacy. Scroll inside each email, or tap it to open the whole thing.
+I also designed FNN’s monthly newsletters in Figma with Luis Pagan, Nicole Williams and Ariana Valle, and they went out through Brevo and Mailjet. Here's one from before the rebrand and one from after, so you can see how the look changed. The older one uses placeholder text for privacy. Scroll inside each email, or tap it to open the whole thing.
 
 <div class="mails mails--two">
 <figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Before the rebrand</span></div><div class="mail__subj">Finding fires lightning fast</div><div class="mail__body" tabindex="0" aria-label="Finding fires lightning fast, scrollable"><img src="/portfolio/images/fnn/newsletter-v1-full.webp" alt="Early FNN newsletter, before the rebrand: Finding fires lightning fast, Technology Company of the Year finalist, global HRL detector map and recent hotspots" loading="lazy" decoding="async" /></div><figcaption>Before the rebrand: dark and warm, with the original mountain-and-flame logo.</figcaption></figure>

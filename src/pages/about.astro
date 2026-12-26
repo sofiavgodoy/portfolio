@@ -17,7 +17,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
     <div class="about__text">
       <p class="eyebrow" data-reveal>About me</p>
       <h1 data-reveal>Hi, I’m Sofia!</h1>
-      <p class="about__school" data-reveal>{site.school}</p>
+      <p class="about__school" data-reveal>{site.school.map((line) => <span>{line}</span>)}</p>
       {aboutBio.map((t) => <p data-reveal>{t}</p>)}
       <p class="about__links" data-reveal>
         <a href={u('/work')}>See my work →</a>
@@ -53,7 +53,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
     <div class="section-head">
       <p class="eyebrow" data-reveal>Pin collection</p>
       <h2 data-reveal>Clubs & involvement</h2>
-      <p data-reveal>Hover or tap a pin to see what I did there.</p>
+      <p data-reveal>Hover or tap a pin to see my role.</p>
     </div>
     <div class="cork" data-reveal>
     <div class="cork__board" style={`background-image: url(${u('/images/about/cork.webp')})`}>
@@ -172,6 +172,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
 
 <style>
   .about__school { margin-top: -4px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .about__school span { display: block; }
   .about {
     display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 80px);
     align-items: center; padding-top: clamp(48px, 8vw, 100px);
@@ -188,7 +189,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
   .about__photo .sticker { aspect-ratio: auto; object-fit: contain; }
   .about__photo .sticker--mint { width: 70px; left: -34px; top: 44px; rotate: -14deg; }
   .roots__photos, .offclock__pics { position: relative; min-width: 0; }
-  .roots__photos .sticker--pink { width: 72px; right: max(-26px, -1.5vw); bottom: 26px; rotate: 14deg; }
+  .roots__photos .sticker--pink { width: 72px; right: max(-26px, -1.5vw); bottom: 58px; rotate: 14deg; }
   .offclock__pics .sticker--gold { width: 66px; left: -24px; bottom: 20px; rotate: 10deg; }
   .about__photo .sticker--flower { width: 138px; right: -58px; bottom: 26px; rotate: 6deg; }
 
@@ -350,7 +351,7 @@ const tapes = ['var(--pink)', 'var(--blue)', 'var(--lilac)'];
     .roots__row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
     .roots__head .sticker { width: 84px; }
     .films { gap: 8px; }
-    .roots__photos .sticker--pink { width: 60px; right: -8px; bottom: 18px; }
+    .roots__photos .sticker--pink { width: 60px; right: -8px; bottom: 50px; }
     .offclock__pics .sticker--gold { width: 44px; left: -8px; bottom: 62px; }
     .about__photo .sticker--flower { width: 112px; right: -34px; }
   }

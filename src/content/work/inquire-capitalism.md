@@ -4,7 +4,7 @@ kicker: "Data Analyst · Research department"
 disciplines: ["strategy", "ux"]
 year: "2026"
 summary: "As a Data Analyst at The Agency at UF, I research for real clients: search and content strategy for Inquire Capitalism, and about 180 verified media contacts and dashboards for ACCESS Newswire."
-card: "Search research for a local history site, plus 180 media contacts for ACCESS Newswire."
+card: "Search research for a local history site, plus 180 media contacts gathered for ACCESS Newswire customers."
 role: "Data Analyst"
 org: "The Agency at UF"
 logo: "/images/logos/li/agency.webp"
@@ -42,6 +42,12 @@ story: true
 links:
   - label: "Inquire Capitalism website"
     href: "https://inquire-capitalism.clas.ufl.edu/"
+intro:
+  name: "The Agency"
+  text: "The Agency is a strategic communications firm inside UF's College of Journalism and Communications, led by professionals and staffed by students. It does marketing, advertising and research for real clients. Two of mine were Inquire Capitalism, a UF initiative on the history of capitalism, and ACCESS Newswire, a press release and investor relations company."
+  link:
+    label: "The Agency website"
+    href: "https://theagency.jou.ufl.edu/about-us"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">Inquire Capitalism</span></div>
@@ -56,13 +62,13 @@ Inquire Capitalism’s Gainesville Business History project brings together loca
 
 ## Four kinds of sites, eight search terms
 
-I reviewed more than four related sites and resources, from local history and tourism to government and university sources, and tested eight search terms about Gainesville’s business and economic history. The results mostly led to general local history or visitor info, so business history didn’t show up as a topic of its own.
+I reviewed more than four related sites and resources, from local Gainesville history and tourism to government and university sources, and tested eight search terms about Gainesville’s business and economic history. The results mostly led to general local history or visitor info, so business history didn’t show up as a topic of its own.
 
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Recommendations</span></div>
 
 ## Clearer words before every click
 
-I turned the research into recommendations for page titles, headings, metadata, hierarchy and navigation, with clearer language so visitors know what each section offers before they click. The deliverable was a research and strategy report; I'm not claiming later site changes or traffic as my results.
+I turned the research into recommendations for page titles, headings, metadata, hierarchy and navigation, with clearer language so visitors know what each section offers before they click. The deliverable was a research and strategy report.
 
 <div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1aRIbVoSdxPHOel5zXjDBPi9yPY5FUPrR/preview" loading="lazy" title="Research document"></iframe></div>
 
@@ -70,11 +76,12 @@ I turned the research into recommendations for page titles, headings, metadata, 
 
 ## Media lists and dashboards
 
-I also did contract research for Access Newswire, a company that distributes press releases for its clients. I built and checked media lists of about 100 contacts per client, and put together dashboards showing how each social account was performing.
+I also did contract research for Access Newswire, a company that distributes press releases for its clients. I built and checked media lists of about 100 contacts per client, and put together Databox social media dashboards showing how each social account was performing.
 
 <div class="stats">
 <div><b>~180</b><span>targeted media contacts, each one checked</span></div>
 <div><b>8</b><span>search terms tested for Inquire Capitalism</span></div>
+<div><b>4+</b><span>related sites reviewed for Inquire Capitalism</span></div>
 </div>
 
 ![Access Newswire](/images/access-newswire/cover.webp)

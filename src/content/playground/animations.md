@@ -1,5 +1,5 @@
 ---
-title: "Meme Museum"
+title: "Meme Museum 2D Animation"
 kicker: "2D animation · Toon Boom Harmony"
 kind: "Motion"
 order: 3

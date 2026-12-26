@@ -29,6 +29,10 @@ const work = defineCollection({
     listed: z.boolean().default(true),
     // Story layout: chapters that read top to bottom, with a short reference card instead of the brief and lenses.
     story: z.boolean().default(false),
+    // What the organization or project is, for a reader who has never heard of it (shown under the reference card).
+    intro: z.object({ name: z.string(), text: z.string(), link: z.object({ label: z.string(), href: z.string() }).optional() }).optional(),
+    // Key figures shown with the intro. Real, sourced numbers only.
+    numbers: z.array(z.object({ value: z.string(), label: z.string() })).optional(),
     team: z.string().optional(),
     links: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
     // Who / what / when / where / why / result, shown as a strip at the top of the case study.
@@ -47,6 +51,10 @@ const playground = defineCollection({
     title: z.string(),
     kicker: z.string(),
     kind: z.string(),
+    // What the organization or project is, for a reader who has never heard of it (shown under the reference card).
+    intro: z.object({ name: z.string(), text: z.string(), link: z.object({ label: z.string(), href: z.string() }).optional() }).optional(),
+    // Key figures shown with the intro. Real, sourced numbers only.
+    numbers: z.array(z.object({ value: z.string(), label: z.string() })).optional(),
     cover: z.string(),
     order: z.number(),
     draft: z.boolean().default(false),
