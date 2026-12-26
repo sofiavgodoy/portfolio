@@ -61,24 +61,10 @@ As a Campus Growth Creator for Ditto, I made about 20 TikToks that introduce the
 <div class="clip"><video src="/portfolio/videos/ditto/number-13.mp4" poster="/portfolio/videos/ditto/number-13.webp" width="576" height="1024" muted loop playsinline preload="none" data-clip aria-label="TikTok: Sofia and a friend dance on campus. Text: how life feels when the app you're a UF ambassador for is #13 on the charts"></video></div>
 </div>
 
-I also posted about campus life at UF, plus a swipeable photo post rating the apps on my phone.
-
-<div class="clips clips--post">
+<div class="clips clips--two">
+<p>I also posted about campus life at UF, from basketball games to waiting in line for comedy show tickets.</p>
 <div class="clip"><video src="/portfolio/videos/ditto/choose-uf.mp4" poster="/portfolio/videos/ditto/choose-uf.webp" width="576" height="1024" muted loop playsinline preload="none" data-clip aria-label="TikTok: the crowd cheering at a Gators basketball game. Text: choose UF"></video></div>
 <div class="clip"><video src="/portfolio/videos/ditto/marcello-ticket.mp4" poster="/portfolio/videos/ditto/marcello-ticket.webp" width="576" height="1024" muted loop playsinline preload="none" data-clip aria-label="TikTok: waiting in line on campus for a comedy show ticket. Text: pov: Marcelo Hernández is coming to UF"></video></div>
-<div class="swipe" tabindex="0" role="region" aria-label="Photo post with five slides, scroll sideways">
-
-![Photo post, slide 1: Rating apps that I've downloaded as a junior at UF](/images/ditto/rating-apps-1.webp)
-
-![Photo post, slide 2: Yik Yak, 2.5 out of 5](/images/ditto/rating-apps-2.webp)
-
-![Photo post, slide 3: Ditto, 4 out of 5](/images/ditto/rating-apps-3.webp)
-
-![Photo post, slide 4: DoorDash, 5 out of 5](/images/ditto/rating-apps-4.webp)
-
-![Photo post, slide 5: Flare, 3 out of 5](/images/ditto/rating-apps-5.webp)
-
-</div>
 </div>
 
 Here's my TikTok, where the Ditto videos live. Scroll through it here or open it in TikTok.
