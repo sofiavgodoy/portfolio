@@ -3,7 +3,7 @@ title: "Fire Neural Network"
 kicker: "Website redesign · Product design, UX/UI, brand, newsletters & social media"
 disciplines: ["ux", "visual"]
 year: "2025"
-summary: "I redesigned FNN's website after its rebrand so it speaks to utility companies, not just wildfire agencies. We researched, tested with about 25 people and shipped it live in two months. I also designed brand graphics, newsletters, and social media content."
+summary: "With one other designer, I redesigned FNN's website after its rebrand so it speaks to utility companies, not just wildfire agencies. We researched, tested with about 25 people and shipped it live in two months. I also designed brand graphics, newsletters, and social media content."
 card: "Website redesign in use by 2,400+ firefighters and professionals. Designed branding material and social media content."
 role: "Marketing and Design Intern"
 org: "Fire Neural Network"
@@ -11,7 +11,7 @@ logo: "/images/logos/li/fnn.webp"
 when: "Sep 2024 – Jun 2026"
 featured: true
 story: true
-team: "Supervisor and designer Luis Pagan, communications writer Nicole Williams and SEO intern Ariana Valle, all under Caroline Comeau, FNN’s CCO and Co-Founder."
+team: "Supervisor and designer Luis Pagan, communications writer Nicole Williams and SEO intern Ariana Valle, all under Caroline Comeau, FNN’s Co-Founder, CCO and COO."
 links:
   - label: "Live FNN website"
     href: "https://www.fireneuralnetwork.com/"
@@ -23,7 +23,7 @@ order: 1
 cover: "/images/fnn/cover.webp"
 brief:
   who: "Fire Neural Network (FNN), a wildfire and outage-prevention tech company. Two designers, including me, plus FNN's developer."
-  what: "Marketing and Design Intern. I redesigned FNN's website after its rebrand, worked on the rebrand and brand guidelines, and made LinkedIn posts and newsletters."
+  what: "Marketing and Design Intern. I redesigned FNN's website with one other designer after its rebrand, worked on the rebrand and brand guidelines, and made LinkedIn posts and newsletters."
   when: "Sep 2024 – Jun 2026"
   where: "UF Innovate, Gainesville, FL"
   why: "The old site only spoke to wildfire agencies. After the rebrand, FNN also needed to reach utility companies."
@@ -96,7 +96,7 @@ Many of FNN's customers are older and find small text hard to read, so the whole
 
 ## Eight pages, from Figma to live
 
-With one other designer, I designed the home, about, wildfire, utilities, news, blog, detector and login pages. Then I worked with FNN's on-site developer to ship the details I wanted, like hover animations and an interactive header.
+One other designer and I designed the home, about, wildfire, utilities, news, blog, detector and login pages. Then I worked with FNN's on-site developer to ship the details I wanted, like hover animations and an interactive header.
 
 <div class="embed embed--figma"><iframe src="https://embed.figma.com/design/3NcE3JBTpCbCfSyS4N92O8/Website-Design--Current---Copy-?node-id=0-1&embed-host=share" loading="lazy" allowfullscreen title="Figma file"></iframe></div>
 
@@ -119,13 +119,13 @@ FNN went on to win the Verizon–MIT [Disaster Resilience Prize](https://www.ver
 <div class="stats">
 <div><b>2 months</b><span>from research to a live website</span></div>
 <div><b>~25</b><span>people in user testing</span></div>
-<div><b>2,400+</b><span>firefighters served by the two sites and portals I designed</span></div>
+<div><b>2,400+</b><span>firefighters served by the two sites and portals we designed</span></div>
 <div><b>+120%</b><span>engagement from the social campaigns I made</span></div>
 </div>
 
 > “Sofia brought thoughtful marketing ideas and creative design perspectives that contributed positively to our team’s efforts and brand&nbsp;development.”
 >
-> **Caroline Comeau, MBA**, Co-Founder & CCO of FNN, Forbes 30 Under 30
+> **Caroline Comeau, MBA**, Co-Founder, CCO & COO of FNN, Forbes 30 Under 30
 
 <div class="chap"><span class="chap__n">07</span><span class="chap__t">Brand</span></div>
 
@@ -171,7 +171,7 @@ I designed FNN’s LinkedIn posts at the time: partnership news, promos for the 
 
 ## Newsletters, before and after the rebrand
 
-I also designed FNN’s monthly newsletters in Figma with Luis Pagan, Nicole Williams and Ariana Valle, and they went out through Brevo and Mailjet. Here's one from before the rebrand and one from after, so you can see how the look changed. The older one uses placeholder text for privacy. Scroll inside each email, or tap it to open the whole thing.
+Luis Pagan, Nicole Williams, Ariana Valle and I also made FNN’s monthly newsletters. We designed them in Figma, and they went out through Brevo and Mailjet. Here's one from before the rebrand and one from after, so you can see how the look changed. The older one uses placeholder text for privacy. Scroll inside each email, or tap it to open the whole thing.
 
 <div class="mails mails--two">
 <figure class="mail"><div class="mail__bar"><span class="mail__dots" aria-hidden="true"></span><span class="mail__from">FNN Newsletter</span><span class="mail__tag">Before the rebrand</span></div><div class="mail__subj">Finding fires lightning fast</div><div class="mail__body" tabindex="0" aria-label="Finding fires lightning fast, scrollable"><img src="/portfolio/images/fnn/newsletter-v1-full.webp" alt="Early FNN newsletter, before the rebrand: Finding fires lightning fast, Technology Company of the Year finalist, global HRL detector map and recent hotspots" loading="lazy" decoding="async" /></div><figcaption>Before the rebrand: dark and warm, with the original mountain-and-flame logo.</figcaption></figure>
