@@ -16,8 +16,132 @@ People with Jellycat collections don't have a way to connect with other collecto
 
 Over three days I ran 5 surveys and interviews with collectors. They told me they'd love a cute app that shows the places they've visited, which became passport stamps, and one that tracks the Jellycats they own, which became a collection with scores and rarity.
 
+<div class="phones phones--two">
+<p class="hl__label">What collectors asked for, and what it became</p>
+<div>
+
+![The My stamps screen, with stamps for London, Paris, Tokyo and New York](/images/jellycat/final-stamps.webp)
+
+<p class="phones__cap"><b>“Where I’ve been”</b> Passport stamps for each city and pop-up</p>
+</div>
+<div>
+
+![The My collection screen, with rarity badges on each Jellycat](/images/jellycat/final-collection.webp)
+
+<p class="phones__cap"><b>“What I own”</b> A collection with scores and rarity badges</p>
+</div>
+</div>
+
 ### From 20 sketches to a tested prototype
 
 In a 36-day process I went from about 20 sketched screens to wireframes tested with 2 people, then six final screens in Jellycat blue and cream. The hero journey lets you add a Jellycat in three taps: snap a photo, pick the best match, then name, score and stamp it. I tested the prototype with users and iterated on their feedback. Next time, I'd test earlier and with more people.
 
-<div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1B-Eam4IcN95GWI2sWDyH6O7T9OrnHQyk/preview" loading="lazy" title="Jellycat Passport App"></iframe></div>
+<div class="phones">
+<p class="hl__label">Wireframes</p>
+<div>
+
+![Wireframe of the Home screen](/images/jellycat/wire-home.webp)
+
+<p class="phones__cap">Home</p>
+</div>
+<div>
+
+![Wireframe of the Collection screen](/images/jellycat/wire-collection.webp)
+
+<p class="phones__cap">Collection</p>
+</div>
+<div>
+
+![Wireframe of the Character screen](/images/jellycat/wire-character.webp)
+
+<p class="phones__cap">Character</p>
+</div>
+<div>
+
+![Wireframe of the Discover screen](/images/jellycat/wire-discover.webp)
+
+<p class="phones__cap">Discover</p>
+</div>
+<div>
+
+![Wireframe of the Wishlist screen](/images/jellycat/wire-wishlist.webp)
+
+<p class="phones__cap">Wishlist</p>
+</div>
+<div>
+
+![Wireframe of the Stamps screen](/images/jellycat/wire-stamps.webp)
+
+<p class="phones__cap">Stamps</p>
+</div>
+</div>
+
+<div class="phones">
+<p class="hl__label">Final screens</p>
+<div>
+
+![Final design of the Home screen](/images/jellycat/final-home.webp)
+
+<p class="phones__cap">Home</p>
+</div>
+<div>
+
+![Final design of the Collection screen](/images/jellycat/final-collection.webp)
+
+<p class="phones__cap">Collection</p>
+</div>
+<div>
+
+![Final design of the Character screen](/images/jellycat/final-character.webp)
+
+<p class="phones__cap">Character</p>
+</div>
+<div>
+
+![Final design of the Discover screen](/images/jellycat/final-discover.webp)
+
+<p class="phones__cap">Discover</p>
+</div>
+<div>
+
+![Final design of the Wishlist screen](/images/jellycat/final-wishlist.webp)
+
+<p class="phones__cap">Wishlist</p>
+</div>
+<div>
+
+![Final design of the Stamps screen](/images/jellycat/final-stamps.webp)
+
+<p class="phones__cap">Stamps</p>
+</div>
+</div>
+
+<div class="phones phones--three">
+<p class="hl__label">Add a Jellycat in three taps</p>
+<div>
+
+![The Add a Jellycat screen, framing a photo of a bunny](/images/jellycat/add-snap.webp)
+
+<p class="phones__cap"><b>1. Snap</b> Take or upload a photo</p>
+</div>
+<div>
+
+![The Is this yours screen, with three look-alikes to choose from](/images/jellycat/add-match.webp)
+
+<p class="phones__cap"><b>2. Match</b> Pick the best match</p>
+</div>
+<div>
+
+![The Welcome to the passport screen, with nickname, store and score](/images/jellycat/add-confirm.webp)
+
+<p class="phones__cap"><b>3. Confirm</b> Name it, score it, stamp it</p>
+</div>
+</div>
+
+<div class="doclink doclink--wide">
+
+![](/images/jellycat/deck.webp)
+
+[See the full project deck ↗](https://drive.google.com/file/d/1B-Eam4IcN95GWI2sWDyH6O7T9OrnHQyk/view) <small>14 slides, opens in Google Drive</small>
+
+</div>

@@ -474,6 +474,17 @@ p { text-wrap: pretty; }
 .cs--story .prose > .duo { width: 100%; max-width: 1000px; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(26px, 4vw, 52px); align-items: center; }
 .cs--story .prose > .duo--even { grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr); }
 .duo .takes ol, .duo .versus dl > div { grid-template-columns: 1fr; }
+/* App screens in a row, each with a short label */
+.prose > .phones { width: min(1000px, 100vw - 2 * var(--gutter)); max-width: none; margin: 2.6em 0 0 50%; translate: -50% 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px 16px; }
+.prose > .phones--two { width: min(520px, 100vw - 2 * var(--gutter)); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 36px; }
+.prose > .phones--three { width: min(780px, 100vw - 2 * var(--gutter)); grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 32px; }
+.phones > .hl__label { grid-column: 1 / -1; margin: 0; text-align: center; }
+.prose .phones p { margin: 0; }
+.prose .phones img { display: block; width: 100%; height: auto; border-radius: 0; background: none; box-shadow: none; filter: drop-shadow(0 14px 16px rgb(20 26 77 / 0.18)); }
+.prose .phones .phones__cap { margin-top: 12px; text-align: center; font-size: 14px; line-height: 1.4; color: var(--muted); }
+.phones__cap b { display: block; font-weight: 600; color: var(--navy); }
+.prose .gallery--even img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.prose .doclink--wide img { width: 168px; }
 /* One wide photo and two tall ones in a row */
 .cs--story .prose > .coast { width: 100%; max-width: none; margin-top: 1.9em; display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
 .prose .coast p { margin: 0; }
@@ -503,6 +514,10 @@ p { text-wrap: pretty; }
   .reel li:nth-child(7) { border-radius: 8px 0 0 8px; }
 }
 @media (max-width: 640px) {
+  .prose > .phones:not(.phones--two, .phones--three) { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 12px; }
+  .prose > .phones--three { gap: 14px 12px; }
+  .prose > .phones--two { gap: 14px 24px; }
+  .prose .doclink--wide img { width: 120px; }
   .cs--story .prose > .coast { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .coast > p:first-child { grid-column: 1 / -1; }
   .takes ol, .three, .year__key { grid-template-columns: 1fr; }

@@ -46,6 +46,11 @@ My team entered L'Oréal Brandstorm 2026. The challenge was to create an innovat
 
 Our social listening research showed that many visually impaired consumers struggle to identify or use a fragrance on their own.
 
+<div class="pull">
+<p class="hl__label">What we heard: a TikTok comment with 4,489 likes</p>
+<p>“I’ve accidentally sprayed perfume in my face so many times, this is genius.”</p>
+</div>
+
 <div class="gallery gallery--pair">
 
 ![A pink glass perfume bottle on pink fabric](/images/loreal/perfume-pink.webp)
@@ -61,6 +66,16 @@ Our social listening research showed that many visually impaired consumers strug
 ## Luxury Without Barriers
 
 Our concept adds Braille engraving, tactile scent and spray identifiers, and a QR audio storytelling guide, for a multisensory experience people can enjoy independently. We challenged each other, worked through every disagreement, and came out with something we're all proud of.
+
+<div class="gallery gallery--pair gallery--even">
+
+![Concept mockup of a glass perfume bottle with raised Braille under the name](/images/loreal/concept-braille.webp)
+
+![Concept mockup of a perfume bottle being refilled](/images/loreal/concept-refill.webp)
+
+</div>
+
+<p class="cap">AI-generated concept mockups from our deck: Braille on the glass, and a bottle you refill instead of replacing.</p>
 
 <div class="duo duo--even">
 <svg class="art" viewBox="0 0 520 470" role="img" aria-label="Illustration of the concept: a perfume bottle with Braille and a raised flower symbol on the glass, next to its box with a QR code and a refill pouch">
@@ -112,7 +127,9 @@ Our concept adds Braille engraving, tactile scent and spray identifiers, and a Q
 </dl>
 </div>
 
-<div class="doclink">
+<div class="doclink doclink--wide">
+
+![](/images/loreal/deck.webp)
 
 [See the full deck ↗](https://drive.google.com/file/d/1AZhNTMMMG1-pQeLnw9JBfSn02gt6CMlj/view) <small>Opens in Google Drive</small>
 
