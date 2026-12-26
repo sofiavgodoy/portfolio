@@ -41,6 +41,12 @@ lenses:
       text: "MediaValet, Orange Logic, Workfront, Excel, and scripts."
 story: true
 team: "Kelsey Morris, Senior Digital Asset Librarian, and my intern partner Athena Alonso."
+intro:
+  name: "Universal"
+  text: "Universal Destinations & Experiences is the theme park and resort side of Comcast NBCUniversal. It's the company behind Universal Orlando, Universal Studios Hollywood, Universal Studios Japan and Universal Beijing Resort."
+  link:
+    label: "Universal newsroom"
+    href: "https://www.nbcuniversal.com/newsroom/destinations-and-experiences"
 ---
 
 <div class="split split--photo">

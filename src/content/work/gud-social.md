@@ -38,6 +38,12 @@ lenses:
     - label: "Tools"
       text: "Instagram and LinkedIn analytics, plus the design work shown below."
 story: true
+intro:
+  name: "GUD"
+  text: "Gator User Design (GUD) is UF's student-led UX/UI design club. It hosts weekly beginner-friendly workshops, monthly meetings with guest speakers, and design teams where students practice on projects together."
+  link:
+    label: "GUD website"
+    href: "https://gatoruserdesign.com/"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>

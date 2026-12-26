@@ -43,6 +43,19 @@ links:
     href: "https://www.figma.com/design/g1PH7k1EN5cNOubSL2x8aD/DESIGN-ATHON-2025?t=NWTvGK4uHyNwGW0h-1"
   - label: "Devpost"
     href: "https://devpost.com/software/bloom-b7tlu5"
+intro:
+  name: "the Design-A-thon"
+  text: "The Design-A-thon is a 24-hour design competition run by Gator User Design, UF's student-led UX/UI club. Teams get a brief, design a product and present it to a panel of professional designers."
+  link:
+    label: "Gator User Design website"
+    href: "https://gatoruserdesign.com/"
+numbers:
+  - value: "24 hours"
+    label: "from the brief to a clickable prototype"
+  - value: "2"
+    label: "designers on the team"
+  - value: "Runner-up"
+    label: "for Best Design"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The brief</span></div>

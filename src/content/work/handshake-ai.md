@@ -35,6 +35,15 @@ lenses:
     - label: "Note"
       text: "Project details are confidential."
 story: true
+intro:
+  name: "Handshake"
+  text: "Handshake is a career network that connects students and professionals with employers and more than 1,600 schools. Its Handshake AI program pays students, graduates and researchers to help AI labs test and improve their models."
+  link:
+    label: "Handshake website"
+    href: "https://joinhandshake.com/about/"
+numbers:
+  - value: "3"
+    label: "things my rubric graded: image quality, consistency and following instructions"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The project</span></div>

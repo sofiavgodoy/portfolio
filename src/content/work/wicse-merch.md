@@ -37,6 +37,17 @@ lenses:
     - label: "Tools"
       text: "Procreate and t-shirt mockups."
 story: true
+intro:
+  name: "WiCSE"
+  text: "Women in Computer Science & Engineering (WiCSE) is UF's official student chapter of ACM-W, a global network for women in computing. It runs career workshops, socials and outreach events, and it's open to students of any major."
+  link:
+    label: "WiCSE website"
+    href: "https://ufwicse.com/"
+numbers:
+  - value: "4"
+    label: "shirt colors tested before we picked pink"
+  - value: "4+"
+    label: "event points earned members a free shirt"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The brief</span></div>

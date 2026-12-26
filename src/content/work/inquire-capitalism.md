@@ -42,6 +42,12 @@ story: true
 links:
   - label: "Inquire Capitalism website"
     href: "https://inquire-capitalism.clas.ufl.edu/"
+intro:
+  name: "The Agency"
+  text: "The Agency is a strategic communications firm inside UF's College of Journalism and Communications, led by professionals and staffed by students. It does marketing, advertising and research for real clients. Two of mine were Inquire Capitalism, a UF initiative on the history of capitalism, and ACCESS Newswire, a press release and investor relations company."
+  link:
+    label: "The Agency website"
+    href: "https://theagency.jou.ufl.edu/about-us"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">Inquire Capitalism</span></div>
@@ -75,6 +81,7 @@ I also did contract research for Access Newswire, a company that distributes pre
 <div class="stats">
 <div><b>~180</b><span>targeted media contacts, each one checked</span></div>
 <div><b>8</b><span>search terms tested for Inquire Capitalism</span></div>
+<div><b>4+</b><span>related sites reviewed for Inquire Capitalism</span></div>
 </div>
 
 ![Access Newswire](/images/access-newswire/cover.webp)

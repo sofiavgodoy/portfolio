@@ -41,6 +41,16 @@ story: true
 links:
   - label: "Festival website"
     href: "https://vbfilmfest.org/"
+intro:
+  name: "the festival"
+  text: "The Vero Beach Film Festival is a yearly independent film festival on Florida's east coast. It's run by Film Vero, a nonprofit arts organization, and held its tenth edition in 2026."
+numbers:
+  - value: "5"
+    label: "Florida festivals compared as main competitors"
+  - value: "4"
+    label: "college partners prioritized for outreach"
+  - value: "8 weeks"
+    label: "of tests planned to try the ideas out"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The problem</span></div>

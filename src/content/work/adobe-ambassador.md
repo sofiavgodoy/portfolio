@@ -37,6 +37,17 @@ lenses:
     - label: "Tools"
       text: "Adobe Express and Creative Cloud."
 story: true
+intro:
+  name: "the program"
+  text: "Adobe makes creative software like Photoshop, Illustrator and Adobe Express. Its Student Ambassador program works with college students who build creative communities and share Adobe's tools on their own campuses."
+  link:
+    label: "Student Ambassador program"
+    href: "https://www.adobeforeducation.com/student-ambassador-program"
+numbers:
+  - value: "75"
+    label: "student RSVPs for our biggest event, which had an iPad raffle"
+  - value: "4"
+    label: "events so far: a portfolio workshop, Adobe Bingo, Student Spaces and a MAX watch party"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>

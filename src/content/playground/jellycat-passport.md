@@ -4,6 +4,21 @@ kicker: "Researcher & Designer · Mobile app concept"
 kind: "App design"
 order: 1.7
 cover: "/images/jellycat/cover.webp"
+intro:
+  name: "Jellycat"
+  text: "Jellycat is a London soft toy brand, started in 1999 and sold in 77 countries. Its plush animals, foods and plants have a big following of collectors."
+  link:
+    label: "Jellycat website"
+    href: "https://jellycat.com/about"
+numbers:
+  - value: "5"
+    label: "surveys and interviews with collectors"
+  - value: "~20"
+    label: "screens sketched"
+  - value: "36 days"
+    label: "from start to finish"
+  - value: "6"
+    label: "final screens"
 ---
 
 I interviewed Jellycat collectors and designed a passport app where they can show off their collections, connect with each other and track the places they've visited. It was an independent class project at the University of Florida (DIG3588) in 2026.

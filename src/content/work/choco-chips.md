@@ -38,6 +38,9 @@ links:
     href: "https://www.depop.com/choco_chips/?brandIds=203&productId=342680450"
   - label: "eBay shop"
     href: "https://ebay.us/m/7pvUVK"
+intro:
+  name: "the platforms"
+  text: "Depop is a marketplace app where people buy and sell secondhand fashion from each other, and eBay is one of the biggest online marketplaces for new and used goods. choco_chips is my own shop on both."
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The idea</span></div>
