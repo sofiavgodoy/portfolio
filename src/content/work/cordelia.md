@@ -1,9 +1,9 @@
 ---
 title: "Cordelia Biosciences"
-kicker: "Class consulting project · Social media strategy · Class winner"
+kicker: "Class consulting project · Social media strategy"
 disciplines: ["strategy", "visual"]
 year: "2026"
-summary: "With a team of six, I built a first-year social media strategy that makes a UF biotech startup's “Blue Chemistry” easy to understand. Our plan won the class."
+summary: "With a team of six, we built a first-year social media strategy that makes a UF biotech startup's “Blue Chemistry” easy to understand. Our plan won the class."
 card: "Social media strategy for a UF biotech startup. Class winner."
 role: "Social Media Marketing Consultant"
 org: "Cordelia"
@@ -37,13 +37,28 @@ lenses:
       text: "KPI formulas and first-year goals for reach, engagement, leads and returning visitors."
 story: true
 team: "Six marketing students, for a class consulting project."
+intro:
+  name: "Cordelia"
+  text: "Cordelia Biosciences uses microscopic organisms from the ocean to make more sustainable chemicals. UF scientists Jessica Tittl Nielsen and Monica Schul founded it, and it won first place in UF's Big Idea business competition in 2024."
+  link:
+    label: "Cordelia at UF Innovate"
+    href: "https://innovate.research.ufl.edu/cordelia-biosciences/"
+numbers:
+  - value: "1st"
+    label: "place in the class competition"
+  - value: "6"
+    label: "students on the team"
+  - value: "4"
+    label: "content pillars"
+  - value: "4 months"
+    label: "of posts planned in the calendar"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The client</span></div>
 
 ## A biotech startup people couldn't see
 
-Cordelia Biosciences is a UF-born startup, founded by two PhDs, that uses ocean microbes to make the chemicals found in everyday products without fossil fuels. They call it Blue Chemistry. For a class consulting project, my team of six marketing students built Cordelia’s first-year social media strategy. Our plan won the class.
+Cordelia Biosciences is a UF-born startup, founded by two PhDs, that uses ocean microbes to make the chemicals found in everyday products without fossil fuels. They call it Blue Chemistry. For a class consulting project, my team of six marketing students built Cordelia’s first-year social media strategy.
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">The problem</span></div>
 

@@ -26,6 +26,15 @@ lenses:
       text: "Put together data dashboards for social media accounts so the team could see performance at a glance."
     - label: "Tools"
       text: "Spreadsheets and dashboard tools."
+intro:
+  name: "ACCESS Newswire"
+  text: "ACCESS Newswire is a communications company that helps businesses send out press releases, reach journalists and keep investors informed. I worked with them through The Agency, UF's student-staffed communications firm."
+  link:
+    label: "ACCESS Newswire website"
+    href: "https://www.accessnewswire.com/about-us/who-we-are"
+numbers:
+  - value: "~180"
+    label: "targeted media contacts, each one checked"
 ---
 
 Through The Agency at UF, I did contract research for Access Newswire, a company that distributes press releases for its clients.

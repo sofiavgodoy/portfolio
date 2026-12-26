@@ -3,8 +3,8 @@ title: "UF Office of Research"
 kicker: "UX/UI Designer · UF College of Medicine Office of Research"
 disciplines: ["ux", "visual", "strategy"]
 year: "2026"
-summary: "I design web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute. My first, the IC3 Hackathon 2026 page, took about two weeks, and about 17 teams applied through it."
-card: "Designed the IC3 Hackathon page in about two weeks. About 17 teams applied."
+summary: "I design web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute, using WordPress and Figma."
+card: "Designed the IC3 Hackathon page in about two weeks. Updated AI Passport pages, and created dashboards for internal portals in Figma."
 role: "UX/UI Designer"
 org: "UF College of Medicine Office of Research"
 logo: "/images/logos/li/uf-research.webp"
@@ -20,7 +20,7 @@ brief:
   when: "Oct 2026 – present"
   where: "Malachowsky Hall, University of Florida, Gainesville"
   why: "Technical research content needs to be quick to scan so students and researchers actually sign up."
-  result: "I designed the IC3 Hackathon 2026 page in about two weeks, and about 17 teams applied."
+  result: "I designed the IC3 Hackathon 2026 page in about two weeks, and 31 teams signed up."
 lenses:
   strategist:
     - label: "The role"
@@ -28,7 +28,7 @@ lenses:
     - label: "The goal"
       text: "Turn technical research content into pages that students and researchers can understand quickly, so they actually sign up."
     - label: "Result"
-      text: "I designed the IC3 Hackathon 2026 page in about two weeks. About 17 teams applied and competed."
+      text: "I designed the IC3 Hackathon 2026 page in about two weeks. 31 teams signed up."
     - label: "Marketing"
       text: "I also support the AI for Health Institute's marketing with event photography and digital communications."
   designer:
@@ -40,6 +40,12 @@ lenses:
       text: "Refined the AI Passport site's layout and content presentation so it looks consistent with the rest of the institute's pages."
     - label: "Tools"
       text: "WordPress and Elementor."
+intro:
+  name: "the Office of Research"
+  text: "The Office of Research supports scientists and clinicians across UF's College of Medicine. It works with the AI for Health Institute, whose programs connect researchers and students with experts in medical AI."
+  link:
+    label: "Office of Research website"
+    href: "https://research.med.ufl.edu/"
 ---
 
 <div class="split split--photo">
@@ -49,7 +55,7 @@ lenses:
 
 ## Designing for a medical research office
 
-Since October 2026 I've worked part-time as a UX/UI Designer for the UF College of Medicine Office of Research. I design web pages and internal portals for the Office of Research and the AI for Health Institute, and I help with the institute's marketing.
+Since October 2026 I've worked part-time as a UX/UI Designer for the UF College of Medicine Office of Research. I design web pages and internal portals for the Office of Research and the AI for Health Institute, and I help with the institute’s marketing and website upkeep.
 
 </div>
 
@@ -75,11 +81,12 @@ I designed the page in WordPress, shared drafts with the team, and applied their
 
 <div class="chap"><span class="chap__n">04</span><span class="chap__t">The result</span></div>
 
-## About 17 teams applied
+## 31 teams signed up
 
 <div class="stats">
 <div><b>~2 weeks</b><span>from first draft to a live page</span></div>
-<div><b>~17</b><span>teams applied and competed</span></div>
+<div><b>31</b><span>teams signed up</span></div>
+<div><b>96</b><span>people registered for the hackathon and AI Passport showcase</span></div>
 </div>
 
 I also refined the AI Passport site in Elementor, so its layout and content feel consistent with the institute's other pages.
@@ -94,7 +101,7 @@ I also work with a second team in the department. I design screens in Figma for 
 
 ## Photographing the institute's AI events
 
-I photograph the College of Medicine's AI events, including AI Day, workshops and guest speaker sessions, and help with digital communications. All of these photos are mine.
+I photograph the College of Medicine's AI events, including AI Day, workshops and guest speaker sessions, and help with digital communications. I took all of these photos.
 
 ![Trying on a VR headset at the Intelligent Clinical Care Center (IC3) table](/images/uf-research/events/vr-demo.webp)
 

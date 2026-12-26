@@ -32,6 +32,17 @@ lenses:
       text: "Built with Christina H. Cho and Stephanie Zhao."
 story: true
 team: "Christina H. Cho, Stephanie Zhao and me, from The Agency at UF."
+intro:
+  name: "Brandstorm"
+  text: "Brandstorm is L'Oréal's yearly innovation competition for students. Teams answer a real business challenge from the beauty company, and the 2026 edition drew more than 380,000 participants from 64 countries."
+  link:
+    label: "Brandstorm website"
+    href: "https://www.loreal.com/en/brandstorm/"
+numbers:
+  - value: "3"
+    label: "accessibility features: Braille, tactile identifiers and a QR audio guide"
+  - value: "~7M"
+    label: "people in the US have a vision impairment, the group we designed for (CDC)"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The brief</span></div>

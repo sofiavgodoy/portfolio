@@ -38,13 +38,19 @@ lenses:
     - label: "Tools"
       text: "Instagram and LinkedIn analytics, plus the design work shown below."
 story: true
+intro:
+  name: "GUD"
+  text: "Gator User Design (GUD) is UF's student-led UX/UI design club. It hosts weekly beginner-friendly workshops, monthly meetings with guest speakers, and design teams where students practice on projects together."
+  link:
+    label: "GUD website"
+    href: "https://gatoruserdesign.com/"
 ---
 
 <div class="chap"><span class="chap__n">01</span><span class="chap__t">The role</span></div>
 
 ## Running social for UF’s UX/UI club
 
-For one semester I was Social Media Director for Gator User Design, UF’s UX/UI organization. I built templates using design principles, designed the event posts, and worked with other UF organizations on collaboration posts.
+For one semester I was Social Media Director for Gator User Design, UF’s UX/UI organization. I built templates using design principles, designed the event posts, and worked with other UF organizations on collaboration posts, like a joint Halloween social.
 
 <div class="gallery gallery--slides gallery--compact">
 
