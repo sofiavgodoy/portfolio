@@ -66,13 +66,17 @@ As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I desig
 
 ## From first sketch to final print
 
-**1. Exploring directions.** The merch team pitched shirt ideas in a shared deck of mockups. One of my drafts was a hand-drawn floral wordmark, which I tried in pink on black and in pink on white, with the sponsor list on the back. The team liked the pink and brown colors from two of my other drafts.
+**1. Exploring directions.** The merch team pitched shirt ideas in a shared deck of mockups. These are four of my drafts: a hand-drawn floral wordmark in pink on black and on white, and two lily designs. The team liked the pink and brown colors from two of my other drafts.
 
-<div class="gallery gallery--slides gallery--compact">
+<div class="gallery gallery--photos">
 
-![Early draft: floral WiCSE lettering in pink on black, with the sponsor list](/images/wicse-merch/concept-floral-black.webp)
+![Early draft: floral WiCSE lettering in pink on a black shirt](/images/wicse-merch/design-floral-black.webp)
 
-![Early draft: the same floral lettering in pink on white](/images/wicse-merch/concept-floral-pink.webp)
+![Early draft: the same floral lettering on a white shirt](/images/wicse-merch/design-floral-pink.webp)
+
+![Early draft: a pink lily over a green WiCSE wordmark](/images/wicse-merch/design-lily.webp)
+
+![Early draft: pink lilies framed by small type and a WiCSE wordmark](/images/wicse-merch/design-lily-frame.webp)
 
 </div>
 
