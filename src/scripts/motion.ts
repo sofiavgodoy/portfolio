@@ -94,7 +94,7 @@ function lightbox() {
   const img = dlg.querySelector('img')!;
   const cap = dlg.querySelector('figcaption')!;
   // Every zoomable image on the page, in reading order, so the arrows can step through them.
-  const all = [...document.querySelectorAll<HTMLImageElement>('.prose img:not(.wordmark img), img[data-zoom]')];
+  const all = [...document.querySelectorAll<HTMLImageElement>('.prose img:not(.wordmark img, .doclink img), img[data-zoom]')];
   let at = 0;
   const show = (i: number) => {
     at = (i + all.length) % all.length;

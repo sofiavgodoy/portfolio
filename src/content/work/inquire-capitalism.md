@@ -58,13 +58,54 @@ Inquire Capitalism’s Gainesville Business History project brings together loca
 
 I reviewed more than four related sites and resources, from local history and tourism to government and university sources, and tested eight search terms about Gainesville’s business and economic history. The results mostly led to general local history or visitor info, so business history didn’t show up as a topic of its own.
 
+<div class="searches"><p class="hl__label">Searches I recommended the site show up for</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>Gainesville business history</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>historic businesses Gainesville FL</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>history of downtown Gainesville businesses</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>Gainesville oral histories</li></ul></div>
+
+<div class="versus">
+<p class="hl__label">What already exists, and the gap this project can fill</p>
+<dl>
+<div><dt><b>Matheson History Museum</b>Archives, exhibitions and local history</dt><dd>A focused look at business and economic history, with data people can search.</dd></div>
+<div><dt><b>City of Gainesville</b>Historic places and buildings</dt><dd>The people and businesses behind those places.</dd></div>
+<div><dt><b>UF Libraries</b>Rare books, maps and archives</dt><dd>Source material turned into approachable profiles, timelines and visual stories.</dd></div>
+<div><dt><b>Visit Gainesville</b>Easy, visual guides to things to do</dt><dd>The same friendly tone, explaining why local businesses matter.</dd></div>
+</dl>
+</div>
+
 <div class="chap"><span class="chap__n">03</span><span class="chap__t">Recommendations</span></div>
 
 ## Clearer words before every click
 
 I turned the research into recommendations for page titles, headings, metadata, hierarchy and navigation, with clearer language so visitors know what each section offers before they click. The deliverable was a research and strategy report; I'm not claiming later site changes or traffic as my results.
 
-<div class="embed embed--doc"><iframe src="https://drive.google.com/file/d/1aRIbVoSdxPHOel5zXjDBPi9yPY5FUPrR/preview" loading="lazy" title="Research document"></iframe></div>
+<div class="pull">
+<p class="hl__label">The message I suggested leading with</p>
+<p>Help preserve the story of the businesses that built Gainesville.</p>
+</div>
+
+<div class="street" role="img" aria-label="Four little storefronts, one for each section the site should introduce: company stories, oral histories, the business database and themed tours">
+<div><svg viewBox="0 0 200 210"><path d="M24 60V26h40l12-12h48l12 12h40v34z" fill="#f27bb0" opacity=".55"/><rect x="24" y="56" width="152" height="146" fill="#ffd9e9"/><rect x="24" y="52" width="152" height="30" fill="#141a4d"/><text class="art__s" x="100" y="73" text-anchor="middle">Stories</text><rect x="46" y="104" width="108" height="76" rx="4" fill="#fff" opacity=".6"/><g fill="none" stroke="#141a4d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M66 128q17-9 34 0v36q-17-9-34 0zM100 128q17-9 34 0v36q-17-9-34 0z" fill="#fff"/></g><path d="M20 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#f27bb0"/><path d="M42.9 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M65.7 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#f27bb0"/><path d="M88.6 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M111.4 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#f27bb0"/><path d="M134.3 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M157.2 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#f27bb0"/><path d="M8 202h184" stroke="#141a4d" stroke-width="4" stroke-linecap="round"/></svg><span>Company stories</span></div>
+<div><svg viewBox="0 0 200 210"><path d="M24 60V22h152v38z" fill="#b8a1ff" opacity=".55"/><rect x="24" y="56" width="152" height="146" fill="#eadfff"/><rect x="24" y="52" width="152" height="30" fill="#141a4d"/><text class="art__s" x="100" y="73" text-anchor="middle">Voices</text><rect x="46" y="104" width="108" height="76" rx="4" fill="#fff" opacity=".6"/><g fill="none" stroke="#141a4d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="88" y="116" width="24" height="36" rx="12" fill="#fff"/><path d="M78 138q0 22 22 22t22-22M100 160v10"/></g><path d="M20 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#b8a1ff"/><path d="M42.9 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M65.7 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#b8a1ff"/><path d="M88.6 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M111.4 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#b8a1ff"/><path d="M134.3 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M157.2 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#b8a1ff"/><path d="M8 202h184" stroke="#141a4d" stroke-width="4" stroke-linecap="round"/></svg><span>Oral histories</span></div>
+<div><svg viewBox="0 0 200 210"><path d="M24 60V34q76-40 152 0v26z" fill="#8fc3ff" opacity=".55"/><rect x="24" y="56" width="152" height="146" fill="#d5e8ff"/><rect x="24" y="52" width="152" height="30" fill="#141a4d"/><text class="art__s" x="100" y="73" text-anchor="middle">Database</text><rect x="46" y="104" width="108" height="76" rx="4" fill="#fff" opacity=".6"/><g fill="none" stroke="#141a4d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M72 126v32q0 9 28 9t28-9v-32" fill="#fff"/><ellipse cx="100" cy="126" rx="28" ry="9" fill="#fff"/><path d="M72 142q0 9 28 9t28-9"/></g><path d="M20 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#8fc3ff"/><path d="M42.9 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M65.7 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#8fc3ff"/><path d="M88.6 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M111.4 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#8fc3ff"/><path d="M134.3 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M157.2 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#8fc3ff"/><path d="M8 202h184" stroke="#141a4d" stroke-width="4" stroke-linecap="round"/></svg><span>Business database</span></div>
+<div><svg viewBox="0 0 200 210"><path d="M24 60V30h22V18h24v12h22V18h24v12h22V18h24v12h14v30z" fill="#f5a88a" opacity=".55"/><rect x="24" y="56" width="152" height="146" fill="#ffe6d8"/><rect x="24" y="52" width="152" height="30" fill="#141a4d"/><text class="art__s" x="100" y="73" text-anchor="middle">Tours</text><rect x="46" y="104" width="108" height="76" rx="4" fill="#fff" opacity=".6"/><g fill="none" stroke="#141a4d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M100 168q-22-24-22-38a22 22 0 0 1 44 0q0 14-22 38z" fill="#fff"/><circle cx="100" cy="130" r="7"/></g><path d="M20 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#f5a88a"/><path d="M42.9 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M65.7 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#f5a88a"/><path d="M88.6 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M111.4 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#f5a88a"/><path d="M134.3 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#fff"/><path d="M157.2 82h22.86v16a11.43 10 0 0 1-22.86 0z" fill="#f5a88a"/><path d="M8 202h184" stroke="#141a4d" stroke-width="4" stroke-linecap="round"/></svg><span>Themed tours</span></div></div>
+
+<div class="takes">
+<p class="hl__label">What I recommended</p>
+<ol>
+<li><b>Say why it matters first</b><span>Show business owners the benefit right away: recognition, preservation and community legacy.</span></li>
+<li><b>Use one name</b><span>Three versions of the project’s name were in use. Settle how they relate so it all reads as one project.</span></li>
+<li><b>Write “Gainesville, Florida”</b><span>People outside the area may not search for “GNV.”</span></li>
+<li><b>Give each section its own page</b><span>Company stories, oral histories, the database and tours, each with a plain introduction.</span></li>
+<li><b>Speak to each audience</b><span>“Share your business story” for owners, “Explore” for the public, research and internships for students.</span></li>
+<li><b>Partner up</b><span>Trade links with the Matheson, UF Libraries and local business groups.</span></li>
+</ol>
+</div>
+
+<div class="doclink">
+
+![](/images/the-agency/report-page.webp)
+
+[Read the full report ↗](https://drive.google.com/file/d/1aRIbVoSdxPHOel5zXjDBPi9yPY5FUPrR/view) <small>Opens in Google Drive</small>
+
+</div>
 
 <div class="chap"><span class="chap__n">04</span><span class="chap__t">ACCESS Newswire</span></div>
 
