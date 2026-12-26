@@ -31,7 +31,7 @@ lenses:
     - label: "Design"
       text: "Original t-shirt illustration and layout, credited “designed by Sofia Godoy” in the launch posts."
     - label: "Process"
-      text: "Early drafts → the team picks a direction → concept sketch → refined linework → color tests on mockups → final pink colorway → photoshoot."
+      text: "Early drafts → concept sketch → team feedback → refined linework → color tests on mockups → final pink colorway → photoshoot."
     - label: "Phone charms"
       text: "Turned the cat and laptop from the shirt into charm artwork in several colorways."
     - label: "Tools"
