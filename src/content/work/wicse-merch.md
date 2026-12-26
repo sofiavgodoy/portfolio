@@ -54,7 +54,7 @@ numbers:
 
 ## A club shirt members would actually wear
 
-As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I designed the club's 2026–27 t-shirt. The shirts were free for members who earned 4 or more points, and members picked them up at our third general body meeting on November 3.
+As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I designed the club's 2026–27 t-shirt. The shirts were free for members who earned enough points. I was given the brief to create a design that matched the WiCSE brand with a new spin.
 
 <div class="wordmark">
 
@@ -66,11 +66,11 @@ As Merch Chair for UF's Women in Computer Science & Engineering (WiCSE), I desig
 
 ## From first sketch to final print
 
-**1. The first concept.** I started with a sketch of the front and back: a cat on a laptop for the front, and a "thank you to our sponsors" list on the back, laid out like a computer window.
+**1. The first concept.** I started with a sketch of the front and back: a cat on a laptop for the front, and a "thank you to our sponsors" list on the back, laid out like a computer window. Cats were a symbol of WiCSE in past merchandise, so I wanted to include one as well. I also added a laptop to signal computer science, and went with a concert-merch t-shirt look.
 
 ![Early concept: front and back of the shirt with the sponsor list](/images/wicse-merch/process-01.webp)
 
-**2. Refining the artwork.** I redrew the front with cleaner linework, adding a second cat, leaves, mushrooms and little soot sprites, and turned the back into a pop-up window listing our sponsors.
+**2. Refining the artwork after feedback.** When I presented my design, the team really liked it, and they wanted me to go for a Studio Ghibli-inspired design while adding my own spin. So I redrew the front with cleaner linework, adding a second cat, leaves, mushrooms and little soot sprites, and turned the back into a pop-up window listing our sponsors.
 
 ![Refined front illustration and the sponsor window for the back](/images/wicse-merch/process-02.webp)
 
@@ -131,7 +131,7 @@ The club shared the photos in an Instagram carousel and a set of stories. I didn
 
 ## Phone charms to match
 
-I also helped make WiCSE phone charms to go with the shirts. I turned the cat and the laptop from the shirt into standalone charm artwork, tried them in several colorways, and the finished charms were strung into beaded phone straps.
+I also helped make WiCSE phone charms to go with the shirts. I turned the cat and the laptop from the shirt into standalone charm artwork, tried them in several colorways, and the finished charms were strung into beaded phone straps!
 
 <div class="gallery gallery--slides gallery--compact">
 

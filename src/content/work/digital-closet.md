@@ -4,12 +4,12 @@ kicker: "Project Coordinator · App design & team lead"
 disciplines: ["ux", "strategy", "visual"]
 year: "2026"
 summary: "I led an 8-person team through the research, design and build of “The Dressing Room,” a closet app where you plan outfits on a 3D avatar."
-card: "Led an 8-person team to build a 3D digital closet app."
+card: "Led an 8-person team to build a 3D digital closet app in two months."
 role: "Project Coordinator"
 org: "Digital Closet app team"
 featured: true
 story: true
-team: "Eight students. I coordinated; Jenny built the 3D avatars and outfits."
+team: "Eight students."
 links:
   - label: "Live website"
     href: "https://dressing-room-theta.vercel.app/#home"

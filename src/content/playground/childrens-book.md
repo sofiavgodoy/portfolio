@@ -1,6 +1,6 @@
 ---
 title: "Award-Winning Children's Book"
-kicker: "Illustration & clay · 1st place, FIU"
+kicker: "Illustration, writing & clay · 1st place, FIU FEA"
 kind: "Illustration"
 order: 1
 cover: "/images/childrens-book/01.webp"

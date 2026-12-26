@@ -1,9 +1,9 @@
 ---
 title: "Cordelia Biosciences"
-kicker: "Class consulting project · Social media strategy · Class winner"
+kicker: "Class consulting project · Social media strategy"
 disciplines: ["strategy", "visual"]
 year: "2026"
-summary: "With a team of six, I built a first-year social media strategy that makes a UF biotech startup's “Blue Chemistry” easy to understand. Our plan won the class."
+summary: "With a team of six, we built a first-year social media strategy that makes a UF biotech startup's “Blue Chemistry” easy to understand. Our plan won the class."
 card: "Social media strategy for a UF biotech startup. Class winner."
 role: "Social Media Marketing Consultant"
 org: "Cordelia"
@@ -58,7 +58,7 @@ numbers:
 
 ## A biotech startup people couldn't see
 
-Cordelia Biosciences is a UF-born startup, founded by two PhDs, that uses ocean microbes to make the chemicals found in everyday products without fossil fuels. They call it Blue Chemistry. For a class consulting project, my team of six marketing students built Cordelia’s first-year social media strategy. Our plan won the class.
+Cordelia Biosciences is a UF-born startup, founded by two PhDs, that uses ocean microbes to make the chemicals found in everyday products without fossil fuels. They call it Blue Chemistry. For a class consulting project, my team of six marketing students built Cordelia’s first-year social media strategy.
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">The problem</span></div>
 

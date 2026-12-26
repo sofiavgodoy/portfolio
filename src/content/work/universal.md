@@ -3,8 +3,8 @@ title: "Universal Destinations & Experiences"
 kicker: "Digital Asset Librarian Intern · Global Brand & Commercial"
 disciplines: ["strategy", "ux"]
 year: "2026"
-summary: "As a Digital Asset Librarian intern, I found Halloween Horror Nights imagery from every year since 1991 and filled about 35 asset requests for teams worldwide, from a library of 8M+ assets."
-card: "35 years of Halloween Horror Nights imagery, from 8M+ assets."
+summary: "As a Digital Asset Librarian intern, I filled about 35 asset requests for teams worldwide, audited metadata, and found Halloween Horror Nights imagery from every year since 1991, from a library of 8 million assets."
+card: "Assisted with asset requests, like 35 years of Halloween Horror Nights imagery from 8M+ assets. Audited metadata and asset uploads."
 role: "Digital Asset Librarian"
 org: "Universal Destinations & Experiences"
 logo: "/images/logos/li/universal.webp"
@@ -40,7 +40,7 @@ lenses:
     - label: "Tools"
       text: "MediaValet, Orange Logic, Workfront, Excel, and scripts."
 story: true
-team: "Kelsey Morris, Senior Digital Asset Librarian, and my intern partner Athena Alonso."
+team: "Kelsey Morris (Senior Digital Asset Librarian), Margaret Woods (Senior Manager), Dallas Hedges (Digital Asset Librarian), and my DAM intern partner Athena Alonso."
 intro:
   name: "Universal"
   text: "Universal Destinations & Experiences is the theme park and resort side of Comcast NBCUniversal. It's the company behind Universal Orlando, Universal Studios Hollywood, Universal Studios Japan and Universal Beijing Resort."
@@ -56,7 +56,7 @@ intro:
 
 ## A library of 8M+ assets
 
-From June to August 2026 I was a Digital Asset Librarian Intern at Universal Destinations & Experiences, in Marketing and Sales under the old team name BrimWorks, now the Global Brand and Commercial team. I researched decades of Halloween Horror Nights imagery, filled asset requests, prepared metadata and helped organize files for upload. It taught me that creative storytelling depends on the systems behind it.
+From June to August 2026 I was a Digital Asset Librarian Intern at Universal Destinations & Experiences, in Marketing and Sales under the old team name BrimWorks, now the Global Brand and Commercial team. I researched decades of Halloween Horror Nights imagery, filled asset requests, prepared metadata and helped organize files for upload to the DAM system. It taught me that creative storytelling depends on the systems behind it.
 
 </div>
 
@@ -66,9 +66,9 @@ From June to August 2026 I was a Digital Asset Librarian Intern at Universal Des
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Halloween Horror Nights</span></div>
 
-## One image from every year since 1991
+## Example project: one image from every year since 1991
 
-For HHN's 35th anniversary news segment, I searched for an archived image from every year of Halloween Horror Nights. I turned the request into search terms across several Digital Asset Management systems, reviewed each candidate and its usage information, and helped route the right files into a branded portal for feedback.
+For HHN's 35th anniversary news segment, I searched for an archived image from every year of Halloween Horror Nights. I turned the request into search terms across several Digital Asset Management systems, reviewed each candidate and its usage rights information, and helped route the right files into a branded portal for feedback.
 
 <div class="hhn">
 <p class="hhn__span"><span>1991</span><span class="hhn__line" aria-hidden="true"></span><span>present</span></p>
@@ -78,7 +78,7 @@ For HHN's 35th anniversary news segment, I searched for an archived image from e
 <li><b>Clarify the need</b><span>Confirm intended use, year coverage, and image requirements.</span></li>
 <li><b>Search the archive</b><span>Explore historical folders and alternate search terms.</span></li>
 <li><b>Check metadata and usage</b><span>Verify the year, relevance, file details, and usage information.</span></li>
-<li><b>Prepare or route the asset</b><span>Organize candidate images and route them as needed.</span></li>
+<li><b>Prepare or route the asset</b><span>Organize candidate images and route them as needed in a gallery.</span></li>
 <li><b>Deliver the selection</b><span>Share suitable images with the details needed to use them.</span></li>
 </ol>
 <p class="hhn__note">Skills: archival research, visual judgment, storytelling, persistence. A reconstruction of the process; no internal assets or screenshots shown.</p>
@@ -102,14 +102,14 @@ With my team, I answered asset requests from Universal locations worldwide, for 
 <div class="stats">
 <div><b>~35</b><span>asset requests filled, including for Beijing and Universal Studios Japan</span></div>
 <div><b>8M+</b><span>assets in the library</span></div>
-<div><b>8,000</b><span>combined MediaValet uploads</span></div>
+<div><b>8,000</b><span>combined MediaValet uploads with my intern partner</span></div>
 </div>
 
 <div class="chap"><span class="chap__n">04</span><span class="chap__t">Uploads and metadata</span></div>
 
 ## Cleaning big batches before upload
 
-We audited and edited large batches of assets from Universal Creative teams' hard drives, then uploaded the updated metadata into the Digital Asset Management software for everyone to use.
+We audited and edited large batches of assets from Universal Creative teams' hard drives, then uploaded the right, updated metadata into the Digital Asset Management software for everyone to use.
 
 <div class="flow">
 <ol class="flow__steps">
@@ -130,7 +130,7 @@ We audited and edited large batches of assets from Universal Creative teams' har
 
 ## Who I worked with
 
-I worked alongside Kelsey Morris, Senior Digital Asset Librarian for UDX Global Marketing, and my intern partner Athena Alonso. Together we handled asset requests, audits and uploads.
+I worked alongside Kelsey Morris, Senior Digital Asset Librarian for UDX Global Marketing, Dallas Hedges, another Digital Asset Librarian, and my intern partner Athena Alonso. Together we handled asset requests, audits and uploads.
 
 </div>
 

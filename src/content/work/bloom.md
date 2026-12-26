@@ -37,7 +37,7 @@ lenses:
     - label: "Deliverable"
       text: "A clickable prototype and final page designs."
 story: true
-team: "My partner and me."
+team: "Lara Afont and me."
 links:
   - label: "Figma file"
     href: "https://www.figma.com/design/g1PH7k1EN5cNOubSL2x8aD/DESIGN-ATHON-2025?t=NWTvGK4uHyNwGW0h-1"

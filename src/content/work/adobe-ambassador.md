@@ -3,8 +3,8 @@ title: "Adobe Student Ambassador"
 kicker: "Adobe · Campus ambassador team at UF"
 disciplines: ["strategy", "visual"]
 year: "2026"
-summary: "I plan and run Adobe workshops and events for UF students with my ambassador team, from a portfolio workshop to Adobe Bingo and a MAX keynote watch party. Next semester I step up as Vice President."
-card: "Workshops and campus events for Adobe at UF. Incoming Vice President."
+summary: "I plan and run Adobe workshops and events for UF students with my ambassador team, from a portfolio workshop to Adobe Bingo and a MAX keynote watch party. Next semester I step up as Vice President of the Adobe club."
+card: "Held workshops and campus events for Adobe at UF. Incoming Vice President."
 role: "Adobe Student Ambassador"
 org: "Adobe"
 logo: "/images/logos/li/adobe.webp"
@@ -56,13 +56,13 @@ numbers:
 
 I'm an Adobe Student Ambassador at UF. With my ambassador team, I plan and run workshops and events that show students how Adobe's tools can help with classes, portfolios and side projects. Next semester I'll be the team's Vice President.
 
-The hardest part has been getting students in the door and coordinating with a lot of ambassadors at once, but the results were worth it.
+The hardest part has been getting students in the door and coordinating with a lot of ambassadors at once, but the results are worth it.
 
 <div class="chap"><span class="chap__n">02</span><span class="chap__t">Workshop</span></div>
 
 ## Teaching why presentation matters
 
-Our portfolio workshop walked students through using Adobe tools to build a stronger portfolio. I helped build the slides and presented the section on why presentation matters: storytelling and pacing, creative versatility, and choosing the right format for where your work will be seen.
+Our portfolio workshop walked students through using Adobe tools to build a stronger portfolio. I presented the section on why presentation matters: storytelling and pacing, creative versatility, and choosing the right format for where your work will be seen.
 
 ![Presenting the "Why it matters" section of our portfolio workshop](/images/adobe/presenting.webp)
 
@@ -78,7 +78,7 @@ Our portfolio workshop walked students through using Adobe tools to build a stro
 
 ## Bingo, MAX and Student Spaces
 
-For a bigger social event we ran Adobe Bingo, with snacks, stickers, pins and prizes. We also watched the Adobe MAX keynote together, and I designed the flyer for our Adobe Student Spaces event with Her Campus.
+For a bigger social event we ran Adobe Bingo, with snacks, stickers, pins and prizes. We also watched the Adobe MAX keynote together, and I showcased Adobe Student Spaces at an event with Her Campus.
 
 <div class="gallery gallery--slides gallery--compact">
 

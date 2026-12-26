@@ -4,7 +4,7 @@ kicker: "Founder · Depop & eBay resale shops"
 disciplines: ["strategy"]
 year: "2023"
 summary: "I've run my own resale shops on Depop and eBay since 2020, growing to 1,000+ followers with a 65% sell-through rate through pricing, product photos and audience targeting."
-card: "Two resale shops grown to 1,000+ followers."
+card: "Two online resale shops grown to 1,000+ followers and a high sell-through rate."
 role: "E-Commerce Seller"
 org: "Depop & eBay resale shops"
 when: "May 2020 – present"
@@ -76,7 +76,7 @@ Since 2020 I've thrifted and resold clothing, jewelry and books as choco_chips o
 
 ## Jewelry, items and books at fair prices
 
-On eBay I earned $1,000 from August to September 2023.
+For example, on eBay I earned $1,000 from August to September 2023.
 
 <div class="gallery gallery--pair">
 

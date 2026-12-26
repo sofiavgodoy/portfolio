@@ -50,7 +50,7 @@ intro:
 
 ## Running social for UF’s UX/UI club
 
-For one semester I was Social Media Director for Gator User Design, UF’s UX/UI organization. I built templates using design principles, designed the event posts, and worked with other UF organizations on collaboration posts.
+For one semester I was Social Media Director for Gator User Design, UF’s UX/UI organization. I built templates using design principles, designed the event posts, and worked with other UF organizations on collaboration posts, like a joint Halloween social.
 
 <div class="gallery gallery--slides gallery--compact">
 

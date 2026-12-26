@@ -3,8 +3,8 @@ title: "UF Office of Research"
 kicker: "UX/UI Designer · UF College of Medicine Office of Research"
 disciplines: ["ux", "visual", "strategy"]
 year: "2026"
-summary: "I design web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute. My first, the IC3 Hackathon 2026 page, took about two weeks, and 31 teams signed up through it."
-card: "Designed the IC3 Hackathon page in about two weeks. 31 teams signed up."
+summary: "I design web pages and internal portals for the College of Medicine Office of Research and the AI for Health Institute, using WordPress and Figma."
+card: "Designed the IC3 Hackathon page in about two weeks. Updated AI Passport pages, and created dashboards for internal portals in Figma."
 role: "UX/UI Designer"
 org: "UF College of Medicine Office of Research"
 logo: "/images/logos/li/uf-research.webp"
@@ -55,7 +55,7 @@ intro:
 
 ## Designing for a medical research office
 
-Since October 2026 I've worked part-time as a UX/UI Designer for the UF College of Medicine Office of Research. I design web pages and internal portals for the Office of Research and the AI for Health Institute, and I help with the institute's marketing.
+Since October 2026 I've worked part-time as a UX/UI Designer for the UF College of Medicine Office of Research. I design web pages and internal portals for the Office of Research and the AI for Health Institute, and I help with the institute’s marketing and website upkeep.
 
 </div>
 
@@ -101,7 +101,7 @@ I also work with a second team in the department. I design screens in Figma for 
 
 ## Photographing the institute's AI events
 
-I photograph the College of Medicine's AI events, including AI Day, workshops and guest speaker sessions, and help with digital communications. All of these photos are mine.
+I photograph the College of Medicine's AI events, including AI Day, workshops and guest speaker sessions, and help with digital communications. I took all of these photos.
 
 ![Trying on a VR headset at the Intelligent Clinical Care Center (IC3) table](/images/uf-research/events/vr-demo.webp)
 
