@@ -51,82 +51,67 @@ Over three days I ran 5 surveys and interviews with collectors. They told me the
 
 In a 36-day process I went from about 20 sketched screens to wireframes tested with 2 people, then six final screens in Jellycat blue and cream. The hero journey lets you add a Jellycat in three taps: snap a photo, pick the best match, then name, score and stamp it. I tested the prototype with users and iterated on their feedback. Next time, I'd test earlier and with more people.
 
-<div class="phones">
-<p class="hl__label">Wireframes</p>
+<div class="phones wipe" data-wipe>
+<p class="hl__label">From wireframe to final screen</p>
+<div class="wipe__bar"><span>Wireframe</span><input type="range" min="0" max="100" value="50" aria-label="Slide between the wireframes and the final screens"><span>Final</span></div>
 <div>
+<div class="wipe__pair">
 
 ![Wireframe of the Home screen](/images/jellycat/wire-home.webp)
 
+![Final design of the Home screen](/images/jellycat/final-home.webp)
+
+</div>
 <p class="phones__cap">Home</p>
 </div>
 <div>
+<div class="wipe__pair">
 
 ![Wireframe of the Collection screen](/images/jellycat/wire-collection.webp)
 
+![Final design of the Collection screen](/images/jellycat/final-collection.webp)
+
+</div>
 <p class="phones__cap">Collection</p>
 </div>
 <div>
+<div class="wipe__pair">
 
 ![Wireframe of the Character screen](/images/jellycat/wire-character.webp)
 
+![Final design of the Character screen](/images/jellycat/final-character.webp)
+
+</div>
 <p class="phones__cap">Character</p>
 </div>
 <div>
+<div class="wipe__pair">
 
 ![Wireframe of the Discover screen](/images/jellycat/wire-discover.webp)
 
+![Final design of the Discover screen](/images/jellycat/final-discover.webp)
+
+</div>
 <p class="phones__cap">Discover</p>
 </div>
 <div>
+<div class="wipe__pair">
 
 ![Wireframe of the Wishlist screen](/images/jellycat/wire-wishlist.webp)
 
+![Final design of the Wishlist screen](/images/jellycat/final-wishlist.webp)
+
+</div>
 <p class="phones__cap">Wishlist</p>
 </div>
 <div>
+<div class="wipe__pair">
 
 ![Wireframe of the Stamps screen](/images/jellycat/wire-stamps.webp)
 
-<p class="phones__cap">Stamps</p>
-</div>
-</div>
-
-<div class="phones">
-<p class="hl__label">Final screens</p>
-<div>
-
-![Final design of the Home screen](/images/jellycat/final-home.webp)
-
-<p class="phones__cap">Home</p>
-</div>
-<div>
-
-![Final design of the Collection screen](/images/jellycat/final-collection.webp)
-
-<p class="phones__cap">Collection</p>
-</div>
-<div>
-
-![Final design of the Character screen](/images/jellycat/final-character.webp)
-
-<p class="phones__cap">Character</p>
-</div>
-<div>
-
-![Final design of the Discover screen](/images/jellycat/final-discover.webp)
-
-<p class="phones__cap">Discover</p>
-</div>
-<div>
-
-![Final design of the Wishlist screen](/images/jellycat/final-wishlist.webp)
-
-<p class="phones__cap">Wishlist</p>
-</div>
-<div>
-
 ![Final design of the Stamps screen](/images/jellycat/final-stamps.webp)
 
+</div>
 <p class="phones__cap">Stamps</p>
 </div>
 </div>

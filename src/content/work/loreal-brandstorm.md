@@ -86,7 +86,7 @@ Our concept adds Braille engraving, tactile scent and spray identifiers, and a Q
 
 </div>
 
-<p class="cap">AI-generated concept mockups from our deck: Braille on the glass, and a bottle you refill instead of replacing.</p>
+<p class="cap">Concept mockups from our team’s deck, made with AI by a friend: Braille on the glass, and a bottle you refill instead of replacing.</p>
 
 <div class="duo duo--even">
 <svg class="art" viewBox="0 0 520 470" role="img" aria-label="Illustration of the concept: a perfume bottle with Braille and a raised flower symbol on the glass, next to its box with a QR code and a refill pouch">
@@ -101,15 +101,13 @@ Our concept adds Braille engraving, tactile scent and spray identifiers, and a Q
 <g transform="translate(150 244)" fill="#fff" stroke="#6a45d6" stroke-width="3"><ellipse cx="0" cy="-21" rx="12" ry="17" transform="rotate(0)"/><ellipse cx="0" cy="-21" rx="12" ry="17" transform="rotate(72)"/><ellipse cx="0" cy="-21" rx="12" ry="17" transform="rotate(144)"/><ellipse cx="0" cy="-21" rx="12" ry="17" transform="rotate(216)"/><ellipse cx="0" cy="-21" rx="12" ry="17" transform="rotate(288)"/><circle r="9" fill="#f27bb0"/></g>
 <circle cx="82" cy="344.2" r="4.1" fill="#141a4d"/><circle cx="82" cy="354.4" r="4.1" fill="#141a4d"/><circle cx="92.2" cy="334" r="4.1" fill="#141a4d"/><circle cx="113.6" cy="334" r="4.1" fill="#141a4d"/><circle cx="123.8" cy="334" r="4.1" fill="#141a4d"/><circle cx="145.2" cy="334" r="4.1" fill="#141a4d"/><circle cx="155.4" cy="344.2" r="4.1" fill="#141a4d"/><circle cx="176.9" cy="334" r="4.1" fill="#141a4d"/><circle cx="176.9" cy="354.4" r="4.1" fill="#141a4d"/><circle cx="187.1" cy="334" r="4.1" fill="#141a4d"/><circle cx="187.1" cy="344.2" r="4.1" fill="#141a4d"/><circle cx="208.5" cy="344.2" r="4.1" fill="#141a4d"/><circle cx="208.5" cy="354.4" r="4.1" fill="#141a4d"/><circle cx="218.7" cy="334" r="4.1" fill="#141a4d"/><circle cx="218.7" cy="344.2" r="4.1" fill="#141a4d"/>
 <g fill="none" stroke="#c0226b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M96 404a13 13 0 0 1 23-8M121 408a13 13 0 0 1-23 8"/><path d="M120 387v10h-10M97 425v-10h10"/></g>
-<circle cx="42" cy="350" r="17" fill="#fff" stroke="#e8e1ea"/><text class="art__n" x="42" y="358" text-anchor="middle">1</text><circle cx="214" cy="222" r="17" fill="#fff" stroke="#e8e1ea"/><text class="art__n" x="214" y="230" text-anchor="middle">2</text><circle cx="456" cy="174" r="17" fill="#fff" stroke="#e8e1ea"/><text class="art__n" x="456" y="182" text-anchor="middle">3</text><circle cx="150" cy="410" r="17" fill="#fff" stroke="#e8e1ea"/><text class="art__n" x="150" y="418" text-anchor="middle">4</text></svg>
-<div class="takes">
+<g data-pick="1"><circle cx="42" cy="350" r="17" fill="#fff" stroke="#e8e1ea"/><text class="art__n" x="42" y="358" text-anchor="middle">1</text></g><g data-pick="2"><circle cx="214" cy="222" r="17" fill="#fff" stroke="#e8e1ea"/><text class="art__n" x="214" y="230" text-anchor="middle">2</text></g><g data-pick="3"><circle cx="456" cy="174" r="17" fill="#fff" stroke="#e8e1ea"/><text class="art__n" x="456" y="182" text-anchor="middle">3</text></g><g data-pick="4"><circle cx="150" cy="410" r="17" fill="#fff" stroke="#e8e1ea"/><text class="art__n" x="150" y="418" text-anchor="middle">4</text></g></svg>
+<div class="picks picks--num" data-picks>
 <p class="hl__label">What’s on the bottle and box</p>
-<ol>
-<li><b>Braille on the glass</b><span>Engraved right on the bottle, using Grade 2 Braille because it’s shorter and takes less space.</span></li>
-<li><b>Scent codes you can feel</b><span>A tactile symbol for each fragrance family, so you know which one you’re holding.</span></li>
-<li><b>A QR audio guide</b><span>Scan the box to hear the scent described, how to use it and the story behind it.</span></li>
-<li><b>Refillable by design</b><span>Refills and recyclable packaging, with the QR code replacing the printed manual.</span></li>
-</ol>
+<details name="bottle" data-key="1" open><summary><b>Braille on the glass</b></summary><p>Engraved right on the bottle, using Grade 2 Braille because it’s shorter and takes less space.</p></details>
+<details name="bottle" data-key="2"><summary><b>Scent codes you can feel</b></summary><p>A tactile symbol for each fragrance family, so you know which one you’re holding.</p></details>
+<details name="bottle" data-key="3"><summary><b>A QR audio guide</b></summary><p>Scan the box to hear the scent described, how to use it and the story behind it.</p></details>
+<details name="bottle" data-key="4"><summary><b>Refillable by design</b></summary><p>Refills and recyclable packaging, with the QR code replacing the printed manual.</p></details>
 </div>
 </div>
 
